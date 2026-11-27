@@ -1,0 +1,5190 @@
+{
+  "twilightforest/TFCommonProxy": {
+    "name": "twilightforest/TFCommonProxy",
+    "interfaces": [
+      "net/minecraftforge/fml/common/network/IGuiHandler"
+    ]
+  },
+  "twilightforest/TFConfig": {
+    "name": "twilightforest/TFConfig",
+    "annotations": [
+      {
+        "type": "CLASS",
+        "name": "Lnet/minecraftforge/common/config/Config;",
+        "target": "twilightforest/TFConfig",
+        "values": {
+          "modid": {
+            "value": "twilightforest"
+          }
+        }
+      },
+      {
+        "type": "CLASS",
+        "name": "Lnet/minecraftforge/fml/common/Mod$EventBusSubscriber;",
+        "target": "twilightforest/TFConfig",
+        "values": {
+          "modid": {
+            "value": "twilightforest"
+          }
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/common/config/Config$Ignore;",
+        "target": "config"
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/common/config/Config$LangKey;",
+        "target": "dimension",
+        "value": {
+          "value": "twilightforest.config.dimension"
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/common/config/Config$Comment;",
+        "target": "dimension",
+        "value": {
+          "values": [
+            "Settings that are not reversible without consequences."
+          ]
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/common/config/Config$RequiresMcRestart;",
+        "target": "doCompat"
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/common/config/Config$LangKey;",
+        "target": "doCompat",
+        "value": {
+          "value": "twilightforest.config.compat"
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/common/config/Config$Comment;",
+        "target": "doCompat",
+        "value": {
+          "values": [
+            "Should TF Compatibility load? Turn off if TF\u0027s Compatibility is causing crashes or if not desired."
+          ]
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/common/config/Config$LangKey;",
+        "target": "performance",
+        "value": {
+          "value": "twilightforest.config.performance"
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/common/config/Config$Comment;",
+        "target": "performance",
+        "value": {
+          "values": [
+            "Lets you sacrifice various things to improve world performance."
+          ]
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/common/config/Config$LangKey;",
+        "target": "silentCicadas",
+        "value": {
+          "value": "twilightforest.config.silent_cicadas"
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/common/config/Config$Comment;",
+        "target": "silentCicadas",
+        "value": {
+          "values": [
+            "Make cicadas silent for those having sound library problems, or otherwise finding them annoying."
+          ]
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/common/config/Config$LangKey;",
+        "target": "firstPersonEffects",
+        "value": {
+          "value": "twilightforest.config.first_person_effects"
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/common/config/Config$Comment;",
+        "target": "firstPersonEffects",
+        "value": {
+          "values": [
+            "Controls whether various effects from the mod are rendered while in first-person view. Turn this off if you find them distracting."
+          ]
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/common/config/Config$LangKey;",
+        "target": "originDimension",
+        "value": {
+          "value": "twilightforest.config.origin_dimension"
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/common/config/Config$Comment;",
+        "target": "originDimension",
+        "value": {
+          "values": [
+            "The dimension you can always travel to the Twilight Forest from, as well as the dimension you will return to. Defaults to the overworld."
+          ]
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/common/config/Config$LangKey;",
+        "target": "allowPortalsInOtherDimensions",
+        "value": {
+          "value": "twilightforest.config.portals_in_other_dimensions"
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/common/config/Config$Comment;",
+        "target": "allowPortalsInOtherDimensions",
+        "value": {
+          "values": [
+            "Allow portals to the Twilight Forest to be made outside of the \u0027origin\u0027 dimension. May be considered an exploit."
+          ]
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/common/config/Config$LangKey;",
+        "target": "adminOnlyPortals",
+        "value": {
+          "value": "twilightforest.config.admin_portals"
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/common/config/Config$Comment;",
+        "target": "adminOnlyPortals",
+        "value": {
+          "values": [
+            "Allow portals only for admins (Operators). This severely reduces the range in which the mod usually scans for valid portal conditions, and it scans near ops only."
+          ]
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/common/config/Config$LangKey;",
+        "target": "disablePortalCreation",
+        "value": {
+          "value": "twilightforest.config.portals"
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/common/config/Config$Comment;",
+        "target": "disablePortalCreation",
+        "value": {
+          "values": [
+            "Disable Twilight Forest portal creation entirely. Provided for server operators looking to restrict action to the dimension."
+          ]
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/common/config/Config$LangKey;",
+        "target": "portalCreationItems",
+        "value": {
+          "value": "twilightforest.config.portal_creator"
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/common/config/Config$Comment;",
+        "target": "portalCreationItems",
+        "value": {
+          "values": [
+            "Registry String IDs of items used to create the Twilight Forest Portal. (domain:regname:meta) meta is optional."
+          ]
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/common/config/Config$LangKey;",
+        "target": "checkPortalDestination",
+        "value": {
+          "value": "twilightforest.config.check_portal_destination"
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/common/config/Config$Comment;",
+        "target": "checkPortalDestination",
+        "value": {
+          "values": [
+            "Determines if new portals should be pre-checked for safety. If enabled, portals will fail to form rather than redirect to a safe alternate destination.\nNote that enabling this also reduces the rate at which portal formation checks are performed."
+          ]
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/common/config/Config$LangKey;",
+        "target": "portalLightning",
+        "value": {
+          "value": "twilightforest.config.portal_lighting"
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/common/config/Config$Comment;",
+        "target": "portalLightning",
+        "value": {
+          "values": [
+            "Set this true if you want the lightning that zaps the portal to not set things on fire. For those who don\u0027t like fun."
+          ]
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/common/config/Config$LangKey;",
+        "target": "shouldReturnPortalBeUsable",
+        "value": {
+          "value": "twilightforest.config.portal_return"
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/common/config/Config$Comment;",
+        "target": "shouldReturnPortalBeUsable",
+        "value": {
+          "values": [
+            "If false, the return portal will require the activation item."
+          ]
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/common/config/Config$LangKey;",
+        "target": "progressionRuleDefault",
+        "value": {
+          "value": "twilightforest.config.progression_default"
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/common/config/Config$Comment;",
+        "target": "progressionRuleDefault",
+        "value": {
+          "values": [
+            "Sets the default value of the game rule controlling enforced progression."
+          ]
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/common/config/Config$RequiresMcRestart;",
+        "target": "disableUncrafting"
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/common/config/Config$LangKey;",
+        "target": "disableUncrafting",
+        "value": {
+          "value": "twilightforest.config.uncrafting"
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/common/config/Config$Comment;",
+        "target": "disableUncrafting",
+        "value": {
+          "values": [
+            "Disable the uncrafting function of the uncrafting table. Provided as an option when interaction with other mods produces exploitable recipes."
+          ]
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/common/config/Config$LangKey;",
+        "target": "antibuilderBlacklist",
+        "value": {
+          "value": "twilightforest.config.antibuilder_blacklist"
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/common/config/Config$Comment;",
+        "target": "antibuilderBlacklist",
+        "value": {
+          "values": [
+            "Anti-Builder blacklist. (domain:block:meta) meta is optional."
+          ]
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/common/config/Config$LangKey;",
+        "target": "rotateTrophyHeadsGui",
+        "value": {
+          "value": "twilightforest.config.animate_trophyitem"
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/common/config/Config$Comment;",
+        "target": "rotateTrophyHeadsGui",
+        "value": {
+          "values": [
+            "Rotate trophy heads on item model. Has no performance impact at all. For those who don\u0027t like fun."
+          ]
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/common/config/Config$LangKey;",
+        "target": "shieldInteractions",
+        "value": {
+          "value": "twilightforest.config.shield_parry"
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/common/config/Config$Comment;",
+        "target": "shieldInteractions",
+        "value": {
+          "values": [
+            "We recommend downloading the Shield Parry mod for parrying, but these controls remain for without."
+          ]
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/common/config/Config$LangKey;",
+        "target": "loadingScreen",
+        "value": {
+          "value": "twilightforest.config.loading_screen"
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/common/config/Config$Comment;",
+        "target": "loadingScreen",
+        "value": {
+          "values": [
+            "Client only: Controls for the Loading screen"
+          ]
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/common/config/Config$Ignore;",
+        "target": "disallowBreakingBlockList"
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/common/config/Config$Ignore;",
+        "target": "portalIngredient"
+      },
+      {
+        "type": "METHOD",
+        "name": "Lnet/minecraftforge/fml/common/eventhandler/SubscribeEvent;",
+        "target": "onConfigChanged(Lnet/minecraftforge/fml/client/event/ConfigChangedEvent$OnConfigChangedEvent;)V"
+      }
+    ]
+  },
+  "twilightforest/TFConfig$Dimension": {
+    "name": "twilightforest/TFConfig$Dimension",
+    "annotations": [
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/common/config/Config$LangKey;",
+        "target": "dimensionID",
+        "value": {
+          "value": "twilightforest.config.dimension_id"
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/common/config/Config$RequiresMcRestart;",
+        "target": "dimensionID"
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/common/config/Config$Comment;",
+        "target": "dimensionID",
+        "value": {
+          "values": [
+            "What ID number to assign to the Twilight Forest dimension. Change if you are having conflicts with another mod."
+          ]
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/common/config/Config$LangKey;",
+        "target": "twilightForestSeed",
+        "value": {
+          "value": "twilightforest.config.dimension_seed"
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/common/config/Config$RequiresWorldRestart;",
+        "target": "twilightForestSeed"
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/common/config/Config$Comment;",
+        "target": "twilightForestSeed",
+        "value": {
+          "values": [
+            "If set, this will override the normal world seed when generating parts of the Twilight Forest Dimension."
+          ]
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/common/config/Config$LangKey;",
+        "target": "newPlayersSpawnInTF",
+        "value": {
+          "value": "twilightforest.config.spawn_in_tf"
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/common/config/Config$Comment;",
+        "target": "newPlayersSpawnInTF",
+        "value": {
+          "values": [
+            "If true, players spawning for the first time will spawn in the Twilight Forest."
+          ]
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/common/config/Config$LangKey;",
+        "target": "skylightForest",
+        "value": {
+          "value": "twilightforest.config.skylight_forest"
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/common/config/Config$RequiresWorldRestart;",
+        "target": "skylightForest"
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/common/config/Config$Comment;",
+        "target": "skylightForest",
+        "value": {
+          "values": [
+            "If true, Twilight Forest will generate as a void except for Major Structures"
+          ]
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/common/config/Config$LangKey;",
+        "target": "skylightOaks",
+        "value": {
+          "value": "twilightforest.config.skylight_oaks"
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/common/config/Config$RequiresWorldRestart;",
+        "target": "skylightOaks"
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/common/config/Config$Comment;",
+        "target": "skylightOaks",
+        "value": {
+          "values": [
+            "If true, giant Twilight Oaks will also spawn in void worlds"
+          ]
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/common/config/Config$LangKey;",
+        "target": "worldGenWeights",
+        "value": {
+          "value": "twilightforest.config.world_gen_weights"
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/common/config/Config$Comment;",
+        "target": "worldGenWeights",
+        "value": {
+          "values": [
+            "Weights for various small features"
+          ]
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/common/config/Config$RequiresMcRestart;",
+        "target": "worldGenWeights"
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/common/config/Config$LangKey;",
+        "target": "hollowHillStalactites",
+        "value": {
+          "value": "twilightforest.config.hollow_hill_stalactites"
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/common/config/Config$Comment;",
+        "target": "hollowHillStalactites",
+        "value": {
+          "values": [
+            "Defines custom stalactites generated in hollow hills.\nFormat is \"modid:block\u003c:meta\u003e size maxLength minHeight weight\", where the properties are:\nSize - the maximum length of the stalactite relative to the space between hill floor and ceiling,\nMax length - maximum length of a stalactite in blocks,\nMin height - minimum space between the hill floor and the stalactite to let it generate,\nWeight - how often it generates.\n\nFor example: \"minecraft:iron_ore 0.7 8 1 24\" would add a stalactite equal to the default iron ore stalactite."
+          ]
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/common/config/Config$RequiresMcRestart;",
+        "target": "hollowHillStalactites"
+      }
+    ]
+  },
+  "twilightforest/TFConfig$Dimension$HollowHillStalactites": {
+    "name": "twilightforest/TFConfig$Dimension$HollowHillStalactites",
+    "annotations": [
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/common/config/Config$LangKey;",
+        "target": "largeHill",
+        "value": {
+          "value": "twilightforest.config.large_hill"
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/common/config/Config$RequiresMcRestart;",
+        "target": "largeHill"
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/common/config/Config$Comment;",
+        "target": "largeHill",
+        "value": {
+          "values": [
+            "Blocks generating as stalactites in large hills only"
+          ]
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/common/config/Config$LangKey;",
+        "target": "mediumHill",
+        "value": {
+          "value": "twilightforest.config.medium_hill"
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/common/config/Config$RequiresMcRestart;",
+        "target": "mediumHill"
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/common/config/Config$Comment;",
+        "target": "mediumHill",
+        "value": {
+          "values": [
+            "Blocks generating as stalactites in medium and large hills"
+          ]
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/common/config/Config$LangKey;",
+        "target": "smallHill",
+        "value": {
+          "value": "twilightforest.config.small_hill"
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/common/config/Config$RequiresMcRestart;",
+        "target": "smallHill"
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/common/config/Config$Comment;",
+        "target": "smallHill",
+        "value": {
+          "values": [
+            "Blocks generating as stalactites in all hills"
+          ]
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/common/config/Config$LangKey;",
+        "target": "useConfigOnly",
+        "value": {
+          "value": "twilightforest.config.stalactite_config_only"
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/common/config/Config$RequiresMcRestart;",
+        "target": "useConfigOnly"
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/common/config/Config$Comment;",
+        "target": "useConfigOnly",
+        "value": {
+          "values": [
+            "If true, default stalactites and stalactites defined by other mods will not be used."
+          ]
+        }
+      }
+    ]
+  },
+  "twilightforest/TFConfig$Dimension$WorldGenWeights": {
+    "name": "twilightforest/TFConfig$Dimension$WorldGenWeights",
+    "annotations": [
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/common/config/Config$LangKey;",
+        "target": "stoneCircleWeight",
+        "value": {
+          "value": "twilightforest.config.stone_circle_weight"
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/common/config/Config$RequiresMcRestart;",
+        "target": "stoneCircleWeight"
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/common/config/Config$RangeInt;",
+        "target": "stoneCircleWeight",
+        "values": {
+          "min": {
+            "type": "INT",
+            "value": "0"
+          }
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/common/config/Config$LangKey;",
+        "target": "wellWeight",
+        "value": {
+          "value": "twilightforest.config.well_weight"
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/common/config/Config$RequiresMcRestart;",
+        "target": "wellWeight"
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/common/config/Config$RangeInt;",
+        "target": "wellWeight",
+        "values": {
+          "min": {
+            "type": "INT",
+            "value": "0"
+          }
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/common/config/Config$LangKey;",
+        "target": "stalagmiteWeight",
+        "value": {
+          "value": "twilightforest.config.stalagmite_weight"
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/common/config/Config$RequiresMcRestart;",
+        "target": "stalagmiteWeight"
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/common/config/Config$RangeInt;",
+        "target": "stalagmiteWeight",
+        "values": {
+          "min": {
+            "type": "INT",
+            "value": "0"
+          }
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/common/config/Config$LangKey;",
+        "target": "foundationWeight",
+        "value": {
+          "value": "twilightforest.config.foundation_weight"
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/common/config/Config$RequiresMcRestart;",
+        "target": "foundationWeight"
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/common/config/Config$RangeInt;",
+        "target": "foundationWeight",
+        "values": {
+          "min": {
+            "type": "INT",
+            "value": "0"
+          }
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/common/config/Config$LangKey;",
+        "target": "monolithWeight",
+        "value": {
+          "value": "twilightforest.config.monolith_weight"
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/common/config/Config$RequiresMcRestart;",
+        "target": "monolithWeight"
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/common/config/Config$RangeInt;",
+        "target": "monolithWeight",
+        "values": {
+          "min": {
+            "type": "INT",
+            "value": "0"
+          }
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/common/config/Config$LangKey;",
+        "target": "groveRuinsWeight",
+        "value": {
+          "value": "twilightforest.config.grove_ruins_weight"
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/common/config/Config$RequiresMcRestart;",
+        "target": "groveRuinsWeight"
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/common/config/Config$RangeInt;",
+        "target": "groveRuinsWeight",
+        "values": {
+          "min": {
+            "type": "INT",
+            "value": "0"
+          }
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/common/config/Config$LangKey;",
+        "target": "hollowStumpWeight",
+        "value": {
+          "value": "twilightforest.config.hollow_stump_weight"
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/common/config/Config$RequiresMcRestart;",
+        "target": "hollowStumpWeight"
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/common/config/Config$RangeInt;",
+        "target": "hollowStumpWeight",
+        "values": {
+          "min": {
+            "type": "INT",
+            "value": "0"
+          }
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/common/config/Config$LangKey;",
+        "target": "fallenHollowLogWeight",
+        "value": {
+          "value": "twilightforest.config.fallen_hollow_log_weight"
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/common/config/Config$RequiresMcRestart;",
+        "target": "fallenHollowLogWeight"
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/common/config/Config$RangeInt;",
+        "target": "fallenHollowLogWeight",
+        "values": {
+          "min": {
+            "type": "INT",
+            "value": "0"
+          }
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/common/config/Config$LangKey;",
+        "target": "fallenSmallLogWeight",
+        "value": {
+          "value": "twilightforest.config.fallen_small_log_weight"
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/common/config/Config$RequiresMcRestart;",
+        "target": "fallenSmallLogWeight"
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/common/config/Config$RangeInt;",
+        "target": "fallenSmallLogWeight",
+        "values": {
+          "min": {
+            "type": "INT",
+            "value": "0"
+          }
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/common/config/Config$LangKey;",
+        "target": "druidHutWeight",
+        "value": {
+          "value": "twilightforest.config.druid_hut_weight"
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/common/config/Config$RequiresMcRestart;",
+        "target": "druidHutWeight"
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/common/config/Config$RangeInt;",
+        "target": "druidHutWeight",
+        "values": {
+          "min": {
+            "type": "INT",
+            "value": "0"
+          }
+        }
+      }
+    ]
+  },
+  "twilightforest/TFConfig$LoadingScreen": {
+    "name": "twilightforest/TFConfig$LoadingScreen",
+    "annotations": [
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/common/config/Config$LangKey;",
+        "target": "enable",
+        "value": {
+          "value": "twilightforest.config.loading_icon_enable"
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/common/config/Config$Comment;",
+        "target": "enable",
+        "value": {
+          "values": [
+            "Wobble the Loading icon. Has no performance impact at all. For those who don\u0027t like fun."
+          ]
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/common/config/Config$LangKey;",
+        "target": "cycleLoadingScreenFrequency",
+        "value": {
+          "value": "twilightforest.config.loading_screen_swap_frequency"
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/common/config/Config$RangeInt;",
+        "target": "cycleLoadingScreenFrequency",
+        "values": {
+          "min": {
+            "type": "INT",
+            "value": "0"
+          }
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/common/config/Config$Comment;",
+        "target": "cycleLoadingScreenFrequency",
+        "value": {
+          "values": [
+            "How many ticks between each loading screen change. Set to 0 to not cycle at all."
+          ]
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/common/config/Config$LangKey;",
+        "target": "frequency",
+        "value": {
+          "value": "twilightforest.config.loading_icon_wobble_bounce_frequency"
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/common/config/Config$RangeDouble;",
+        "target": "frequency",
+        "values": {
+          "min": {
+            "type": "DOUBLE",
+            "value": "0.0"
+          }
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/common/config/Config$Comment;",
+        "target": "frequency",
+        "value": {
+          "values": [
+            "Frequency of wobble and bounce."
+          ]
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/common/config/Config$LangKey;",
+        "target": "scale",
+        "value": {
+          "value": "twilightforest.config.loading_icon_scale"
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/common/config/Config$RangeDouble;",
+        "target": "scale",
+        "values": {
+          "min": {
+            "type": "DOUBLE",
+            "value": "0.0"
+          }
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/common/config/Config$Comment;",
+        "target": "scale",
+        "value": {
+          "values": [
+            "Scale of whole bouncy loading icon."
+          ]
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/common/config/Config$LangKey;",
+        "target": "scaleDeviation",
+        "value": {
+          "value": "twilightforest.config.loading_icon_bounciness"
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/common/config/Config$RangeDouble;",
+        "target": "scaleDeviation",
+        "values": {
+          "min": {
+            "type": "DOUBLE",
+            "value": "0.0"
+          }
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/common/config/Config$Comment;",
+        "target": "scaleDeviation",
+        "value": {
+          "values": [
+            "How much the loading icon bounces."
+          ]
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/common/config/Config$LangKey;",
+        "target": "tiltRange",
+        "value": {
+          "value": "twilightforest.config.loading_icon_tilting"
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/common/config/Config$RangeDouble;",
+        "target": "tiltRange",
+        "values": {
+          "max": {
+            "type": "DOUBLE",
+            "value": "360.0"
+          },
+          "min": {
+            "type": "DOUBLE",
+            "value": "0.0"
+          }
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/common/config/Config$Comment;",
+        "target": "tiltRange",
+        "value": {
+          "values": [
+            "How far the loading icon wobbles."
+          ]
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/common/config/Config$LangKey;",
+        "target": "tiltConstant",
+        "value": {
+          "value": "twilightforest.config.loading_icon_tilt_pushback"
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/common/config/Config$RangeDouble;",
+        "target": "tiltConstant",
+        "values": {
+          "max": {
+            "type": "DOUBLE",
+            "value": "360.0"
+          },
+          "min": {
+            "type": "DOUBLE",
+            "value": "0.0"
+          }
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/common/config/Config$Comment;",
+        "target": "tiltConstant",
+        "value": {
+          "values": [
+            "Pushback value to re-center the wobble of loading icon."
+          ]
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/common/config/Config$LangKey;",
+        "target": "loadingIconStacks",
+        "value": {
+          "value": "twilightforest.config.loading_icon_stacks"
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/common/config/Config$Comment;",
+        "target": "loadingIconStacks",
+        "value": {
+          "values": [
+            "List of items to be used for the wobbling Loading Icon. (domain:item:meta) meta is optional."
+          ]
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/common/config/Config$Ignore;",
+        "target": "loadingScreenIcons"
+      }
+    ]
+  },
+  "twilightforest/TFConfig$Performance": {
+    "name": "twilightforest/TFConfig$Performance",
+    "annotations": [
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/common/config/Config$LangKey;",
+        "target": "canopyCoverage",
+        "value": {
+          "value": "twilightforest.config.canopy_coverage"
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/common/config/Config$RangeDouble;",
+        "target": "canopyCoverage",
+        "values": {
+          "min": {
+            "type": "DOUBLE",
+            "value": "0.0"
+          }
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/common/config/Config$Comment;",
+        "target": "canopyCoverage",
+        "value": {
+          "values": [
+            "Amount of canopy coverage. Lower numbers improve chunk generation speed at the cost of a thinner forest."
+          ]
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/common/config/Config$LangKey;",
+        "target": "twilightOakChance",
+        "value": {
+          "value": "twilightforest.config.twilight_oaks"
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/common/config/Config$RangeInt;",
+        "target": "twilightOakChance",
+        "values": {
+          "min": {
+            "type": "INT",
+            "value": "1"
+          }
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/common/config/Config$Comment;",
+        "target": "twilightOakChance",
+        "value": {
+          "values": [
+            "Chance that a chunk in the Twilight Forest will contain a twilight oak tree. Higher numbers reduce the number of trees, increasing performance."
+          ]
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/common/config/Config$LangKey;",
+        "target": "leavesLightOpacity",
+        "value": {
+          "value": "twilightforest.config.leaves_light_opacity"
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/common/config/Config$RangeInt;",
+        "target": "leavesLightOpacity",
+        "values": {
+          "max": {
+            "type": "INT",
+            "value": "255"
+          },
+          "min": {
+            "type": "INT",
+            "value": "0"
+          }
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/common/config/Config$Comment;",
+        "target": "leavesLightOpacity",
+        "value": {
+          "values": [
+            "This controls the opacity of leaves, changing the amount of light blocked. Can be used to decrease complexity in some lighting checks."
+          ]
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/common/config/Config$LangKey;",
+        "target": "glacierPackedIce",
+        "value": {
+          "value": "twilightforest.config.glacier_packed_ice"
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/common/config/Config$Comment;",
+        "target": "glacierPackedIce",
+        "value": {
+          "values": [
+            "Setting this true will make Twilight Glaciers generate with Packed Ice instead of regular translucent Ice, decreasing amount of light checking calculations."
+          ]
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/common/config/Config$LangKey;",
+        "target": "enableSkylight",
+        "value": {
+          "value": "twilightforest.config.enable_skylight"
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/common/config/Config$Comment;",
+        "target": "enableSkylight",
+        "value": {
+          "values": [
+            "If the dimension has per-block skylight values. Disabling this will significantly improve world generation performance, at the cost of flat lighting everywhere.\nWARNING: Once chunks are loaded without skylight, that data is lost and cannot easily be regenerated. Be careful!"
+          ]
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/common/config/Config$RequiresWorldRestart;",
+        "target": "enableSkylight"
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/common/config/Config$Ignore;",
+        "target": "shadersSupported"
+      }
+    ]
+  },
+  "twilightforest/TFConfig$ShieldInteractions": {
+    "name": "twilightforest/TFConfig$ShieldInteractions",
+    "annotations": [
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/common/config/Config$LangKey;",
+        "target": "parryNonTwilightAttacks",
+        "value": {
+          "value": "twilightforest.config.parry_non_twilight"
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/common/config/Config$Comment;",
+        "target": "parryNonTwilightAttacks",
+        "value": {
+          "values": [
+            "Set to true to parry non-Twilight projectiles."
+          ]
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/common/config/Config$LangKey;",
+        "target": "shieldParryTicksArrow",
+        "value": {
+          "value": "twilightforest.config.parry_window_arrow"
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/common/config/Config$RangeInt;",
+        "target": "shieldParryTicksArrow",
+        "values": {
+          "min": {
+            "type": "INT",
+            "value": "0"
+          }
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/common/config/Config$Comment;",
+        "target": "shieldParryTicksArrow",
+        "value": {
+          "values": [
+            "The amount of ticks after raising a shield that makes it OK to parry an arrow."
+          ]
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/common/config/Config$LangKey;",
+        "target": "shieldParryTicksFireball",
+        "value": {
+          "value": "twilightforest.config.parry_window_fireball"
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/common/config/Config$RangeInt;",
+        "target": "shieldParryTicksFireball",
+        "values": {
+          "min": {
+            "type": "INT",
+            "value": "0"
+          }
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/common/config/Config$Comment;",
+        "target": "shieldParryTicksFireball",
+        "value": {
+          "values": [
+            "The amount of ticks after raising a shield that makes it OK to parry a fireball."
+          ]
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/common/config/Config$LangKey;",
+        "target": "shieldParryTicksThrowable",
+        "value": {
+          "value": "twilightforest.config.parry_window_throwable"
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/common/config/Config$RangeInt;",
+        "target": "shieldParryTicksThrowable",
+        "values": {
+          "min": {
+            "type": "INT",
+            "value": "0"
+          }
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/common/config/Config$Comment;",
+        "target": "shieldParryTicksThrowable",
+        "value": {
+          "values": [
+            "The amount of ticks after raising a shield that makes it OK to parry a thrown item."
+          ]
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/common/config/Config$LangKey;",
+        "target": "shieldParryTicksBeam",
+        "value": {
+          "value": "twilightforest.config.parry_window_beam"
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/common/config/Config$RangeInt;",
+        "target": "shieldParryTicksBeam",
+        "values": {
+          "min": {
+            "type": "INT",
+            "value": "0"
+          }
+        }
+      }
+    ]
+  },
+  "twilightforest/TFDataFixers$NamespaceTEFixer": {
+    "name": "twilightforest/TFDataFixers$NamespaceTEFixer",
+    "interfaces": [
+      "net/minecraft/util/datafix/IFixableData"
+    ]
+  },
+  "twilightforest/TFDataFixers$StructureStartIDFixer": {
+    "name": "twilightforest/TFDataFixers$StructureStartIDFixer",
+    "interfaces": [
+      "net/minecraft/util/datafix/IFixableData"
+    ]
+  },
+  "twilightforest/TFEventListener": {
+    "name": "twilightforest/TFEventListener",
+    "annotations": [
+      {
+        "type": "CLASS",
+        "name": "Lnet/minecraftforge/fml/common/Mod$EventBusSubscriber;",
+        "target": "twilightforest/TFEventListener",
+        "values": {
+          "modid": {
+            "value": "twilightforest"
+          }
+        }
+      },
+      {
+        "type": "METHOD",
+        "name": "Lnet/minecraftforge/fml/common/eventhandler/SubscribeEvent;",
+        "target": "onCrafting(Lnet/minecraftforge/fml/common/gameevent/PlayerEvent$ItemCraftedEvent;)V"
+      },
+      {
+        "type": "METHOD",
+        "name": "Lnet/minecraftforge/fml/common/eventhandler/SubscribeEvent;",
+        "target": "harvestDrops(Lnet/minecraftforge/event/world/BlockEvent$HarvestDropsEvent;)V"
+      },
+      {
+        "type": "METHOD",
+        "name": "Lnet/minecraftforge/fml/common/eventhandler/SubscribeEvent;",
+        "target": "entityHurts(Lnet/minecraftforge/event/entity/living/LivingHurtEvent;)V"
+      },
+      {
+        "type": "METHOD",
+        "name": "Lnet/minecraftforge/fml/common/eventhandler/SubscribeEvent;",
+        "target": "charmOfLife(Lnet/minecraftforge/event/entity/living/LivingDeathEvent;)V",
+        "values": {
+          "priority": {
+            "type": "ENUM",
+            "value": "Lnet/minecraftforge/fml/common/eventhandler/EventPriority;/HIGHEST"
+          }
+        }
+      },
+      {
+        "type": "METHOD",
+        "name": "Lnet/minecraftforge/fml/common/eventhandler/SubscribeEvent;",
+        "target": "charmOfKeeping(Lnet/minecraftforge/event/entity/living/LivingDeathEvent;)V",
+        "values": {
+          "priority": {
+            "type": "ENUM",
+            "value": "Lnet/minecraftforge/fml/common/eventhandler/EventPriority;/HIGH"
+          }
+        }
+      },
+      {
+        "type": "METHOD",
+        "name": "Lnet/minecraftforge/fml/common/eventhandler/SubscribeEvent;",
+        "target": "onPlayerRespawn(Lnet/minecraftforge/fml/common/gameevent/PlayerEvent$PlayerRespawnEvent;)V"
+      },
+      {
+        "type": "METHOD",
+        "name": "Lnet/minecraftforge/fml/common/eventhandler/SubscribeEvent;",
+        "target": "onPlayerLogout(Lnet/minecraftforge/fml/common/gameevent/PlayerEvent$PlayerLoggedOutEvent;)V"
+      },
+      {
+        "type": "METHOD",
+        "name": "Lnet/minecraftforge/fml/common/eventhandler/SubscribeEvent;",
+        "target": "livingUpdate(Lnet/minecraftforge/event/entity/living/LivingEvent$LivingUpdateEvent;)V"
+      },
+      {
+        "type": "METHOD",
+        "name": "Lnet/minecraftforge/fml/common/eventhandler/SubscribeEvent;",
+        "target": "breakBlock(Lnet/minecraftforge/event/world/BlockEvent$BreakEvent;)V"
+      },
+      {
+        "type": "METHOD",
+        "name": "Lnet/minecraftforge/fml/common/eventhandler/SubscribeEvent;",
+        "target": "onPlayerRightClick(Lnet/minecraftforge/event/entity/player/PlayerInteractEvent$RightClickBlock;)V"
+      },
+      {
+        "type": "METHOD",
+        "name": "Lnet/minecraftforge/fml/common/eventhandler/SubscribeEvent;",
+        "target": "livingAttack(Lnet/minecraftforge/event/entity/living/LivingAttackEvent;)V"
+      },
+      {
+        "type": "METHOD",
+        "name": "Lnet/minecraftforge/fml/common/eventhandler/SubscribeEvent;",
+        "target": "playerLogsIn(Lnet/minecraftforge/fml/common/gameevent/PlayerEvent$PlayerLoggedInEvent;)V"
+      },
+      {
+        "type": "METHOD",
+        "name": "Lnet/minecraftforge/fml/common/eventhandler/SubscribeEvent;",
+        "target": "playerPortals(Lnet/minecraftforge/fml/common/gameevent/PlayerEvent$PlayerChangedDimensionEvent;)V"
+      },
+      {
+        "type": "METHOD",
+        "name": "Lnet/minecraftforge/fml/common/eventhandler/SubscribeEvent;",
+        "target": "onStartTracking(Lnet/minecraftforge/event/entity/player/PlayerEvent$StartTracking;)V"
+      },
+      {
+        "type": "METHOD",
+        "name": "Lnet/minecraftforge/fml/common/eventhandler/SubscribeEvent;",
+        "target": "onClientConnect(Lnet/minecraftforge/fml/common/network/FMLNetworkEvent$ServerConnectionFromClientEvent;)V"
+      },
+      {
+        "type": "METHOD",
+        "name": "Lnet/minecraftforge/fml/common/eventhandler/SubscribeEvent;",
+        "target": "onServerDisconnect(Lnet/minecraftforge/fml/common/network/FMLNetworkEvent$ClientDisconnectionFromServerEvent;)V"
+      },
+      {
+        "type": "METHOD",
+        "name": "Lnet/minecraftforge/fml/common/eventhandler/SubscribeEvent;",
+        "target": "worldLoaded(Lnet/minecraftforge/event/world/WorldEvent$Load;)V"
+      },
+      {
+        "type": "METHOD",
+        "name": "Lnet/minecraftforge/fml/common/eventhandler/SubscribeEvent;",
+        "target": "gameRuleChanged(Lnet/minecraftforge/event/GameRuleChangeEvent;)V"
+      },
+      {
+        "type": "METHOD",
+        "name": "Lnet/minecraftforge/fml/common/eventhandler/SubscribeEvent;",
+        "target": "onAdvancementGet(Lnet/minecraftforge/event/entity/player/AdvancementEvent;)V"
+      },
+      {
+        "type": "METHOD",
+        "name": "Lnet/minecraftforge/fml/common/eventhandler/SubscribeEvent;",
+        "target": "armorChanged(Lnet/minecraftforge/event/entity/living/LivingEquipmentChangeEvent;)V"
+      },
+      {
+        "type": "METHOD",
+        "name": "Lnet/minecraftforge/fml/common/eventhandler/SubscribeEvent;",
+        "target": "arrowParry(Lnet/minecraftforge/event/entity/ProjectileImpactEvent$Arrow;)V"
+      },
+      {
+        "type": "METHOD",
+        "name": "Lnet/minecraftforge/fml/common/eventhandler/SubscribeEvent;",
+        "target": "fireballParry(Lnet/minecraftforge/event/entity/ProjectileImpactEvent$Fireball;)V"
+      },
+      {
+        "type": "METHOD",
+        "name": "Lnet/minecraftforge/fml/common/eventhandler/SubscribeEvent;",
+        "target": "throwableParry(Lnet/minecraftforge/event/entity/ProjectileImpactEvent$Throwable;)V"
+      }
+    ]
+  },
+  "twilightforest/TFSounds": {
+    "name": "twilightforest/TFSounds",
+    "annotations": [
+      {
+        "type": "CLASS",
+        "name": "Lnet/minecraftforge/fml/common/Mod$EventBusSubscriber;",
+        "target": "twilightforest/TFSounds",
+        "values": {
+          "modid": {
+            "value": "twilightforest"
+          }
+        }
+      },
+      {
+        "type": "METHOD",
+        "name": "Lnet/minecraftforge/fml/common/eventhandler/SubscribeEvent;",
+        "target": "registerSounds(Lnet/minecraftforge/event/RegistryEvent$Register;)V"
+      }
+    ]
+  },
+  "twilightforest/TFTickHandler": {
+    "name": "twilightforest/TFTickHandler",
+    "annotations": [
+      {
+        "type": "CLASS",
+        "name": "Lnet/minecraftforge/fml/common/Mod$EventBusSubscriber;",
+        "target": "twilightforest/TFTickHandler",
+        "values": {
+          "modid": {
+            "value": "twilightforest"
+          }
+        }
+      },
+      {
+        "type": "METHOD",
+        "name": "Lnet/minecraftforge/fml/common/eventhandler/SubscribeEvent;",
+        "target": "playerTick(Lnet/minecraftforge/fml/common/gameevent/TickEvent$PlayerTickEvent;)V"
+      }
+    ]
+  },
+  "twilightforest/TwilightForestMod": {
+    "name": "twilightforest/TwilightForestMod",
+    "annotations": [
+      {
+        "type": "CLASS",
+        "name": "Lnet/minecraftforge/fml/common/Mod;",
+        "target": "twilightforest/TwilightForestMod",
+        "values": {
+          "acceptedMinecraftVersions": {
+            "value": "[1.12.2]"
+          },
+          "dependencies": {
+            "value": "after:ctm@[MC1.12.2-0.3.2.18,);before:immersiveengineering@[0.12-83,);before:tconstruct;required-after:forge@[14.23.5.2813,);after:thaumcraft@[6.1.BETA21,)"
+          },
+          "modid": {
+            "value": "twilightforest"
+          },
+          "name": {
+            "value": "The Twilight Forest"
+          },
+          "updateJSON": {
+            "value": "https://raw.githubusercontent.com/TeamTwilight/twilightforest/1.12.x/update.json"
+          },
+          "version": {
+            "value": "3.11.1021"
+          }
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/fml/common/Mod$Instance;",
+        "target": "instance",
+        "value": {
+          "value": "twilightforest"
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/fml/common/SidedProxy;",
+        "target": "proxy",
+        "values": {
+          "clientSide": {
+            "value": "twilightforest.client.TFClientProxy"
+          },
+          "serverSide": {
+            "value": "twilightforest.TFCommonProxy"
+          }
+        }
+      },
+      {
+        "type": "METHOD",
+        "name": "Lnet/minecraftforge/fml/common/Mod$EventHandler;",
+        "target": "preInit(Lnet/minecraftforge/fml/common/event/FMLPreInitializationEvent;)V"
+      },
+      {
+        "type": "METHOD",
+        "name": "Lnet/minecraftforge/fml/common/Mod$EventHandler;",
+        "target": "init(Lnet/minecraftforge/fml/common/event/FMLInitializationEvent;)V"
+      },
+      {
+        "type": "METHOD",
+        "name": "Lnet/minecraftforge/fml/common/Mod$EventHandler;",
+        "target": "postInit(Lnet/minecraftforge/fml/common/event/FMLPostInitializationEvent;)V"
+      },
+      {
+        "type": "METHOD",
+        "name": "Lnet/minecraftforge/fml/common/Mod$EventHandler;",
+        "target": "onIMC(Lnet/minecraftforge/fml/common/event/FMLInterModComms$IMCEvent;)V"
+      },
+      {
+        "type": "METHOD",
+        "name": "Lnet/minecraftforge/fml/common/Mod$EventHandler;",
+        "target": "startServer(Lnet/minecraftforge/fml/common/event/FMLServerStartingEvent;)V"
+      }
+    ]
+  },
+  "twilightforest/advancements/ActivateGhastTrapTrigger": {
+    "name": "twilightforest/advancements/ActivateGhastTrapTrigger",
+    "interfaces": [
+      "net/minecraft/advancements/ICriterionTrigger"
+    ]
+  },
+  "twilightforest/advancements/ArmorInventoryChangedTrigger": {
+    "name": "twilightforest/advancements/ArmorInventoryChangedTrigger",
+    "interfaces": [
+      "net/minecraft/advancements/ICriterionTrigger"
+    ]
+  },
+  "twilightforest/advancements/HasAdvancementTrigger": {
+    "name": "twilightforest/advancements/HasAdvancementTrigger",
+    "interfaces": [
+      "net/minecraft/advancements/ICriterionTrigger"
+    ]
+  },
+  "twilightforest/advancements/HydraChopTrigger": {
+    "name": "twilightforest/advancements/HydraChopTrigger",
+    "interfaces": [
+      "net/minecraft/advancements/ICriterionTrigger"
+    ]
+  },
+  "twilightforest/advancements/ItemUseTrigger": {
+    "name": "twilightforest/advancements/ItemUseTrigger",
+    "interfaces": [
+      "net/minecraft/advancements/ICriterionTrigger"
+    ]
+  },
+  "twilightforest/advancements/MakePortalTrigger": {
+    "name": "twilightforest/advancements/MakePortalTrigger",
+    "interfaces": [
+      "net/minecraft/advancements/ICriterionTrigger"
+    ]
+  },
+  "twilightforest/advancements/QuestRamCompletionTrigger": {
+    "name": "twilightforest/advancements/QuestRamCompletionTrigger",
+    "interfaces": [
+      "net/minecraft/advancements/ICriterionTrigger"
+    ]
+  },
+  "twilightforest/advancements/StructureClearedTrigger": {
+    "name": "twilightforest/advancements/StructureClearedTrigger",
+    "interfaces": [
+      "net/minecraft/advancements/ICriterionTrigger"
+    ]
+  },
+  "twilightforest/advancements/TrophyPedestalTrigger": {
+    "name": "twilightforest/advancements/TrophyPedestalTrigger",
+    "interfaces": [
+      "net/minecraft/advancements/ICriterionTrigger"
+    ]
+  },
+  "twilightforest/advancements/package-info": {
+    "name": "twilightforest/advancements/package-info",
+    "annotations": [
+      {
+        "type": "CLASS",
+        "name": "Lmcp/MethodsReturnNonnullByDefault;",
+        "target": "twilightforest/advancements/package-info"
+      }
+    ]
+  },
+  "twilightforest/biomes/RegistryBiomeEvent": {
+    "name": "twilightforest/biomes/RegistryBiomeEvent",
+    "annotations": [
+      {
+        "type": "CLASS",
+        "name": "Lnet/minecraftforge/fml/common/Mod$EventBusSubscriber;",
+        "target": "twilightforest/biomes/RegistryBiomeEvent",
+        "values": {
+          "modid": {
+            "value": "twilightforest"
+          }
+        }
+      },
+      {
+        "type": "METHOD",
+        "name": "Lnet/minecraftforge/fml/common/eventhandler/SubscribeEvent;",
+        "target": "onRegisterBiomes(Lnet/minecraftforge/event/RegistryEvent$Register;)V"
+      }
+    ]
+  },
+  "twilightforest/biomes/TFBiomes": {
+    "name": "twilightforest/biomes/TFBiomes",
+    "annotations": [
+      {
+        "type": "CLASS",
+        "name": "Lnet/minecraftforge/fml/common/registry/GameRegistry$ObjectHolder;",
+        "target": "twilightforest/biomes/TFBiomes",
+        "value": {
+          "value": "twilightforest"
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/fml/common/registry/GameRegistry$ObjectHolder;",
+        "target": "tfLake",
+        "value": {
+          "value": "twilight_lake"
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/fml/common/registry/GameRegistry$ObjectHolder;",
+        "target": "twilightForest",
+        "value": {
+          "value": "twilight_forest"
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/fml/common/registry/GameRegistry$ObjectHolder;",
+        "target": "denseTwilightForest",
+        "value": {
+          "value": "dense_twilight_forest"
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/fml/common/registry/GameRegistry$ObjectHolder;",
+        "target": "highlands",
+        "value": {
+          "value": "twilight_highlands"
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/fml/common/registry/GameRegistry$ObjectHolder;",
+        "target": "mushrooms",
+        "value": {
+          "value": "mushroom_forest"
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/fml/common/registry/GameRegistry$ObjectHolder;",
+        "target": "tfSwamp",
+        "value": {
+          "value": "twilight_swamp"
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/fml/common/registry/GameRegistry$ObjectHolder;",
+        "target": "stream",
+        "value": {
+          "value": "twilight_stream"
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/fml/common/registry/GameRegistry$ObjectHolder;",
+        "target": "snowy_forest",
+        "value": {
+          "value": "snowy_forest"
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/fml/common/registry/GameRegistry$ObjectHolder;",
+        "target": "glacier",
+        "value": {
+          "value": "twilight_glacier"
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/fml/common/registry/GameRegistry$ObjectHolder;",
+        "target": "clearing",
+        "value": {
+          "value": "twilight_clearing"
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/fml/common/registry/GameRegistry$ObjectHolder;",
+        "target": "oakSavanna",
+        "value": {
+          "value": "oak_savannah"
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/fml/common/registry/GameRegistry$ObjectHolder;",
+        "target": "fireflyForest",
+        "value": {
+          "value": "firefly_forest"
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/fml/common/registry/GameRegistry$ObjectHolder;",
+        "target": "deepMushrooms",
+        "value": {
+          "value": "deep_mushroom_forest"
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/fml/common/registry/GameRegistry$ObjectHolder;",
+        "target": "darkForest",
+        "value": {
+          "value": "dark_forest"
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/fml/common/registry/GameRegistry$ObjectHolder;",
+        "target": "enchantedForest",
+        "value": {
+          "value": "enchanted_forest"
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/fml/common/registry/GameRegistry$ObjectHolder;",
+        "target": "fireSwamp",
+        "value": {
+          "value": "fire_swamp"
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/fml/common/registry/GameRegistry$ObjectHolder;",
+        "target": "darkForestCenter",
+        "value": {
+          "value": "dark_forest_center"
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/fml/common/registry/GameRegistry$ObjectHolder;",
+        "target": "highlandsCenter",
+        "value": {
+          "value": "highlands_center"
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/fml/common/registry/GameRegistry$ObjectHolder;",
+        "target": "thornlands",
+        "value": {
+          "value": "thornlands"
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/fml/common/registry/GameRegistry$ObjectHolder;",
+        "target": "spookyForest",
+        "value": {
+          "value": "spooky_forest"
+        }
+      }
+    ]
+  },
+  "twilightforest/block/BlockTF": {
+    "name": "twilightforest/block/BlockTF",
+    "interfaces": [
+      "twilightforest/client/ModelRegisterCallback"
+    ]
+  },
+  "twilightforest/block/BlockTFAuroraBrick": {
+    "name": "twilightforest/block/BlockTFAuroraBrick",
+    "interfaces": [
+      "twilightforest/client/ModelRegisterCallback"
+    ]
+  },
+  "twilightforest/block/BlockTFAuroraSlab": {
+    "name": "twilightforest/block/BlockTFAuroraSlab",
+    "interfaces": [
+      "twilightforest/client/ModelRegisterCallback"
+    ]
+  },
+  "twilightforest/block/BlockTFAuroraSlab$AuroraSlabVariant": {
+    "name": "twilightforest/block/BlockTFAuroraSlab$AuroraSlabVariant",
+    "interfaces": [
+      "net/minecraft/util/IStringSerializable"
+    ]
+  },
+  "twilightforest/block/BlockTFAuroralizedGlass": {
+    "name": "twilightforest/block/BlockTFAuroralizedGlass",
+    "interfaces": [
+      "twilightforest/client/ModelRegisterCallback"
+    ]
+  },
+  "twilightforest/block/BlockTFBossSpawner": {
+    "name": "twilightforest/block/BlockTFBossSpawner",
+    "interfaces": [
+      "twilightforest/client/ModelRegisterCallback"
+    ]
+  },
+  "twilightforest/block/BlockTFButtonWood": {
+    "name": "twilightforest/block/BlockTFButtonWood",
+    "interfaces": [
+      "twilightforest/client/ModelRegisterCallback"
+    ]
+  },
+  "twilightforest/block/BlockTFCastleBlock": {
+    "name": "twilightforest/block/BlockTFCastleBlock",
+    "interfaces": [
+      "twilightforest/client/ModelRegisterCallback"
+    ]
+  },
+  "twilightforest/block/BlockTFCastleDoor": {
+    "name": "twilightforest/block/BlockTFCastleDoor",
+    "interfaces": [
+      "twilightforest/client/ModelRegisterCallback"
+    ]
+  },
+  "twilightforest/block/BlockTFCastleMagic": {
+    "name": "twilightforest/block/BlockTFCastleMagic",
+    "interfaces": [
+      "twilightforest/client/ModelRegisterCallback"
+    ]
+  },
+  "twilightforest/block/BlockTFCastlePillar": {
+    "name": "twilightforest/block/BlockTFCastlePillar",
+    "interfaces": [
+      "twilightforest/client/ModelRegisterCallback"
+    ]
+  },
+  "twilightforest/block/BlockTFCastleStairs": {
+    "name": "twilightforest/block/BlockTFCastleStairs",
+    "interfaces": [
+      "twilightforest/client/ModelRegisterCallback"
+    ]
+  },
+  "twilightforest/block/BlockTFCicada": {
+    "name": "twilightforest/block/BlockTFCicada",
+    "interfaces": [
+      "twilightforest/client/ModelRegisterCallback"
+    ]
+  },
+  "twilightforest/block/BlockTFCinderFurnace": {
+    "name": "twilightforest/block/BlockTFCinderFurnace",
+    "interfaces": [
+      "twilightforest/client/ModelRegisterCallback"
+    ]
+  },
+  "twilightforest/block/BlockTFCinderLog": {
+    "name": "twilightforest/block/BlockTFCinderLog",
+    "interfaces": [
+      "twilightforest/client/ModelRegisterCallback"
+    ]
+  },
+  "twilightforest/block/BlockTFCompressed": {
+    "name": "twilightforest/block/BlockTFCompressed",
+    "interfaces": [
+      "twilightforest/client/ModelRegisterCallback"
+    ]
+  },
+  "twilightforest/block/BlockTFDarkLeaves": {
+    "name": "twilightforest/block/BlockTFDarkLeaves",
+    "interfaces": [
+      "twilightforest/client/ModelRegisterCallback"
+    ]
+  },
+  "twilightforest/block/BlockTFDeadrock": {
+    "name": "twilightforest/block/BlockTFDeadrock",
+    "interfaces": [
+      "twilightforest/client/ModelRegisterCallback"
+    ]
+  },
+  "twilightforest/block/BlockTFDiagonal": {
+    "name": "twilightforest/block/BlockTFDiagonal",
+    "interfaces": [
+      "twilightforest/client/ModelRegisterCallback"
+    ]
+  },
+  "twilightforest/block/BlockTFDoor": {
+    "name": "twilightforest/block/BlockTFDoor",
+    "interfaces": [
+      "twilightforest/client/ModelRegisterCallback"
+    ]
+  },
+  "twilightforest/block/BlockTFExperiment115": {
+    "name": "twilightforest/block/BlockTFExperiment115",
+    "interfaces": [
+      "twilightforest/client/ModelRegisterCallback"
+    ]
+  },
+  "twilightforest/block/BlockTFFence": {
+    "name": "twilightforest/block/BlockTFFence",
+    "interfaces": [
+      "twilightforest/client/ModelRegisterCallback"
+    ]
+  },
+  "twilightforest/block/BlockTFFenceGate": {
+    "name": "twilightforest/block/BlockTFFenceGate",
+    "interfaces": [
+      "twilightforest/client/ModelRegisterCallback"
+    ]
+  },
+  "twilightforest/block/BlockTFFireJet": {
+    "name": "twilightforest/block/BlockTFFireJet",
+    "interfaces": [
+      "twilightforest/client/ModelRegisterCallback"
+    ]
+  },
+  "twilightforest/block/BlockTFFirefly": {
+    "name": "twilightforest/block/BlockTFFirefly",
+    "interfaces": [
+      "twilightforest/client/ModelRegisterCallback"
+    ]
+  },
+  "twilightforest/block/BlockTFFireflyJar": {
+    "name": "twilightforest/block/BlockTFFireflyJar",
+    "interfaces": [
+      "twilightforest/client/ModelRegisterCallback",
+      "thaumcraft/api/crafting/IInfusionStabiliser"
+    ],
+    "annotations": [
+      {
+        "type": "CLASS",
+        "name": "Lnet/minecraftforge/fml/common/Optional$Interface;",
+        "target": "twilightforest/block/BlockTFFireflyJar",
+        "values": {
+          "iface": {
+            "value": "thaumcraft.api.crafting.IInfusionStabiliser"
+          },
+          "modid": {
+            "value": "thaumcraft"
+          }
+        }
+      }
+    ]
+  },
+  "twilightforest/block/BlockTFFluffyCloud": {
+    "name": "twilightforest/block/BlockTFFluffyCloud",
+    "interfaces": [
+      "twilightforest/client/ModelRegisterCallback"
+    ]
+  },
+  "twilightforest/block/BlockTFFluid": {
+    "name": "twilightforest/block/BlockTFFluid",
+    "interfaces": [
+      "twilightforest/client/ModelRegisterCallback"
+    ]
+  },
+  "twilightforest/block/BlockTFForceField": {
+    "name": "twilightforest/block/BlockTFForceField",
+    "interfaces": [
+      "twilightforest/client/ModelRegisterCallback"
+    ]
+  },
+  "twilightforest/block/BlockTFGiantBlock": {
+    "name": "twilightforest/block/BlockTFGiantBlock",
+    "interfaces": [
+      "twilightforest/client/ModelRegisterCallback"
+    ]
+  },
+  "twilightforest/block/BlockTFHedge": {
+    "name": "twilightforest/block/BlockTFHedge",
+    "interfaces": [
+      "twilightforest/client/ModelRegisterCallback"
+    ]
+  },
+  "twilightforest/block/BlockTFHorizontal": {
+    "name": "twilightforest/block/BlockTFHorizontal",
+    "interfaces": [
+      "twilightforest/client/ModelRegisterCallback"
+    ]
+  },
+  "twilightforest/block/BlockTFHugeGloomBlock": {
+    "name": "twilightforest/block/BlockTFHugeGloomBlock",
+    "interfaces": [
+      "twilightforest/client/ModelRegisterCallback"
+    ]
+  },
+  "twilightforest/block/BlockTFHugeLilyPad": {
+    "name": "twilightforest/block/BlockTFHugeLilyPad",
+    "interfaces": [
+      "twilightforest/client/ModelRegisterCallback"
+    ]
+  },
+  "twilightforest/block/BlockTFHugeStalk": {
+    "name": "twilightforest/block/BlockTFHugeStalk",
+    "interfaces": [
+      "twilightforest/client/ModelRegisterCallback"
+    ]
+  },
+  "twilightforest/block/BlockTFHugeWaterLily": {
+    "name": "twilightforest/block/BlockTFHugeWaterLily",
+    "interfaces": [
+      "twilightforest/client/ModelRegisterCallback"
+    ]
+  },
+  "twilightforest/block/BlockTFKnightmetalBlock": {
+    "name": "twilightforest/block/BlockTFKnightmetalBlock",
+    "interfaces": [
+      "twilightforest/client/ModelRegisterCallback"
+    ]
+  },
+  "twilightforest/block/BlockTFLadderBars": {
+    "name": "twilightforest/block/BlockTFLadderBars",
+    "interfaces": [
+      "twilightforest/client/ModelRegisterCallback"
+    ]
+  },
+  "twilightforest/block/BlockTFLeaves": {
+    "name": "twilightforest/block/BlockTFLeaves",
+    "interfaces": [
+      "twilightforest/client/ModelRegisterCallback"
+    ]
+  },
+  "twilightforest/block/BlockTFLeaves3": {
+    "name": "twilightforest/block/BlockTFLeaves3",
+    "interfaces": [
+      "twilightforest/client/ModelRegisterCallback"
+    ]
+  },
+  "twilightforest/block/BlockTFLog": {
+    "name": "twilightforest/block/BlockTFLog",
+    "interfaces": [
+      "twilightforest/client/ModelRegisterCallback"
+    ]
+  },
+  "twilightforest/block/BlockTFMagicLeaves": {
+    "name": "twilightforest/block/BlockTFMagicLeaves",
+    "interfaces": [
+      "twilightforest/client/ModelRegisterCallback"
+    ]
+  },
+  "twilightforest/block/BlockTFMagicLog": {
+    "name": "twilightforest/block/BlockTFMagicLog",
+    "interfaces": [
+      "twilightforest/client/ModelRegisterCallback"
+    ]
+  },
+  "twilightforest/block/BlockTFMazestone": {
+    "name": "twilightforest/block/BlockTFMazestone",
+    "interfaces": [
+      "twilightforest/client/ModelRegisterCallback"
+    ]
+  },
+  "twilightforest/block/BlockTFMiniatureStructure": {
+    "name": "twilightforest/block/BlockTFMiniatureStructure",
+    "interfaces": [
+      "twilightforest/client/ModelRegisterCallback"
+    ]
+  },
+  "twilightforest/block/BlockTFMoonworm": {
+    "name": "twilightforest/block/BlockTFMoonworm",
+    "interfaces": [
+      "twilightforest/client/ModelRegisterCallback"
+    ]
+  },
+  "twilightforest/block/BlockTFNagastone": {
+    "name": "twilightforest/block/BlockTFNagastone",
+    "interfaces": [
+      "twilightforest/client/ModelRegisterCallback"
+    ]
+  },
+  "twilightforest/block/BlockTFNagastoneEtched": {
+    "name": "twilightforest/block/BlockTFNagastoneEtched",
+    "interfaces": [
+      "twilightforest/client/ModelRegisterCallback"
+    ]
+  },
+  "twilightforest/block/BlockTFNagastonePillar": {
+    "name": "twilightforest/block/BlockTFNagastonePillar",
+    "interfaces": [
+      "twilightforest/client/ModelRegisterCallback"
+    ]
+  },
+  "twilightforest/block/BlockTFNagastoneStairs": {
+    "name": "twilightforest/block/BlockTFNagastoneStairs",
+    "interfaces": [
+      "twilightforest/client/ModelRegisterCallback"
+    ]
+  },
+  "twilightforest/block/BlockTFNagastoneStairs$LeftRight": {
+    "name": "twilightforest/block/BlockTFNagastoneStairs$LeftRight",
+    "interfaces": [
+      "net/minecraft/util/IStringSerializable"
+    ]
+  },
+  "twilightforest/block/BlockTFPillar": {
+    "name": "twilightforest/block/BlockTFPillar",
+    "interfaces": [
+      "twilightforest/client/ModelRegisterCallback"
+    ]
+  },
+  "twilightforest/block/BlockTFPlant": {
+    "name": "twilightforest/block/BlockTFPlant",
+    "interfaces": [
+      "net/minecraftforge/common/IShearable",
+      "twilightforest/client/ModelRegisterCallback"
+    ]
+  },
+  "twilightforest/block/BlockTFPressurePlate": {
+    "name": "twilightforest/block/BlockTFPressurePlate",
+    "interfaces": [
+      "twilightforest/client/ModelRegisterCallback"
+    ]
+  },
+  "twilightforest/block/BlockTFRoots": {
+    "name": "twilightforest/block/BlockTFRoots",
+    "interfaces": [
+      "twilightforest/client/ModelRegisterCallback"
+    ]
+  },
+  "twilightforest/block/BlockTFSapling": {
+    "name": "twilightforest/block/BlockTFSapling",
+    "interfaces": [
+      "net/minecraft/block/IGrowable",
+      "twilightforest/client/ModelRegisterCallback"
+    ]
+  },
+  "twilightforest/block/BlockTFShield": {
+    "name": "twilightforest/block/BlockTFShield",
+    "interfaces": [
+      "twilightforest/client/ModelRegisterCallback"
+    ]
+  },
+  "twilightforest/block/BlockTFSlab": {
+    "name": "twilightforest/block/BlockTFSlab",
+    "interfaces": [
+      "twilightforest/client/ModelRegisterCallback"
+    ]
+  },
+  "twilightforest/block/BlockTFSlider": {
+    "name": "twilightforest/block/BlockTFSlider",
+    "interfaces": [
+      "twilightforest/client/ModelRegisterCallback"
+    ]
+  },
+  "twilightforest/block/BlockTFSpiralBrick": {
+    "name": "twilightforest/block/BlockTFSpiralBrick",
+    "interfaces": [
+      "twilightforest/client/ModelRegisterCallback"
+    ]
+  },
+  "twilightforest/block/BlockTFStairs": {
+    "name": "twilightforest/block/BlockTFStairs",
+    "interfaces": [
+      "twilightforest/client/ModelRegisterCallback"
+    ]
+  },
+  "twilightforest/block/BlockTFThornRose": {
+    "name": "twilightforest/block/BlockTFThornRose",
+    "interfaces": [
+      "twilightforest/client/ModelRegisterCallback"
+    ]
+  },
+  "twilightforest/block/BlockTFThorns": {
+    "name": "twilightforest/block/BlockTFThorns",
+    "interfaces": [
+      "twilightforest/client/ModelRegisterCallback"
+    ]
+  },
+  "twilightforest/block/BlockTFTowerDevice": {
+    "name": "twilightforest/block/BlockTFTowerDevice",
+    "interfaces": [
+      "twilightforest/client/ModelRegisterCallback"
+    ]
+  },
+  "twilightforest/block/BlockTFTowerTranslucent": {
+    "name": "twilightforest/block/BlockTFTowerTranslucent",
+    "interfaces": [
+      "twilightforest/client/ModelRegisterCallback"
+    ]
+  },
+  "twilightforest/block/BlockTFTowerWood": {
+    "name": "twilightforest/block/BlockTFTowerWood",
+    "interfaces": [
+      "twilightforest/client/ModelRegisterCallback"
+    ]
+  },
+  "twilightforest/block/BlockTFTrapDoor": {
+    "name": "twilightforest/block/BlockTFTrapDoor",
+    "interfaces": [
+      "twilightforest/client/ModelRegisterCallback"
+    ]
+  },
+  "twilightforest/block/BlockTFTrollRoot": {
+    "name": "twilightforest/block/BlockTFTrollRoot",
+    "interfaces": [
+      "net/minecraftforge/common/IShearable",
+      "twilightforest/client/ModelRegisterCallback"
+    ]
+  },
+  "twilightforest/block/BlockTFTrollSteinn": {
+    "name": "twilightforest/block/BlockTFTrollSteinn",
+    "interfaces": [
+      "twilightforest/client/ModelRegisterCallback"
+    ]
+  },
+  "twilightforest/block/BlockTFTrophy": {
+    "name": "twilightforest/block/BlockTFTrophy",
+    "interfaces": [
+      "twilightforest/client/ModelRegisterCallback",
+      "thaumcraft/api/crafting/IInfusionStabiliser"
+    ],
+    "annotations": [
+      {
+        "type": "CLASS",
+        "name": "Lnet/minecraftforge/fml/common/Optional$Interface;",
+        "target": "twilightforest/block/BlockTFTrophy",
+        "values": {
+          "iface": {
+            "value": "thaumcraft.api.crafting.IInfusionStabiliser"
+          },
+          "modid": {
+            "value": "thaumcraft"
+          }
+        }
+      }
+    ]
+  },
+  "twilightforest/block/BlockTFTrophyPedestal": {
+    "name": "twilightforest/block/BlockTFTrophyPedestal",
+    "interfaces": [
+      "twilightforest/client/ModelRegisterCallbackCTM",
+      "thaumcraft/api/crafting/IInfusionStabiliser"
+    ],
+    "annotations": [
+      {
+        "type": "CLASS",
+        "name": "Lnet/minecraftforge/fml/common/Optional$Interface;",
+        "target": "twilightforest/block/BlockTFTrophyPedestal",
+        "values": {
+          "iface": {
+            "value": "thaumcraft.api.crafting.IInfusionStabiliser"
+          },
+          "modid": {
+            "value": "thaumcraft"
+          }
+        }
+      }
+    ]
+  },
+  "twilightforest/block/BlockTFUberousSoil": {
+    "name": "twilightforest/block/BlockTFUberousSoil",
+    "interfaces": [
+      "net/minecraft/block/IGrowable",
+      "twilightforest/client/ModelRegisterCallback"
+    ]
+  },
+  "twilightforest/block/BlockTFUncraftingTable": {
+    "name": "twilightforest/block/BlockTFUncraftingTable",
+    "interfaces": [
+      "twilightforest/client/ModelRegisterCallback"
+    ]
+  },
+  "twilightforest/block/BlockTFUnderBrick": {
+    "name": "twilightforest/block/BlockTFUnderBrick",
+    "interfaces": [
+      "twilightforest/client/ModelRegisterCallback"
+    ]
+  },
+  "twilightforest/block/BlockTFWallPillar": {
+    "name": "twilightforest/block/BlockTFWallPillar",
+    "interfaces": [
+      "twilightforest/client/ModelRegisterCallbackCTM"
+    ]
+  },
+  "twilightforest/block/BlockTFWispyCloud": {
+    "name": "twilightforest/block/BlockTFWispyCloud",
+    "interfaces": [
+      "twilightforest/client/ModelRegisterCallback"
+    ]
+  },
+  "twilightforest/block/RegisterBlockEvent": {
+    "name": "twilightforest/block/RegisterBlockEvent",
+    "annotations": [
+      {
+        "type": "CLASS",
+        "name": "Lnet/minecraftforge/fml/common/Mod$EventBusSubscriber;",
+        "target": "twilightforest/block/RegisterBlockEvent",
+        "values": {
+          "modid": {
+            "value": "twilightforest"
+          }
+        }
+      },
+      {
+        "type": "METHOD",
+        "name": "Lnet/minecraftforge/fml/common/eventhandler/SubscribeEvent;",
+        "target": "onRegisterBlocks(Lnet/minecraftforge/event/RegistryEvent$Register;)V"
+      }
+    ]
+  },
+  "twilightforest/block/TFBlocks": {
+    "name": "twilightforest/block/TFBlocks",
+    "annotations": [
+      {
+        "type": "CLASS",
+        "name": "Lnet/minecraftforge/fml/common/registry/GameRegistry$ObjectHolder;",
+        "target": "twilightforest/block/TFBlocks",
+        "value": {
+          "value": "twilightforest"
+        }
+      }
+    ]
+  },
+  "twilightforest/block/package-info": {
+    "name": "twilightforest/block/package-info",
+    "annotations": [
+      {
+        "type": "CLASS",
+        "name": "Lmcp/MethodsReturnNonnullByDefault;",
+        "target": "twilightforest/block/package-info"
+      }
+    ]
+  },
+  "twilightforest/capabilities/CapabilityList": {
+    "name": "twilightforest/capabilities/CapabilityList",
+    "annotations": [
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/common/capabilities/CapabilityInject;",
+        "target": "SHIELDS",
+        "value": {
+          "type": "CLASS",
+          "value": "Ltwilightforest/capabilities/shield/IShieldCapability;"
+        }
+      },
+      {
+        "type": "METHOD",
+        "name": "Lnet/minecraftforge/fml/common/eventhandler/SubscribeEvent;",
+        "target": "attachEntityCapability(Lnet/minecraftforge/event/AttachCapabilitiesEvent;)V"
+      }
+    ]
+  },
+  "twilightforest/capabilities/CapabilityList$1": {
+    "name": "twilightforest/capabilities/CapabilityList$1",
+    "interfaces": [
+      "net/minecraftforge/common/capabilities/ICapabilitySerializable"
+    ]
+  },
+  "twilightforest/capabilities/shield/ShieldCapabilityHandler": {
+    "name": "twilightforest/capabilities/shield/ShieldCapabilityHandler",
+    "interfaces": [
+      "twilightforest/capabilities/shield/IShieldCapability"
+    ]
+  },
+  "twilightforest/capabilities/shield/ShieldCapabilityStorage": {
+    "name": "twilightforest/capabilities/shield/ShieldCapabilityStorage",
+    "interfaces": [
+      "net/minecraftforge/common/capabilities/Capability$IStorage"
+    ]
+  },
+  "twilightforest/client/ColorHandler": {
+    "name": "twilightforest/client/ColorHandler",
+    "annotations": [
+      {
+        "type": "CLASS",
+        "name": "Lnet/minecraftforge/fml/common/Mod$EventBusSubscriber;",
+        "target": "twilightforest/client/ColorHandler",
+        "values": {
+          "modid": {
+            "value": "twilightforest"
+          },
+          "value": {
+            "type": "ENUM",
+            "values": [
+              "Lnet/minecraftforge/fml/relauncher/Side;/CLIENT"
+            ]
+          }
+        }
+      },
+      {
+        "type": "METHOD",
+        "name": "Lnet/minecraftforge/fml/common/eventhandler/SubscribeEvent;",
+        "target": "registerBlockColors(Lnet/minecraftforge/client/event/ColorHandlerEvent$Block;)V"
+      },
+      {
+        "type": "METHOD",
+        "name": "Lnet/minecraftforge/fml/common/eventhandler/SubscribeEvent;",
+        "target": "registerItemColors(Lnet/minecraftforge/client/event/ColorHandlerEvent$Item;)V"
+      }
+    ]
+  },
+  "twilightforest/client/FogHandler": {
+    "name": "twilightforest/client/FogHandler",
+    "annotations": [
+      {
+        "type": "CLASS",
+        "name": "Lnet/minecraftforge/fml/common/Mod$EventBusSubscriber;",
+        "target": "twilightforest/client/FogHandler",
+        "values": {
+          "modid": {
+            "value": "twilightforest"
+          },
+          "value": {
+            "type": "ENUM",
+            "values": [
+              "Lnet/minecraftforge/fml/relauncher/Side;/CLIENT"
+            ]
+          }
+        }
+      },
+      {
+        "type": "METHOD",
+        "name": "Lnet/minecraftforge/fml/common/eventhandler/SubscribeEvent;",
+        "target": "fogColors(Lnet/minecraftforge/client/event/EntityViewRenderEvent$FogColors;)V"
+      },
+      {
+        "type": "METHOD",
+        "name": "Lnet/minecraftforge/fml/common/eventhandler/SubscribeEvent;",
+        "target": "fog(Lnet/minecraftforge/client/event/EntityViewRenderEvent$RenderFogEvent;)V"
+      }
+    ]
+  },
+  "twilightforest/client/LoadingScreenListener": {
+    "name": "twilightforest/client/LoadingScreenListener",
+    "annotations": [
+      {
+        "type": "METHOD",
+        "name": "Lnet/minecraftforge/fml/common/eventhandler/SubscribeEvent;",
+        "target": "onPlayerTick(Lnet/minecraftforge/fml/common/gameevent/TickEvent$PlayerTickEvent;)V"
+      },
+      {
+        "type": "METHOD",
+        "name": "Lnet/minecraftforge/fml/common/eventhandler/SubscribeEvent;",
+        "target": "onOpenGui(Lnet/minecraftforge/client/event/GuiOpenEvent;)V"
+      }
+    ]
+  },
+  "twilightforest/client/ModelRegisterCallbackCTM": {
+    "name": "twilightforest/client/ModelRegisterCallbackCTM",
+    "interfaces": [
+      "twilightforest/client/ModelRegisterCallback"
+    ]
+  },
+  "twilightforest/client/ModelRegistrationHandler": {
+    "name": "twilightforest/client/ModelRegistrationHandler",
+    "annotations": [
+      {
+        "type": "CLASS",
+        "name": "Lnet/minecraftforge/fml/common/Mod$EventBusSubscriber;",
+        "target": "twilightforest/client/ModelRegistrationHandler",
+        "values": {
+          "modid": {
+            "value": "twilightforest"
+          },
+          "value": {
+            "type": "ENUM",
+            "values": [
+              "Lnet/minecraftforge/fml/relauncher/Side;/CLIENT"
+            ]
+          }
+        }
+      },
+      {
+        "type": "METHOD",
+        "name": "Lnet/minecraftforge/fml/common/eventhandler/SubscribeEvent;",
+        "target": "onModelRegistryReady(Lnet/minecraftforge/client/event/ModelRegistryEvent;)V"
+      }
+    ]
+  },
+  "twilightforest/client/TFClientEvents": {
+    "name": "twilightforest/client/TFClientEvents",
+    "annotations": [
+      {
+        "type": "CLASS",
+        "name": "Lnet/minecraftforge/fml/common/Mod$EventBusSubscriber;",
+        "target": "twilightforest/client/TFClientEvents",
+        "values": {
+          "modid": {
+            "value": "twilightforest"
+          },
+          "value": {
+            "type": "ENUM",
+            "values": [
+              "Lnet/minecraftforge/fml/relauncher/Side;/CLIENT"
+            ]
+          }
+        }
+      },
+      {
+        "type": "METHOD",
+        "name": "Lnet/minecraftforge/fml/common/eventhandler/SubscribeEvent;",
+        "target": "texStitch(Lnet/minecraftforge/client/event/TextureStitchEvent$Pre;)V"
+      },
+      {
+        "type": "METHOD",
+        "name": "Lnet/minecraftforge/fml/common/eventhandler/SubscribeEvent;",
+        "target": "preOverlay(Lnet/minecraftforge/client/event/RenderGameOverlayEvent$Pre;)Z"
+      },
+      {
+        "type": "METHOD",
+        "name": "Lnet/minecraftforge/fml/common/eventhandler/SubscribeEvent;",
+        "target": "renderLivingPost(Lnet/minecraftforge/client/event/RenderLivingEvent$Post;)V"
+      },
+      {
+        "type": "METHOD",
+        "name": "Lnet/minecraftforge/fml/common/eventhandler/SubscribeEvent;",
+        "target": "renderWorldLast(Lnet/minecraftforge/client/event/RenderWorldLastEvent;)V"
+      },
+      {
+        "type": "METHOD",
+        "name": "Lnet/minecraftforge/fml/common/eventhandler/SubscribeEvent;",
+        "target": "renderTick(Lnet/minecraftforge/fml/common/gameevent/TickEvent$RenderTickEvent;)V"
+      },
+      {
+        "type": "METHOD",
+        "name": "Lnet/minecraftforge/fml/common/eventhandler/SubscribeEvent;",
+        "target": "clientTick(Lnet/minecraftforge/fml/common/gameevent/TickEvent$ClientTickEvent;)V"
+      }
+    ]
+  },
+  "twilightforest/client/model/baked/BakedMossModel": {
+    "name": "twilightforest/client/model/baked/BakedMossModel",
+    "interfaces": [
+      "net/minecraft/client/renderer/block/model/IBakedModel"
+    ]
+  },
+  "twilightforest/client/model/item/BuiltInItemModel": {
+    "name": "twilightforest/client/model/item/BuiltInItemModel",
+    "interfaces": [
+      "net/minecraft/client/renderer/block/model/IBakedModel"
+    ]
+  },
+  "twilightforest/client/model/item/ShaderGrabbagStackRenderer": {
+    "name": "twilightforest/client/model/item/ShaderGrabbagStackRenderer",
+    "annotations": [
+      {
+        "type": "METHOD",
+        "name": "Lnet/minecraftforge/fml/common/eventhandler/SubscribeEvent;",
+        "target": "onModelBake(Lnet/minecraftforge/client/event/ModelBakeEvent;)V"
+      }
+    ]
+  },
+  "twilightforest/client/model/item/package-info": {
+    "name": "twilightforest/client/model/item/package-info",
+    "annotations": [
+      {
+        "type": "CLASS",
+        "name": "Lmcp/MethodsReturnNonnullByDefault;",
+        "target": "twilightforest/client/model/item/package-info"
+      }
+    ]
+  },
+  "twilightforest/client/renderer/entity/LayerShields": {
+    "name": "twilightforest/client/renderer/entity/LayerShields",
+    "interfaces": [
+      "net/minecraft/client/renderer/entity/layers/LayerRenderer"
+    ]
+  },
+  "twilightforest/client/renderer/entity/NagaEyelidsLayer": {
+    "name": "twilightforest/client/renderer/entity/NagaEyelidsLayer",
+    "interfaces": [
+      "net/minecraft/client/renderer/entity/layers/LayerRenderer"
+    ]
+  },
+  "twilightforest/client/renderer/entity/RenderTFMinoshroom$LayerMinoshroomMushroom": {
+    "name": "twilightforest/client/renderer/entity/RenderTFMinoshroom$LayerMinoshroomMushroom",
+    "interfaces": [
+      "net/minecraft/client/renderer/entity/layers/LayerRenderer"
+    ]
+  },
+  "twilightforest/client/renderer/entity/RenderTFQuestRam$LayerGlowingLines": {
+    "name": "twilightforest/client/renderer/entity/RenderTFQuestRam$LayerGlowingLines",
+    "interfaces": [
+      "net/minecraft/client/renderer/entity/layers/LayerRenderer"
+    ]
+  },
+  "twilightforest/client/renderer/entity/RenderTFSlimeBeetle$LayerInner": {
+    "name": "twilightforest/client/renderer/entity/RenderTFSlimeBeetle$LayerInner",
+    "interfaces": [
+      "net/minecraft/client/renderer/entity/layers/LayerRenderer"
+    ]
+  },
+  "twilightforest/client/renderer/entity/RenderTFWraith$LayerWraith": {
+    "name": "twilightforest/client/renderer/entity/RenderTFWraith$LayerWraith",
+    "interfaces": [
+      "net/minecraft/client/renderer/entity/layers/LayerRenderer"
+    ]
+  },
+  "twilightforest/client/renderer/tileentity/TileEntityTFTrophyRenderer": {
+    "name": "twilightforest/client/renderer/tileentity/TileEntityTFTrophyRenderer",
+    "annotations": [
+      {
+        "type": "METHOD",
+        "name": "Lnet/minecraftforge/fml/common/eventhandler/SubscribeEvent;",
+        "target": "onModelBake(Lnet/minecraftforge/client/event/ModelBakeEvent;)V"
+      }
+    ]
+  },
+  "twilightforest/client/renderer/tileentity/package-info": {
+    "name": "twilightforest/client/renderer/tileentity/package-info",
+    "annotations": [
+      {
+        "type": "CLASS",
+        "name": "Lmcp/MethodsReturnNonnullByDefault;",
+        "target": "twilightforest/client/renderer/tileentity/package-info"
+      }
+    ]
+  },
+  "twilightforest/client/shader/package-info": {
+    "name": "twilightforest/client/shader/package-info",
+    "annotations": [
+      {
+        "type": "CLASS",
+        "name": "Lmcp/MethodsReturnNonnullByDefault;",
+        "target": "twilightforest/client/shader/package-info"
+      }
+    ]
+  },
+  "twilightforest/client/texture/type/TextureTypeCTMEast": {
+    "name": "twilightforest/client/texture/type/TextureTypeCTMEast",
+    "annotations": [
+      {
+        "type": "CLASS",
+        "name": "Lteam/chisel/ctm/api/texture/TextureType;",
+        "target": "twilightforest/client/texture/type/TextureTypeCTMEast",
+        "value": {
+          "value": "ctm_tf_east"
+        }
+      }
+    ]
+  },
+  "twilightforest/client/texture/type/TextureTypeCTMNorth": {
+    "name": "twilightforest/client/texture/type/TextureTypeCTMNorth",
+    "annotations": [
+      {
+        "type": "CLASS",
+        "name": "Lteam/chisel/ctm/api/texture/TextureType;",
+        "target": "twilightforest/client/texture/type/TextureTypeCTMNorth",
+        "value": {
+          "value": "ctm_tf_north"
+        }
+      }
+    ]
+  },
+  "twilightforest/client/texture/type/TextureTypeCTMSouth": {
+    "name": "twilightforest/client/texture/type/TextureTypeCTMSouth",
+    "annotations": [
+      {
+        "type": "CLASS",
+        "name": "Lteam/chisel/ctm/api/texture/TextureType;",
+        "target": "twilightforest/client/texture/type/TextureTypeCTMSouth",
+        "value": {
+          "value": "ctm_tf_south"
+        }
+      }
+    ]
+  },
+  "twilightforest/client/texture/type/TextureTypeCTMWest": {
+    "name": "twilightforest/client/texture/type/TextureTypeCTMWest",
+    "annotations": [
+      {
+        "type": "CLASS",
+        "name": "Lteam/chisel/ctm/api/texture/TextureType;",
+        "target": "twilightforest/client/texture/type/TextureTypeCTMWest",
+        "value": {
+          "value": "ctm_tf_west"
+        }
+      }
+    ]
+  },
+  "twilightforest/compat/Baubles$BasicBaubleProvider": {
+    "name": "twilightforest/compat/Baubles$BasicBaubleProvider",
+    "interfaces": [
+      "net/minecraftforge/common/capabilities/ICapabilityProvider"
+    ]
+  },
+  "twilightforest/compat/JEI": {
+    "name": "twilightforest/compat/JEI",
+    "interfaces": [
+      "mezz/jei/api/IModPlugin"
+    ],
+    "annotations": [
+      {
+        "type": "CLASS",
+        "name": "Lmezz/jei/api/JEIPlugin;",
+        "target": "twilightforest/compat/JEI"
+      }
+    ]
+  },
+  "twilightforest/compat/Thaumcraft": {
+    "name": "twilightforest/compat/Thaumcraft",
+    "annotations": [
+      {
+        "type": "METHOD",
+        "name": "Lnet/minecraftforge/fml/common/eventhandler/SubscribeEvent;",
+        "target": "registerAspects(Lthaumcraft/api/aspects/AspectRegistryEvent;)V"
+      }
+    ]
+  },
+  "twilightforest/compat/UncraftingRecipeTransferHandler": {
+    "name": "twilightforest/compat/UncraftingRecipeTransferHandler",
+    "interfaces": [
+      "mezz/jei/api/recipe/transfer/IRecipeTransferInfo"
+    ]
+  },
+  "twilightforest/compat/forestry/BeeBranchRegister": {
+    "name": "twilightforest/compat/forestry/BeeBranchRegister",
+    "interfaces": [
+      "forestry/core/genetics/IBranchDefinition"
+    ]
+  },
+  "twilightforest/compat/forestry/BeeRegister": {
+    "name": "twilightforest/compat/forestry/BeeRegister",
+    "interfaces": [
+      "forestry/apiculture/genetics/IBeeDefinition"
+    ]
+  },
+  "twilightforest/compat/ie/ItemTFShader": {
+    "name": "twilightforest/compat/ie/ItemTFShader",
+    "interfaces": [
+      "blusunrize/immersiveengineering/api/shader/IShaderItem",
+      "twilightforest/client/ModelRegisterCallback"
+    ],
+    "annotations": [
+      {
+        "type": "CLASS",
+        "name": "Lnet/minecraftforge/fml/common/Optional$Interface;",
+        "target": "twilightforest/compat/ie/ItemTFShader",
+        "values": {
+          "iface": {
+            "value": "blusunrize.immersiveengineering.api.shader.IShaderItem"
+          },
+          "modid": {
+            "value": "immersiveengineering"
+          }
+        }
+      },
+      {
+        "type": "METHOD",
+        "name": "Lnet/minecraftforge/fml/common/Optional$Method;",
+        "target": "getShaderCase(Lnet/minecraft/item/ItemStack;Lnet/minecraft/item/ItemStack;Ljava/lang/String;)Lblusunrize/immersiveengineering/api/shader/ShaderCase;",
+        "values": {
+          "modid": {
+            "value": "immersiveengineering"
+          }
+        }
+      },
+      {
+        "type": "METHOD",
+        "name": "Lnet/minecraftforge/fml/common/Optional$Method;",
+        "target": "getShaderName(Lnet/minecraft/item/ItemStack;)Ljava/lang/String;",
+        "values": {
+          "modid": {
+            "value": "immersiveengineering"
+          }
+        }
+      }
+    ]
+  },
+  "twilightforest/compat/ie/ItemTFShaderGrabbag": {
+    "name": "twilightforest/compat/ie/ItemTFShaderGrabbag",
+    "interfaces": [
+      "twilightforest/client/ModelRegisterCallback"
+    ]
+  },
+  "twilightforest/compat/ie/package-info": {
+    "name": "twilightforest/compat/ie/package-info",
+    "annotations": [
+      {
+        "type": "CLASS",
+        "name": "Lmcp/MethodsReturnNonnullByDefault;",
+        "target": "twilightforest/compat/ie/package-info"
+      }
+    ]
+  },
+  "twilightforest/compat/package-info": {
+    "name": "twilightforest/compat/package-info",
+    "annotations": [
+      {
+        "type": "CLASS",
+        "name": "Lmcp/MethodsReturnNonnullByDefault;",
+        "target": "twilightforest/compat/package-info"
+      }
+    ]
+  },
+  "twilightforest/compat/patchouli/GalleryComponent": {
+    "name": "twilightforest/compat/patchouli/GalleryComponent",
+    "interfaces": [
+      "vazkii/patchouli/api/ICustomComponent"
+    ],
+    "annotations": [
+      {
+        "type": "FIELD",
+        "name": "Lcom/google/gson/annotations/SerializedName;",
+        "target": "xCount",
+        "value": {
+          "value": "table_x"
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lvazkii/patchouli/api/VariableHolder;",
+        "target": "items"
+      }
+    ]
+  },
+  "twilightforest/compat/patchouli/RevisableComponent": {
+    "name": "twilightforest/compat/patchouli/RevisableComponent",
+    "interfaces": [
+      "vazkii/patchouli/api/ICustomComponent"
+    ],
+    "annotations": [
+      {
+        "type": "FIELD",
+        "name": "Lcom/google/gson/annotations/SerializedName;",
+        "target": "advancementKey",
+        "value": {
+          "value": "advancement_key"
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lvazkii/patchouli/api/VariableHolder;",
+        "target": "advancementKey"
+      },
+      {
+        "type": "FIELD",
+        "name": "Lcom/google/gson/annotations/SerializedName;",
+        "target": "oldText",
+        "value": {
+          "value": "locked_text"
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lvazkii/patchouli/api/VariableHolder;",
+        "target": "oldText"
+      },
+      {
+        "type": "FIELD",
+        "name": "Lvazkii/patchouli/api/VariableHolder;",
+        "target": "newText"
+      },
+      {
+        "type": "FIELD",
+        "name": "Lcom/google/gson/annotations/SerializedName;",
+        "target": "newText",
+        "value": {
+          "value": "unlocked_text"
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lcom/google/gson/annotations/SerializedName;",
+        "target": "maxWidth",
+        "value": {
+          "value": "max_width"
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lcom/google/gson/annotations/SerializedName;",
+        "target": "lineHeight",
+        "value": {
+          "value": "line_height"
+        }
+      }
+    ]
+  },
+  "twilightforest/compat/tcon/texture/GradientMapInfoDeserializer": {
+    "name": "twilightforest/compat/tcon/texture/GradientMapInfoDeserializer",
+    "annotations": [
+      {
+        "type": "FIELD",
+        "name": "Lcom/google/gson/annotations/SerializedName;",
+        "target": "serializedGradientMap",
+        "value": {
+          "value": "gradient_map"
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lcom/google/gson/annotations/SerializedName;",
+        "target": "shouldStretchMinimumMaximum",
+        "value": {
+          "value": "min_max_texture"
+        }
+      }
+    ]
+  },
+  "twilightforest/entity/EntityTFAdherent": {
+    "name": "twilightforest/entity/EntityTFAdherent",
+    "interfaces": [
+      "net/minecraft/entity/IRangedAttackMob",
+      "twilightforest/entity/ITFCharger"
+    ]
+  },
+  "twilightforest/entity/EntityTFArrow": {
+    "name": "twilightforest/entity/EntityTFArrow",
+    "interfaces": [
+      "twilightforest/entity/ITFProjectile"
+    ]
+  },
+  "twilightforest/entity/EntityTFBlockGoblin": {
+    "name": "twilightforest/entity/EntityTFBlockGoblin",
+    "interfaces": [
+      "net/minecraft/entity/IEntityMultiPart"
+    ]
+  },
+  "twilightforest/entity/EntityTFChainBlock": {
+    "name": "twilightforest/entity/EntityTFChainBlock",
+    "interfaces": [
+      "net/minecraft/entity/IEntityMultiPart",
+      "net/minecraftforge/fml/common/registry/IEntityAdditionalSpawnData"
+    ]
+  },
+  "twilightforest/entity/EntityTFDeathTome": {
+    "name": "twilightforest/entity/EntityTFDeathTome",
+    "interfaces": [
+      "net/minecraft/entity/IRangedAttackMob"
+    ]
+  },
+  "twilightforest/entity/EntityTFFireBeetle": {
+    "name": "twilightforest/entity/EntityTFFireBeetle",
+    "interfaces": [
+      "twilightforest/entity/IBreathAttacker"
+    ]
+  },
+  "twilightforest/entity/EntityTFHostileWolf": {
+    "name": "twilightforest/entity/EntityTFHostileWolf",
+    "interfaces": [
+      "net/minecraft/entity/monster/IMob"
+    ]
+  },
+  "twilightforest/entity/EntityTFIceShooter": {
+    "name": "twilightforest/entity/EntityTFIceShooter",
+    "interfaces": [
+      "net/minecraft/entity/IRangedAttackMob"
+    ]
+  },
+  "twilightforest/entity/EntityTFMinotaur": {
+    "name": "twilightforest/entity/EntityTFMinotaur",
+    "interfaces": [
+      "twilightforest/entity/ITFCharger"
+    ]
+  },
+  "twilightforest/entity/EntityTFNatureBolt": {
+    "name": "twilightforest/entity/EntityTFNatureBolt",
+    "interfaces": [
+      "twilightforest/entity/ITFProjectile"
+    ]
+  },
+  "twilightforest/entity/EntityTFPinchBeetle": {
+    "name": "twilightforest/entity/EntityTFPinchBeetle",
+    "interfaces": [
+      "twilightforest/entity/IHostileMount"
+    ]
+  },
+  "twilightforest/entity/EntityTFSlideBlock": {
+    "name": "twilightforest/entity/EntityTFSlideBlock",
+    "interfaces": [
+      "net/minecraftforge/fml/common/registry/IEntityAdditionalSpawnData"
+    ]
+  },
+  "twilightforest/entity/EntityTFSlimeBeetle": {
+    "name": "twilightforest/entity/EntityTFSlimeBeetle",
+    "interfaces": [
+      "net/minecraft/entity/IRangedAttackMob"
+    ]
+  },
+  "twilightforest/entity/EntityTFThrowable": {
+    "name": "twilightforest/entity/EntityTFThrowable",
+    "interfaces": [
+      "twilightforest/entity/ITFProjectile"
+    ]
+  },
+  "twilightforest/entity/EntityTFTroll": {
+    "name": "twilightforest/entity/EntityTFTroll",
+    "interfaces": [
+      "net/minecraft/entity/IRangedAttackMob"
+    ]
+  },
+  "twilightforest/entity/EntityTFWinterWolf": {
+    "name": "twilightforest/entity/EntityTFWinterWolf",
+    "interfaces": [
+      "twilightforest/entity/IBreathAttacker"
+    ]
+  },
+  "twilightforest/entity/EntityTFWraith": {
+    "name": "twilightforest/entity/EntityTFWraith",
+    "interfaces": [
+      "net/minecraft/entity/monster/IMob"
+    ]
+  },
+  "twilightforest/entity/EntityTFYeti": {
+    "name": "twilightforest/entity/EntityTFYeti",
+    "interfaces": [
+      "twilightforest/entity/IHostileMount"
+    ]
+  },
+  "twilightforest/entity/ITFProjectile": {
+    "name": "twilightforest/entity/ITFProjectile",
+    "interfaces": [
+      "net/minecraftforge/fml/common/registry/IThrowableEntity"
+    ]
+  },
+  "twilightforest/entity/TFEntities": {
+    "name": "twilightforest/entity/TFEntities",
+    "annotations": [
+      {
+        "type": "CLASS",
+        "name": "Lnet/minecraftforge/fml/common/Mod$EventBusSubscriber;",
+        "target": "twilightforest/entity/TFEntities",
+        "values": {
+          "modid": {
+            "value": "twilightforest"
+          }
+        }
+      },
+      {
+        "type": "METHOD",
+        "name": "Lnet/minecraftforge/fml/common/eventhandler/SubscribeEvent;",
+        "target": "registerEntities(Lnet/minecraftforge/event/RegistryEvent$Register;)V"
+      }
+    ]
+  },
+  "twilightforest/entity/ai/EntityAITFFindEntityNearestPlayer$1": {
+    "name": "twilightforest/entity/ai/EntityAITFFindEntityNearestPlayer$1",
+    "interfaces": [
+      "com/google/common/base/Predicate"
+    ]
+  },
+  "twilightforest/entity/boss/EntityTFHydra": {
+    "name": "twilightforest/entity/boss/EntityTFHydra",
+    "interfaces": [
+      "net/minecraft/entity/IEntityMultiPart",
+      "net/minecraft/entity/monster/IMob"
+    ]
+  },
+  "twilightforest/entity/boss/EntityTFKnightPhantom": {
+    "name": "twilightforest/entity/boss/EntityTFKnightPhantom",
+    "interfaces": [
+      "net/minecraft/entity/monster/IMob"
+    ]
+  },
+  "twilightforest/entity/boss/EntityTFNaga": {
+    "name": "twilightforest/entity/boss/EntityTFNaga",
+    "interfaces": [
+      "net/minecraft/entity/IEntityMultiPart"
+    ]
+  },
+  "twilightforest/entity/boss/EntityTFSnowQueen": {
+    "name": "twilightforest/entity/boss/EntityTFSnowQueen",
+    "interfaces": [
+      "net/minecraft/entity/IEntityMultiPart",
+      "twilightforest/entity/IBreathAttacker"
+    ]
+  },
+  "twilightforest/entity/boss/EntityTFUrGhastFireball": {
+    "name": "twilightforest/entity/boss/EntityTFUrGhastFireball",
+    "interfaces": [
+      "twilightforest/entity/ITFProjectile"
+    ]
+  },
+  "twilightforest/entity/boss/EntityTFYetiAlpha": {
+    "name": "twilightforest/entity/boss/EntityTFYetiAlpha",
+    "interfaces": [
+      "net/minecraft/entity/IRangedAttackMob",
+      "twilightforest/entity/IHostileMount"
+    ]
+  },
+  "twilightforest/entity/boss/package-info": {
+    "name": "twilightforest/entity/boss/package-info",
+    "annotations": [
+      {
+        "type": "CLASS",
+        "name": "Lmcp/MethodsReturnNonnullByDefault;",
+        "target": "twilightforest/entity/boss/package-info"
+      }
+    ]
+  },
+  "twilightforest/entity/package-info": {
+    "name": "twilightforest/entity/package-info",
+    "annotations": [
+      {
+        "type": "CLASS",
+        "name": "Lmcp/MethodsReturnNonnullByDefault;",
+        "target": "twilightforest/entity/package-info"
+      }
+    ]
+  },
+  "twilightforest/entity/passive/EntityTFBunny": {
+    "name": "twilightforest/entity/passive/EntityTFBunny",
+    "interfaces": [
+      "net/minecraft/entity/passive/IAnimals"
+    ]
+  },
+  "twilightforest/entity/passive/EntityTFSquirrel": {
+    "name": "twilightforest/entity/passive/EntityTFSquirrel",
+    "interfaces": [
+      "net/minecraft/entity/passive/IAnimals"
+    ]
+  },
+  "twilightforest/enums/BossVariant": {
+    "name": "twilightforest/enums/BossVariant",
+    "interfaces": [
+      "net/minecraft/util/IStringSerializable"
+    ]
+  },
+  "twilightforest/enums/CastleBrickVariant": {
+    "name": "twilightforest/enums/CastleBrickVariant",
+    "interfaces": [
+      "net/minecraft/util/IStringSerializable"
+    ]
+  },
+  "twilightforest/enums/CastlePillarVariant": {
+    "name": "twilightforest/enums/CastlePillarVariant",
+    "interfaces": [
+      "net/minecraft/util/IStringSerializable"
+    ]
+  },
+  "twilightforest/enums/CompressedVariant": {
+    "name": "twilightforest/enums/CompressedVariant",
+    "interfaces": [
+      "net/minecraft/util/IStringSerializable"
+    ]
+  },
+  "twilightforest/enums/DeadrockVariant": {
+    "name": "twilightforest/enums/DeadrockVariant",
+    "interfaces": [
+      "net/minecraft/util/IStringSerializable"
+    ]
+  },
+  "twilightforest/enums/Diagonals": {
+    "name": "twilightforest/enums/Diagonals",
+    "interfaces": [
+      "net/minecraft/util/IStringSerializable"
+    ]
+  },
+  "twilightforest/enums/FireJetVariant": {
+    "name": "twilightforest/enums/FireJetVariant",
+    "interfaces": [
+      "net/minecraft/util/IStringSerializable"
+    ]
+  },
+  "twilightforest/enums/HedgeVariant": {
+    "name": "twilightforest/enums/HedgeVariant",
+    "interfaces": [
+      "net/minecraft/util/IStringSerializable"
+    ]
+  },
+  "twilightforest/enums/HugeLilypadPiece": {
+    "name": "twilightforest/enums/HugeLilypadPiece",
+    "interfaces": [
+      "net/minecraft/util/IStringSerializable"
+    ]
+  },
+  "twilightforest/enums/Leaves3Variant": {
+    "name": "twilightforest/enums/Leaves3Variant",
+    "interfaces": [
+      "net/minecraft/util/IStringSerializable"
+    ]
+  },
+  "twilightforest/enums/LeavesVariant": {
+    "name": "twilightforest/enums/LeavesVariant",
+    "interfaces": [
+      "net/minecraft/util/IStringSerializable"
+    ]
+  },
+  "twilightforest/enums/MagicWoodVariant": {
+    "name": "twilightforest/enums/MagicWoodVariant",
+    "interfaces": [
+      "net/minecraft/util/IStringSerializable",
+      "twilightforest/util/IMapColorSupplier"
+    ]
+  },
+  "twilightforest/enums/MazestoneVariant": {
+    "name": "twilightforest/enums/MazestoneVariant",
+    "interfaces": [
+      "net/minecraft/util/IStringSerializable"
+    ]
+  },
+  "twilightforest/enums/NagastoneVariant": {
+    "name": "twilightforest/enums/NagastoneVariant",
+    "interfaces": [
+      "net/minecraft/util/IStringSerializable"
+    ]
+  },
+  "twilightforest/enums/PlantVariant": {
+    "name": "twilightforest/enums/PlantVariant",
+    "interfaces": [
+      "net/minecraft/util/IStringSerializable"
+    ]
+  },
+  "twilightforest/enums/RootVariant": {
+    "name": "twilightforest/enums/RootVariant",
+    "interfaces": [
+      "net/minecraft/util/IStringSerializable"
+    ]
+  },
+  "twilightforest/enums/SaplingVariant": {
+    "name": "twilightforest/enums/SaplingVariant",
+    "interfaces": [
+      "net/minecraft/util/IStringSerializable"
+    ]
+  },
+  "twilightforest/enums/StructureVariant": {
+    "name": "twilightforest/enums/StructureVariant",
+    "interfaces": [
+      "net/minecraft/util/IStringSerializable"
+    ]
+  },
+  "twilightforest/enums/StructureWoodVariant": {
+    "name": "twilightforest/enums/StructureWoodVariant",
+    "interfaces": [
+      "net/minecraft/util/IStringSerializable"
+    ]
+  },
+  "twilightforest/enums/ThornVariant": {
+    "name": "twilightforest/enums/ThornVariant",
+    "interfaces": [
+      "net/minecraft/util/IStringSerializable"
+    ]
+  },
+  "twilightforest/enums/TowerDeviceVariant": {
+    "name": "twilightforest/enums/TowerDeviceVariant",
+    "interfaces": [
+      "net/minecraft/util/IStringSerializable"
+    ]
+  },
+  "twilightforest/enums/TowerTranslucentVariant": {
+    "name": "twilightforest/enums/TowerTranslucentVariant",
+    "interfaces": [
+      "net/minecraft/util/IStringSerializable"
+    ]
+  },
+  "twilightforest/enums/TowerWoodVariant": {
+    "name": "twilightforest/enums/TowerWoodVariant",
+    "interfaces": [
+      "net/minecraft/util/IStringSerializable"
+    ]
+  },
+  "twilightforest/enums/UnderBrickVariant": {
+    "name": "twilightforest/enums/UnderBrickVariant",
+    "interfaces": [
+      "net/minecraft/util/IStringSerializable"
+    ]
+  },
+  "twilightforest/enums/WoodVariant": {
+    "name": "twilightforest/enums/WoodVariant",
+    "interfaces": [
+      "net/minecraft/util/IStringSerializable",
+      "twilightforest/util/IMapColorSupplier"
+    ]
+  },
+  "twilightforest/enums/package-info": {
+    "name": "twilightforest/enums/package-info",
+    "annotations": [
+      {
+        "type": "CLASS",
+        "name": "Lmcp/MethodsReturnNonnullByDefault;",
+        "target": "twilightforest/enums/package-info"
+      }
+    ]
+  },
+  "twilightforest/features/package-info": {
+    "name": "twilightforest/features/package-info",
+    "annotations": [
+      {
+        "type": "CLASS",
+        "name": "Lmcp/MethodsReturnNonnullByDefault;",
+        "target": "twilightforest/features/package-info"
+      }
+    ]
+  },
+  "twilightforest/inventory/InventoryTFGoblinInput": {
+    "name": "twilightforest/inventory/InventoryTFGoblinInput",
+    "interfaces": [
+      "net/minecraft/inventory/IInventory"
+    ]
+  },
+  "twilightforest/inventory/InventoryTFGoblinUncrafting": {
+    "name": "twilightforest/inventory/InventoryTFGoblinUncrafting",
+    "interfaces": [
+      "net/minecraft/inventory/IInventory"
+    ]
+  },
+  "twilightforest/inventory/package-info": {
+    "name": "twilightforest/inventory/package-info",
+    "annotations": [
+      {
+        "type": "CLASS",
+        "name": "Lmcp/MethodsReturnNonnullByDefault;",
+        "target": "twilightforest/inventory/package-info"
+      }
+    ]
+  },
+  "twilightforest/item/ItemKnightlyShield": {
+    "name": "twilightforest/item/ItemKnightlyShield",
+    "interfaces": [
+      "twilightforest/client/ModelRegisterCallback"
+    ]
+  },
+  "twilightforest/item/ItemTF": {
+    "name": "twilightforest/item/ItemTF",
+    "interfaces": [
+      "twilightforest/client/ModelRegisterCallback"
+    ]
+  },
+  "twilightforest/item/ItemTFArcticArmor": {
+    "name": "twilightforest/item/ItemTFArcticArmor",
+    "interfaces": [
+      "twilightforest/client/ModelRegisterCallback"
+    ]
+  },
+  "twilightforest/item/ItemTFArmor": {
+    "name": "twilightforest/item/ItemTFArmor",
+    "interfaces": [
+      "twilightforest/client/ModelRegisterCallback"
+    ]
+  },
+  "twilightforest/item/ItemTFBowBase": {
+    "name": "twilightforest/item/ItemTFBowBase",
+    "interfaces": [
+      "twilightforest/client/ModelRegisterCallback"
+    ]
+  },
+  "twilightforest/item/ItemTFChainBlock": {
+    "name": "twilightforest/item/ItemTFChainBlock",
+    "interfaces": [
+      "twilightforest/client/ModelRegisterCallback"
+    ]
+  },
+  "twilightforest/item/ItemTFChainBlock$1": {
+    "name": "twilightforest/item/ItemTFChainBlock$1",
+    "interfaces": [
+      "net/minecraft/item/IItemPropertyGetter"
+    ]
+  },
+  "twilightforest/item/ItemTFCubeOfAnnihilation$1": {
+    "name": "twilightforest/item/ItemTFCubeOfAnnihilation$1",
+    "interfaces": [
+      "net/minecraft/item/IItemPropertyGetter"
+    ]
+  },
+  "twilightforest/item/ItemTFEmptyMagicMap": {
+    "name": "twilightforest/item/ItemTFEmptyMagicMap",
+    "interfaces": [
+      "twilightforest/client/ModelRegisterCallback"
+    ]
+  },
+  "twilightforest/item/ItemTFEmptyMazeMap": {
+    "name": "twilightforest/item/ItemTFEmptyMazeMap",
+    "interfaces": [
+      "twilightforest/client/ModelRegisterCallback"
+    ]
+  },
+  "twilightforest/item/ItemTFFieryArmor": {
+    "name": "twilightforest/item/ItemTFFieryArmor",
+    "interfaces": [
+      "twilightforest/client/ModelRegisterCallback"
+    ]
+  },
+  "twilightforest/item/ItemTFFieryPick": {
+    "name": "twilightforest/item/ItemTFFieryPick",
+    "interfaces": [
+      "twilightforest/client/ModelRegisterCallback"
+    ],
+    "annotations": [
+      {
+        "type": "CLASS",
+        "name": "Lnet/minecraftforge/fml/common/Mod$EventBusSubscriber;",
+        "target": "twilightforest/item/ItemTFFieryPick",
+        "values": {
+          "modid": {
+            "value": "twilightforest"
+          }
+        }
+      },
+      {
+        "type": "METHOD",
+        "name": "Lnet/minecraftforge/fml/common/eventhandler/SubscribeEvent;",
+        "target": "onDrops(Lnet/minecraftforge/event/world/BlockEvent$HarvestDropsEvent;)V"
+      }
+    ]
+  },
+  "twilightforest/item/ItemTFFierySword": {
+    "name": "twilightforest/item/ItemTFFierySword",
+    "interfaces": [
+      "twilightforest/client/ModelRegisterCallback"
+    ]
+  },
+  "twilightforest/item/ItemTFFood": {
+    "name": "twilightforest/item/ItemTFFood",
+    "interfaces": [
+      "twilightforest/client/ModelRegisterCallback"
+    ]
+  },
+  "twilightforest/item/ItemTFGiantPick": {
+    "name": "twilightforest/item/ItemTFGiantPick",
+    "interfaces": [
+      "twilightforest/client/ModelRegisterCallback"
+    ]
+  },
+  "twilightforest/item/ItemTFGiantSword": {
+    "name": "twilightforest/item/ItemTFGiantSword",
+    "interfaces": [
+      "twilightforest/client/ModelRegisterCallback"
+    ]
+  },
+  "twilightforest/item/ItemTFGlassSword": {
+    "name": "twilightforest/item/ItemTFGlassSword",
+    "interfaces": [
+      "twilightforest/client/ModelRegisterCallback"
+    ]
+  },
+  "twilightforest/item/ItemTFIceSword": {
+    "name": "twilightforest/item/ItemTFIceSword",
+    "interfaces": [
+      "twilightforest/client/ModelRegisterCallback"
+    ]
+  },
+  "twilightforest/item/ItemTFIronwoodArmor": {
+    "name": "twilightforest/item/ItemTFIronwoodArmor",
+    "interfaces": [
+      "twilightforest/client/ModelRegisterCallback"
+    ]
+  },
+  "twilightforest/item/ItemTFIronwoodAxe": {
+    "name": "twilightforest/item/ItemTFIronwoodAxe",
+    "interfaces": [
+      "twilightforest/client/ModelRegisterCallback"
+    ]
+  },
+  "twilightforest/item/ItemTFIronwoodHoe": {
+    "name": "twilightforest/item/ItemTFIronwoodHoe",
+    "interfaces": [
+      "twilightforest/client/ModelRegisterCallback"
+    ]
+  },
+  "twilightforest/item/ItemTFIronwoodPick": {
+    "name": "twilightforest/item/ItemTFIronwoodPick",
+    "interfaces": [
+      "twilightforest/client/ModelRegisterCallback"
+    ]
+  },
+  "twilightforest/item/ItemTFIronwoodShovel": {
+    "name": "twilightforest/item/ItemTFIronwoodShovel",
+    "interfaces": [
+      "twilightforest/client/ModelRegisterCallback"
+    ]
+  },
+  "twilightforest/item/ItemTFIronwoodSword": {
+    "name": "twilightforest/item/ItemTFIronwoodSword",
+    "interfaces": [
+      "twilightforest/client/ModelRegisterCallback"
+    ]
+  },
+  "twilightforest/item/ItemTFKnightlyArmor": {
+    "name": "twilightforest/item/ItemTFKnightlyArmor",
+    "interfaces": [
+      "twilightforest/client/ModelRegisterCallback"
+    ]
+  },
+  "twilightforest/item/ItemTFKnightlyAxe": {
+    "name": "twilightforest/item/ItemTFKnightlyAxe",
+    "interfaces": [
+      "twilightforest/client/ModelRegisterCallback"
+    ]
+  },
+  "twilightforest/item/ItemTFKnightlyPick": {
+    "name": "twilightforest/item/ItemTFKnightlyPick",
+    "interfaces": [
+      "twilightforest/client/ModelRegisterCallback"
+    ]
+  },
+  "twilightforest/item/ItemTFKnightlySword": {
+    "name": "twilightforest/item/ItemTFKnightlySword",
+    "interfaces": [
+      "twilightforest/client/ModelRegisterCallback"
+    ],
+    "annotations": [
+      {
+        "type": "CLASS",
+        "name": "Lnet/minecraftforge/fml/common/Mod$EventBusSubscriber;",
+        "target": "twilightforest/item/ItemTFKnightlySword",
+        "values": {
+          "modid": {
+            "value": "twilightforest"
+          }
+        }
+      },
+      {
+        "type": "METHOD",
+        "name": "Lnet/minecraftforge/fml/common/eventhandler/SubscribeEvent;",
+        "target": "onDamage(Lnet/minecraftforge/event/entity/living/LivingAttackEvent;)V"
+      }
+    ]
+  },
+  "twilightforest/item/ItemTFMagicMap": {
+    "name": "twilightforest/item/ItemTFMagicMap",
+    "interfaces": [
+      "twilightforest/client/ModelRegisterCallback"
+    ]
+  },
+  "twilightforest/item/ItemTFMazeMap": {
+    "name": "twilightforest/item/ItemTFMazeMap",
+    "interfaces": [
+      "twilightforest/client/ModelRegisterCallback"
+    ]
+  },
+  "twilightforest/item/ItemTFMazebreakerPick": {
+    "name": "twilightforest/item/ItemTFMazebreakerPick",
+    "interfaces": [
+      "twilightforest/client/ModelRegisterCallback"
+    ]
+  },
+  "twilightforest/item/ItemTFMinotaurAxe": {
+    "name": "twilightforest/item/ItemTFMinotaurAxe",
+    "interfaces": [
+      "twilightforest/client/ModelRegisterCallback"
+    ],
+    "annotations": [
+      {
+        "type": "CLASS",
+        "name": "Lnet/minecraftforge/fml/common/Mod$EventBusSubscriber;",
+        "target": "twilightforest/item/ItemTFMinotaurAxe",
+        "values": {
+          "modid": {
+            "value": "twilightforest"
+          }
+        }
+      },
+      {
+        "type": "METHOD",
+        "name": "Lnet/minecraftforge/fml/common/eventhandler/SubscribeEvent;",
+        "target": "onAttack(Lnet/minecraftforge/event/entity/living/LivingAttackEvent;)V"
+      }
+    ]
+  },
+  "twilightforest/item/ItemTFMoonDial$1": {
+    "name": "twilightforest/item/ItemTFMoonDial$1",
+    "interfaces": [
+      "net/minecraft/item/IItemPropertyGetter"
+    ]
+  },
+  "twilightforest/item/ItemTFMoonwormQueen$1": {
+    "name": "twilightforest/item/ItemTFMoonwormQueen$1",
+    "interfaces": [
+      "net/minecraft/item/IItemPropertyGetter"
+    ]
+  },
+  "twilightforest/item/ItemTFNagaArmor": {
+    "name": "twilightforest/item/ItemTFNagaArmor",
+    "interfaces": [
+      "twilightforest/client/ModelRegisterCallback"
+    ]
+  },
+  "twilightforest/item/ItemTFOreMagnet$1": {
+    "name": "twilightforest/item/ItemTFOreMagnet$1",
+    "interfaces": [
+      "net/minecraft/item/IItemPropertyGetter"
+    ]
+  },
+  "twilightforest/item/ItemTFOreMagnet$2": {
+    "name": "twilightforest/item/ItemTFOreMagnet$2",
+    "interfaces": [
+      "net/minecraft/item/IItemPropertyGetter"
+    ]
+  },
+  "twilightforest/item/ItemTFPhantomArmor": {
+    "name": "twilightforest/item/ItemTFPhantomArmor",
+    "interfaces": [
+      "twilightforest/client/ModelRegisterCallback"
+    ]
+  },
+  "twilightforest/item/ItemTFSoup": {
+    "name": "twilightforest/item/ItemTFSoup",
+    "interfaces": [
+      "twilightforest/client/ModelRegisterCallback"
+    ]
+  },
+  "twilightforest/item/ItemTFSteeleafArmor": {
+    "name": "twilightforest/item/ItemTFSteeleafArmor",
+    "interfaces": [
+      "twilightforest/client/ModelRegisterCallback"
+    ]
+  },
+  "twilightforest/item/ItemTFSteeleafAxe": {
+    "name": "twilightforest/item/ItemTFSteeleafAxe",
+    "interfaces": [
+      "twilightforest/client/ModelRegisterCallback"
+    ]
+  },
+  "twilightforest/item/ItemTFSteeleafHoe": {
+    "name": "twilightforest/item/ItemTFSteeleafHoe",
+    "interfaces": [
+      "twilightforest/client/ModelRegisterCallback"
+    ]
+  },
+  "twilightforest/item/ItemTFSteeleafPick": {
+    "name": "twilightforest/item/ItemTFSteeleafPick",
+    "interfaces": [
+      "twilightforest/client/ModelRegisterCallback"
+    ]
+  },
+  "twilightforest/item/ItemTFSteeleafShovel": {
+    "name": "twilightforest/item/ItemTFSteeleafShovel",
+    "interfaces": [
+      "twilightforest/client/ModelRegisterCallback"
+    ]
+  },
+  "twilightforest/item/ItemTFSteeleafSword": {
+    "name": "twilightforest/item/ItemTFSteeleafSword",
+    "interfaces": [
+      "twilightforest/client/ModelRegisterCallback"
+    ]
+  },
+  "twilightforest/item/ItemTFYetiArmor": {
+    "name": "twilightforest/item/ItemTFYetiArmor",
+    "interfaces": [
+      "twilightforest/client/ModelRegisterCallback"
+    ]
+  },
+  "twilightforest/item/RegisterItemEvent": {
+    "name": "twilightforest/item/RegisterItemEvent",
+    "annotations": [
+      {
+        "type": "CLASS",
+        "name": "Lnet/minecraftforge/fml/common/Mod$EventBusSubscriber;",
+        "target": "twilightforest/item/RegisterItemEvent",
+        "values": {
+          "modid": {
+            "value": "twilightforest"
+          }
+        }
+      },
+      {
+        "type": "METHOD",
+        "name": "Lnet/minecraftforge/fml/common/eventhandler/SubscribeEvent;",
+        "target": "onRegisterItems(Lnet/minecraftforge/event/RegistryEvent$Register;)V"
+      }
+    ]
+  },
+  "twilightforest/item/TFItems": {
+    "name": "twilightforest/item/TFItems",
+    "annotations": [
+      {
+        "type": "CLASS",
+        "name": "Lnet/minecraftforge/fml/common/registry/GameRegistry$ObjectHolder;",
+        "target": "twilightforest/item/TFItems",
+        "value": {
+          "value": "twilightforest"
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/fml/common/registry/GameRegistry$ObjectHolder;",
+        "target": "naga_scale",
+        "value": {
+          "value": "naga_scale"
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/fml/common/registry/GameRegistry$ObjectHolder;",
+        "target": "naga_chestplate",
+        "value": {
+          "value": "naga_chestplate"
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/fml/common/registry/GameRegistry$ObjectHolder;",
+        "target": "naga_leggings",
+        "value": {
+          "value": "naga_leggings"
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/fml/common/registry/GameRegistry$ObjectHolder;",
+        "target": "twilight_scepter",
+        "value": {
+          "value": "twilight_scepter"
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/fml/common/registry/GameRegistry$ObjectHolder;",
+        "target": "lifedrain_scepter",
+        "value": {
+          "value": "lifedrain_scepter"
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/fml/common/registry/GameRegistry$ObjectHolder;",
+        "target": "zombie_scepter",
+        "value": {
+          "value": "zombie_scepter"
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/fml/common/registry/GameRegistry$ObjectHolder;",
+        "target": "shield_scepter",
+        "value": {
+          "value": "shield_scepter"
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/fml/common/registry/GameRegistry$ObjectHolder;",
+        "target": "ore_meter",
+        "value": {
+          "value": "ore_meter"
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/fml/common/registry/GameRegistry$ObjectHolder;",
+        "target": "magic_map",
+        "value": {
+          "value": "magic_map"
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/fml/common/registry/GameRegistry$ObjectHolder;",
+        "target": "maze_map",
+        "value": {
+          "value": "maze_map"
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/fml/common/registry/GameRegistry$ObjectHolder;",
+        "target": "ore_map",
+        "value": {
+          "value": "ore_map"
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/fml/common/registry/GameRegistry$ObjectHolder;",
+        "target": "raven_feather",
+        "value": {
+          "value": "raven_feather"
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/fml/common/registry/GameRegistry$ObjectHolder;",
+        "target": "magic_map_focus",
+        "value": {
+          "value": "magic_map_focus"
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/fml/common/registry/GameRegistry$ObjectHolder;",
+        "target": "maze_map_focus",
+        "value": {
+          "value": "maze_map_focus"
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/fml/common/registry/GameRegistry$ObjectHolder;",
+        "target": "liveroot",
+        "value": {
+          "value": "liveroot"
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/fml/common/registry/GameRegistry$ObjectHolder;",
+        "target": "ironwood_raw",
+        "value": {
+          "value": "ironwood_raw"
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/fml/common/registry/GameRegistry$ObjectHolder;",
+        "target": "ironwood_ingot",
+        "value": {
+          "value": "ironwood_ingot"
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/fml/common/registry/GameRegistry$ObjectHolder;",
+        "target": "ironwood_helmet",
+        "value": {
+          "value": "ironwood_helmet"
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/fml/common/registry/GameRegistry$ObjectHolder;",
+        "target": "ironwood_chestplate",
+        "value": {
+          "value": "ironwood_chestplate"
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/fml/common/registry/GameRegistry$ObjectHolder;",
+        "target": "ironwood_leggings",
+        "value": {
+          "value": "ironwood_leggings"
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/fml/common/registry/GameRegistry$ObjectHolder;",
+        "target": "ironwood_boots",
+        "value": {
+          "value": "ironwood_boots"
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/fml/common/registry/GameRegistry$ObjectHolder;",
+        "target": "ironwood_sword",
+        "value": {
+          "value": "ironwood_sword"
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/fml/common/registry/GameRegistry$ObjectHolder;",
+        "target": "ironwood_shovel",
+        "value": {
+          "value": "ironwood_shovel"
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/fml/common/registry/GameRegistry$ObjectHolder;",
+        "target": "ironwood_pickaxe",
+        "value": {
+          "value": "ironwood_pickaxe"
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/fml/common/registry/GameRegistry$ObjectHolder;",
+        "target": "ironwood_axe",
+        "value": {
+          "value": "ironwood_axe"
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/fml/common/registry/GameRegistry$ObjectHolder;",
+        "target": "ironwood_hoe",
+        "value": {
+          "value": "ironwood_hoe"
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/fml/common/registry/GameRegistry$ObjectHolder;",
+        "target": "torchberries",
+        "value": {
+          "value": "torchberries"
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/fml/common/registry/GameRegistry$ObjectHolder;",
+        "target": "raw_venison",
+        "value": {
+          "value": "raw_venison"
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/fml/common/registry/GameRegistry$ObjectHolder;",
+        "target": "cooked_venison",
+        "value": {
+          "value": "cooked_venison"
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/fml/common/registry/GameRegistry$ObjectHolder;",
+        "target": "hydra_chop",
+        "value": {
+          "value": "hydra_chop"
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/fml/common/registry/GameRegistry$ObjectHolder;",
+        "target": "fiery_blood",
+        "value": {
+          "value": "fiery_blood"
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/fml/common/registry/GameRegistry$ObjectHolder;",
+        "target": "trophy",
+        "value": {
+          "value": "trophy"
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/fml/common/registry/GameRegistry$ObjectHolder;",
+        "target": "fiery_ingot",
+        "value": {
+          "value": "fiery_ingot"
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/fml/common/registry/GameRegistry$ObjectHolder;",
+        "target": "fiery_helmet",
+        "value": {
+          "value": "fiery_helmet"
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/fml/common/registry/GameRegistry$ObjectHolder;",
+        "target": "fiery_chestplate",
+        "value": {
+          "value": "fiery_chestplate"
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/fml/common/registry/GameRegistry$ObjectHolder;",
+        "target": "fiery_leggings",
+        "value": {
+          "value": "fiery_leggings"
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/fml/common/registry/GameRegistry$ObjectHolder;",
+        "target": "fiery_boots",
+        "value": {
+          "value": "fiery_boots"
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/fml/common/registry/GameRegistry$ObjectHolder;",
+        "target": "fiery_sword",
+        "value": {
+          "value": "fiery_sword"
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/fml/common/registry/GameRegistry$ObjectHolder;",
+        "target": "fiery_pickaxe",
+        "value": {
+          "value": "fiery_pickaxe"
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/fml/common/registry/GameRegistry$ObjectHolder;",
+        "target": "steeleaf_ingot",
+        "value": {
+          "value": "steeleaf_ingot"
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/fml/common/registry/GameRegistry$ObjectHolder;",
+        "target": "steeleaf_helmet",
+        "value": {
+          "value": "steeleaf_helmet"
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/fml/common/registry/GameRegistry$ObjectHolder;",
+        "target": "steeleaf_chestplate",
+        "value": {
+          "value": "steeleaf_chestplate"
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/fml/common/registry/GameRegistry$ObjectHolder;",
+        "target": "steeleaf_leggings",
+        "value": {
+          "value": "steeleaf_leggings"
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/fml/common/registry/GameRegistry$ObjectHolder;",
+        "target": "steeleaf_boots",
+        "value": {
+          "value": "steeleaf_boots"
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/fml/common/registry/GameRegistry$ObjectHolder;",
+        "target": "steeleaf_sword",
+        "value": {
+          "value": "steeleaf_sword"
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/fml/common/registry/GameRegistry$ObjectHolder;",
+        "target": "steeleaf_shovel",
+        "value": {
+          "value": "steeleaf_shovel"
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/fml/common/registry/GameRegistry$ObjectHolder;",
+        "target": "steeleaf_pickaxe",
+        "value": {
+          "value": "steeleaf_pickaxe"
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/fml/common/registry/GameRegistry$ObjectHolder;",
+        "target": "steeleaf_axe",
+        "value": {
+          "value": "steeleaf_axe"
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/fml/common/registry/GameRegistry$ObjectHolder;",
+        "target": "steeleaf_hoe",
+        "value": {
+          "value": "steeleaf_hoe"
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/fml/common/registry/GameRegistry$ObjectHolder;",
+        "target": "minotaur_axe",
+        "value": {
+          "value": "minotaur_axe"
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/fml/common/registry/GameRegistry$ObjectHolder;",
+        "target": "minotaur_axe_gold",
+        "value": {
+          "value": "minotaur_axe_gold"
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/fml/common/registry/GameRegistry$ObjectHolder;",
+        "target": "mazebreaker_pickaxe",
+        "value": {
+          "value": "mazebreaker_pickaxe"
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/fml/common/registry/GameRegistry$ObjectHolder;",
+        "target": "transformation_powder",
+        "value": {
+          "value": "transformation_powder"
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/fml/common/registry/GameRegistry$ObjectHolder;",
+        "target": "raw_meef",
+        "value": {
+          "value": "raw_meef"
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/fml/common/registry/GameRegistry$ObjectHolder;",
+        "target": "cooked_meef",
+        "value": {
+          "value": "cooked_meef"
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/fml/common/registry/GameRegistry$ObjectHolder;",
+        "target": "meef_stroganoff",
+        "value": {
+          "value": "meef_stroganoff"
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/fml/common/registry/GameRegistry$ObjectHolder;",
+        "target": "maze_wafer",
+        "value": {
+          "value": "maze_wafer"
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/fml/common/registry/GameRegistry$ObjectHolder;",
+        "target": "magic_map_empty",
+        "value": {
+          "value": "magic_map_empty"
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/fml/common/registry/GameRegistry$ObjectHolder;",
+        "target": "maze_map_empty",
+        "value": {
+          "value": "maze_map_empty"
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/fml/common/registry/GameRegistry$ObjectHolder;",
+        "target": "ore_map_empty",
+        "value": {
+          "value": "ore_map_empty"
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/fml/common/registry/GameRegistry$ObjectHolder;",
+        "target": "ore_magnet",
+        "value": {
+          "value": "ore_magnet"
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/fml/common/registry/GameRegistry$ObjectHolder;",
+        "target": "crumble_horn",
+        "value": {
+          "value": "crumble_horn"
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/fml/common/registry/GameRegistry$ObjectHolder;",
+        "target": "peacock_fan",
+        "value": {
+          "value": "peacock_fan"
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/fml/common/registry/GameRegistry$ObjectHolder;",
+        "target": "moonworm_queen",
+        "value": {
+          "value": "moonworm_queen"
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/fml/common/registry/GameRegistry$ObjectHolder;",
+        "target": "charm_of_life_1",
+        "value": {
+          "value": "charm_of_life_1"
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/fml/common/registry/GameRegistry$ObjectHolder;",
+        "target": "charm_of_life_2",
+        "value": {
+          "value": "charm_of_life_2"
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/fml/common/registry/GameRegistry$ObjectHolder;",
+        "target": "charm_of_keeping_1",
+        "value": {
+          "value": "charm_of_keeping_1"
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/fml/common/registry/GameRegistry$ObjectHolder;",
+        "target": "charm_of_keeping_2",
+        "value": {
+          "value": "charm_of_keeping_2"
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/fml/common/registry/GameRegistry$ObjectHolder;",
+        "target": "charm_of_keeping_3",
+        "value": {
+          "value": "charm_of_keeping_3"
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/fml/common/registry/GameRegistry$ObjectHolder;",
+        "target": "tower_key",
+        "value": {
+          "value": "tower_key"
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/fml/common/registry/GameRegistry$ObjectHolder;",
+        "target": "borer_essence",
+        "value": {
+          "value": "borer_essence"
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/fml/common/registry/GameRegistry$ObjectHolder;",
+        "target": "carminite",
+        "value": {
+          "value": "carminite"
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/fml/common/registry/GameRegistry$ObjectHolder;",
+        "target": "experiment_115",
+        "value": {
+          "value": "experiment_115"
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/fml/common/registry/GameRegistry$ObjectHolder;",
+        "target": "armor_shard",
+        "value": {
+          "value": "armor_shard"
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/fml/common/registry/GameRegistry$ObjectHolder;",
+        "target": "knightmetal_ingot",
+        "value": {
+          "value": "knightmetal_ingot"
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/fml/common/registry/GameRegistry$ObjectHolder;",
+        "target": "armor_shard_cluster",
+        "value": {
+          "value": "armor_shard_cluster"
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/fml/common/registry/GameRegistry$ObjectHolder;",
+        "target": "knightmetal_helmet",
+        "value": {
+          "value": "knightmetal_helmet"
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/fml/common/registry/GameRegistry$ObjectHolder;",
+        "target": "knightmetal_chestplate",
+        "value": {
+          "value": "knightmetal_chestplate"
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/fml/common/registry/GameRegistry$ObjectHolder;",
+        "target": "knightmetal_leggings",
+        "value": {
+          "value": "knightmetal_leggings"
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/fml/common/registry/GameRegistry$ObjectHolder;",
+        "target": "knightmetal_boots",
+        "value": {
+          "value": "knightmetal_boots"
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/fml/common/registry/GameRegistry$ObjectHolder;",
+        "target": "knightmetal_shield",
+        "value": {
+          "value": "knightmetal_shield"
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/fml/common/registry/GameRegistry$ObjectHolder;",
+        "target": "knightmetal_sword",
+        "value": {
+          "value": "knightmetal_sword"
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/fml/common/registry/GameRegistry$ObjectHolder;",
+        "target": "knightmetal_pickaxe",
+        "value": {
+          "value": "knightmetal_pickaxe"
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/fml/common/registry/GameRegistry$ObjectHolder;",
+        "target": "knightmetal_axe",
+        "value": {
+          "value": "knightmetal_axe"
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/fml/common/registry/GameRegistry$ObjectHolder;",
+        "target": "phantom_helmet",
+        "value": {
+          "value": "phantom_helmet"
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/fml/common/registry/GameRegistry$ObjectHolder;",
+        "target": "phantom_chestplate",
+        "value": {
+          "value": "phantom_chestplate"
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/fml/common/registry/GameRegistry$ObjectHolder;",
+        "target": "lamp_of_cinders",
+        "value": {
+          "value": "lamp_of_cinders"
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/fml/common/registry/GameRegistry$ObjectHolder;",
+        "target": "fiery_tears",
+        "value": {
+          "value": "fiery_tears"
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/fml/common/registry/GameRegistry$ObjectHolder;",
+        "target": "alpha_fur",
+        "value": {
+          "value": "alpha_fur"
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/fml/common/registry/GameRegistry$ObjectHolder;",
+        "target": "yeti_helmet",
+        "value": {
+          "value": "yeti_helmet"
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/fml/common/registry/GameRegistry$ObjectHolder;",
+        "target": "yeti_chestplate",
+        "value": {
+          "value": "yeti_chestplate"
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/fml/common/registry/GameRegistry$ObjectHolder;",
+        "target": "yeti_leggings",
+        "value": {
+          "value": "yeti_leggings"
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/fml/common/registry/GameRegistry$ObjectHolder;",
+        "target": "yeti_boots",
+        "value": {
+          "value": "yeti_boots"
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/fml/common/registry/GameRegistry$ObjectHolder;",
+        "target": "ice_bomb",
+        "value": {
+          "value": "ice_bomb"
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/fml/common/registry/GameRegistry$ObjectHolder;",
+        "target": "arctic_fur",
+        "value": {
+          "value": "arctic_fur"
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/fml/common/registry/GameRegistry$ObjectHolder;",
+        "target": "arctic_helmet",
+        "value": {
+          "value": "arctic_helmet"
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/fml/common/registry/GameRegistry$ObjectHolder;",
+        "target": "arctic_chestplate",
+        "value": {
+          "value": "arctic_chestplate"
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/fml/common/registry/GameRegistry$ObjectHolder;",
+        "target": "arctic_leggings",
+        "value": {
+          "value": "arctic_leggings"
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/fml/common/registry/GameRegistry$ObjectHolder;",
+        "target": "arctic_boots",
+        "value": {
+          "value": "arctic_boots"
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/fml/common/registry/GameRegistry$ObjectHolder;",
+        "target": "magic_beans",
+        "value": {
+          "value": "magic_beans"
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/fml/common/registry/GameRegistry$ObjectHolder;",
+        "target": "giant_pickaxe",
+        "value": {
+          "value": "giant_pickaxe"
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/fml/common/registry/GameRegistry$ObjectHolder;",
+        "target": "giant_sword",
+        "value": {
+          "value": "giant_sword"
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/fml/common/registry/GameRegistry$ObjectHolder;",
+        "target": "triple_bow",
+        "value": {
+          "value": "triple_bow"
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/fml/common/registry/GameRegistry$ObjectHolder;",
+        "target": "seeker_bow",
+        "value": {
+          "value": "seeker_bow"
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/fml/common/registry/GameRegistry$ObjectHolder;",
+        "target": "ice_bow",
+        "value": {
+          "value": "ice_bow"
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/fml/common/registry/GameRegistry$ObjectHolder;",
+        "target": "ender_bow",
+        "value": {
+          "value": "ender_bow"
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/fml/common/registry/GameRegistry$ObjectHolder;",
+        "target": "ice_sword",
+        "value": {
+          "value": "ice_sword"
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/fml/common/registry/GameRegistry$ObjectHolder;",
+        "target": "glass_sword",
+        "value": {
+          "value": "glass_sword"
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/fml/common/registry/GameRegistry$ObjectHolder;",
+        "target": "knightmetal_ring",
+        "value": {
+          "value": "knightmetal_ring"
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/fml/common/registry/GameRegistry$ObjectHolder;",
+        "target": "block_and_chain",
+        "value": {
+          "value": "block_and_chain"
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/fml/common/registry/GameRegistry$ObjectHolder;",
+        "target": "cube_talisman",
+        "value": {
+          "value": "cube_talisman"
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/fml/common/registry/GameRegistry$ObjectHolder;",
+        "target": "cube_of_annihilation",
+        "value": {
+          "value": "cube_of_annihilation"
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/fml/common/registry/GameRegistry$ObjectHolder;",
+        "target": "miniature_structure",
+        "value": {
+          "value": "miniature_structure"
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/fml/common/registry/GameRegistry$ObjectHolder;",
+        "target": "castle_door",
+        "value": {
+          "value": "castle_door"
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/fml/common/registry/GameRegistry$ObjectHolder;",
+        "target": "block_storage",
+        "value": {
+          "value": "block_storage"
+        }
+      }
+    ]
+  },
+  "twilightforest/item/package-info": {
+    "name": "twilightforest/item/package-info",
+    "annotations": [
+      {
+        "type": "CLASS",
+        "name": "Lmcp/MethodsReturnNonnullByDefault;",
+        "target": "twilightforest/item/package-info"
+      }
+    ]
+  },
+  "twilightforest/item/recipe/ConditionFactories$UncraftingEnabled": {
+    "name": "twilightforest/item/recipe/ConditionFactories$UncraftingEnabled",
+    "interfaces": [
+      "net/minecraftforge/common/crafting/IConditionFactory"
+    ]
+  },
+  "twilightforest/item/recipe/TFRecipes": {
+    "name": "twilightforest/item/recipe/TFRecipes",
+    "annotations": [
+      {
+        "type": "CLASS",
+        "name": "Lnet/minecraftforge/fml/common/Mod$EventBusSubscriber;",
+        "target": "twilightforest/item/recipe/TFRecipes",
+        "values": {
+          "modid": {
+            "value": "twilightforest"
+          }
+        }
+      },
+      {
+        "type": "METHOD",
+        "name": "Lnet/minecraftforge/fml/common/eventhandler/SubscribeEvent;",
+        "target": "registerRecipes(Lnet/minecraftforge/event/RegistryEvent$Register;)V"
+      }
+    ]
+  },
+  "twilightforest/loot/LootConditionIsMinion": {
+    "name": "twilightforest/loot/LootConditionIsMinion",
+    "interfaces": [
+      "net/minecraft/world/storage/loot/conditions/LootCondition"
+    ]
+  },
+  "twilightforest/loot/LootConditionModExists": {
+    "name": "twilightforest/loot/LootConditionModExists",
+    "interfaces": [
+      "net/minecraft/world/storage/loot/conditions/LootCondition"
+    ]
+  },
+  "twilightforest/network/PacketAnnihilateBlock": {
+    "name": "twilightforest/network/PacketAnnihilateBlock",
+    "interfaces": [
+      "net/minecraftforge/fml/common/network/simpleimpl/IMessage"
+    ]
+  },
+  "twilightforest/network/PacketAnnihilateBlock$Handler": {
+    "name": "twilightforest/network/PacketAnnihilateBlock$Handler",
+    "interfaces": [
+      "net/minecraftforge/fml/common/network/simpleimpl/IMessageHandler"
+    ]
+  },
+  "twilightforest/network/PacketAnnihilateBlock$Handler$1": {
+    "name": "twilightforest/network/PacketAnnihilateBlock$Handler$1",
+    "interfaces": [
+      "java/lang/Runnable"
+    ]
+  },
+  "twilightforest/network/PacketAreaProtection": {
+    "name": "twilightforest/network/PacketAreaProtection",
+    "interfaces": [
+      "net/minecraftforge/fml/common/network/simpleimpl/IMessage"
+    ]
+  },
+  "twilightforest/network/PacketAreaProtection$Handler": {
+    "name": "twilightforest/network/PacketAreaProtection$Handler",
+    "interfaces": [
+      "net/minecraftforge/fml/common/network/simpleimpl/IMessageHandler"
+    ]
+  },
+  "twilightforest/network/PacketAreaProtection$Handler$1": {
+    "name": "twilightforest/network/PacketAreaProtection$Handler$1",
+    "interfaces": [
+      "java/lang/Runnable"
+    ]
+  },
+  "twilightforest/network/PacketChangeBiome": {
+    "name": "twilightforest/network/PacketChangeBiome",
+    "interfaces": [
+      "net/minecraftforge/fml/common/network/simpleimpl/IMessage"
+    ]
+  },
+  "twilightforest/network/PacketChangeBiome$Handler": {
+    "name": "twilightforest/network/PacketChangeBiome$Handler",
+    "interfaces": [
+      "net/minecraftforge/fml/common/network/simpleimpl/IMessageHandler"
+    ]
+  },
+  "twilightforest/network/PacketChangeBiome$Handler$1": {
+    "name": "twilightforest/network/PacketChangeBiome$Handler$1",
+    "interfaces": [
+      "java/lang/Runnable"
+    ]
+  },
+  "twilightforest/network/PacketEnforceProgressionStatus": {
+    "name": "twilightforest/network/PacketEnforceProgressionStatus",
+    "interfaces": [
+      "net/minecraftforge/fml/common/network/simpleimpl/IMessage"
+    ]
+  },
+  "twilightforest/network/PacketEnforceProgressionStatus$Handler": {
+    "name": "twilightforest/network/PacketEnforceProgressionStatus$Handler",
+    "interfaces": [
+      "net/minecraftforge/fml/common/network/simpleimpl/IMessageHandler"
+    ]
+  },
+  "twilightforest/network/PacketEnforceProgressionStatus$Handler$1": {
+    "name": "twilightforest/network/PacketEnforceProgressionStatus$Handler$1",
+    "interfaces": [
+      "java/lang/Runnable"
+    ]
+  },
+  "twilightforest/network/PacketMagicMap": {
+    "name": "twilightforest/network/PacketMagicMap",
+    "interfaces": [
+      "net/minecraftforge/fml/common/network/simpleimpl/IMessage"
+    ]
+  },
+  "twilightforest/network/PacketMagicMap$Handler": {
+    "name": "twilightforest/network/PacketMagicMap$Handler",
+    "interfaces": [
+      "net/minecraftforge/fml/common/network/simpleimpl/IMessageHandler"
+    ]
+  },
+  "twilightforest/network/PacketMagicMap$Handler$1": {
+    "name": "twilightforest/network/PacketMagicMap$Handler$1",
+    "interfaces": [
+      "java/lang/Runnable"
+    ]
+  },
+  "twilightforest/network/PacketMazeMap": {
+    "name": "twilightforest/network/PacketMazeMap",
+    "interfaces": [
+      "net/minecraftforge/fml/common/network/simpleimpl/IMessage"
+    ]
+  },
+  "twilightforest/network/PacketMazeMap$Handler": {
+    "name": "twilightforest/network/PacketMazeMap$Handler",
+    "interfaces": [
+      "net/minecraftforge/fml/common/network/simpleimpl/IMessageHandler"
+    ]
+  },
+  "twilightforest/network/PacketMazeMap$Handler$1": {
+    "name": "twilightforest/network/PacketMazeMap$Handler$1",
+    "interfaces": [
+      "java/lang/Runnable"
+    ]
+  },
+  "twilightforest/network/PacketSetSkylightEnabled": {
+    "name": "twilightforest/network/PacketSetSkylightEnabled",
+    "interfaces": [
+      "net/minecraftforge/fml/common/network/simpleimpl/IMessage"
+    ]
+  },
+  "twilightforest/network/PacketSetSkylightEnabled$Handler": {
+    "name": "twilightforest/network/PacketSetSkylightEnabled$Handler",
+    "interfaces": [
+      "net/minecraftforge/fml/common/network/simpleimpl/IMessageHandler"
+    ]
+  },
+  "twilightforest/network/PacketSpawnEntityParticles": {
+    "name": "twilightforest/network/PacketSpawnEntityParticles",
+    "interfaces": [
+      "net/minecraftforge/fml/common/network/simpleimpl/IMessage"
+    ]
+  },
+  "twilightforest/network/PacketSpawnEntityParticles$Handler": {
+    "name": "twilightforest/network/PacketSpawnEntityParticles$Handler",
+    "interfaces": [
+      "net/minecraftforge/fml/common/network/simpleimpl/IMessageHandler"
+    ]
+  },
+  "twilightforest/network/PacketStructureProtection": {
+    "name": "twilightforest/network/PacketStructureProtection",
+    "interfaces": [
+      "net/minecraftforge/fml/common/network/simpleimpl/IMessage"
+    ]
+  },
+  "twilightforest/network/PacketStructureProtection$Handler": {
+    "name": "twilightforest/network/PacketStructureProtection$Handler",
+    "interfaces": [
+      "net/minecraftforge/fml/common/network/simpleimpl/IMessageHandler"
+    ]
+  },
+  "twilightforest/network/PacketStructureProtectionClear": {
+    "name": "twilightforest/network/PacketStructureProtectionClear",
+    "interfaces": [
+      "net/minecraftforge/fml/common/network/simpleimpl/IMessage"
+    ]
+  },
+  "twilightforest/network/PacketStructureProtectionClear$Handler": {
+    "name": "twilightforest/network/PacketStructureProtectionClear$Handler",
+    "interfaces": [
+      "net/minecraftforge/fml/common/network/simpleimpl/IMessageHandler"
+    ]
+  },
+  "twilightforest/network/PacketThrowPlayer": {
+    "name": "twilightforest/network/PacketThrowPlayer",
+    "interfaces": [
+      "net/minecraftforge/fml/common/network/simpleimpl/IMessage"
+    ]
+  },
+  "twilightforest/network/PacketThrowPlayer$Handler": {
+    "name": "twilightforest/network/PacketThrowPlayer$Handler",
+    "interfaces": [
+      "net/minecraftforge/fml/common/network/simpleimpl/IMessageHandler"
+    ]
+  },
+  "twilightforest/network/PacketThrowPlayer$Handler$1": {
+    "name": "twilightforest/network/PacketThrowPlayer$Handler$1",
+    "interfaces": [
+      "java/lang/Runnable"
+    ]
+  },
+  "twilightforest/network/PacketUncraftingGui": {
+    "name": "twilightforest/network/PacketUncraftingGui",
+    "interfaces": [
+      "net/minecraftforge/fml/common/network/simpleimpl/IMessage"
+    ]
+  },
+  "twilightforest/network/PacketUncraftingGui$Handler": {
+    "name": "twilightforest/network/PacketUncraftingGui$Handler",
+    "interfaces": [
+      "net/minecraftforge/fml/common/network/simpleimpl/IMessageHandler"
+    ]
+  },
+  "twilightforest/network/PacketUncraftingGui$Handler$1": {
+    "name": "twilightforest/network/PacketUncraftingGui$Handler$1",
+    "interfaces": [
+      "java/lang/Runnable"
+    ]
+  },
+  "twilightforest/network/PacketUpdateShield": {
+    "name": "twilightforest/network/PacketUpdateShield",
+    "interfaces": [
+      "net/minecraftforge/fml/common/network/simpleimpl/IMessage"
+    ]
+  },
+  "twilightforest/network/PacketUpdateShield$Handler": {
+    "name": "twilightforest/network/PacketUpdateShield$Handler",
+    "interfaces": [
+      "net/minecraftforge/fml/common/network/simpleimpl/IMessageHandler"
+    ]
+  },
+  "twilightforest/network/PacketUpdateShield$Handler$1": {
+    "name": "twilightforest/network/PacketUpdateShield$Handler$1",
+    "interfaces": [
+      "java/lang/Runnable"
+    ]
+  },
+  "twilightforest/package-info": {
+    "name": "twilightforest/package-info",
+    "annotations": [
+      {
+        "type": "CLASS",
+        "name": "Lmcp/MethodsReturnNonnullByDefault;",
+        "target": "twilightforest/package-info"
+      }
+    ]
+  },
+  "twilightforest/potions/TFPotions": {
+    "name": "twilightforest/potions/TFPotions",
+    "annotations": [
+      {
+        "type": "CLASS",
+        "name": "Lnet/minecraftforge/fml/common/registry/GameRegistry$ObjectHolder;",
+        "target": "twilightforest/potions/TFPotions",
+        "value": {
+          "value": "twilightforest"
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/fml/common/registry/GameRegistry$ObjectHolder;",
+        "target": "frosty",
+        "value": {
+          "value": "frosted"
+        }
+      }
+    ]
+  },
+  "twilightforest/potions/TFRegisterPotionEvent": {
+    "name": "twilightforest/potions/TFRegisterPotionEvent",
+    "annotations": [
+      {
+        "type": "CLASS",
+        "name": "Lnet/minecraftforge/fml/common/Mod$EventBusSubscriber;",
+        "target": "twilightforest/potions/TFRegisterPotionEvent",
+        "values": {
+          "modid": {
+            "value": "twilightforest"
+          }
+        }
+      },
+      {
+        "type": "METHOD",
+        "name": "Lnet/minecraftforge/fml/common/eventhandler/SubscribeEvent;",
+        "target": "onRegisterPotions(Lnet/minecraftforge/event/RegistryEvent$Register;)V"
+      }
+    ]
+  },
+  "twilightforest/structures/RandomizedTemplateProcessor": {
+    "name": "twilightforest/structures/RandomizedTemplateProcessor",
+    "interfaces": [
+      "net/minecraft/world/gen/structure/template/ITemplateProcessor"
+    ]
+  },
+  "twilightforest/structures/courtyard/package-info": {
+    "name": "twilightforest/structures/courtyard/package-info",
+    "annotations": [
+      {
+        "type": "CLASS",
+        "name": "Lmcp/MethodsReturnNonnullByDefault;",
+        "target": "twilightforest/structures/courtyard/package-info"
+      }
+    ]
+  },
+  "twilightforest/structures/package-info": {
+    "name": "twilightforest/structures/package-info",
+    "annotations": [
+      {
+        "type": "CLASS",
+        "name": "Lmcp/MethodsReturnNonnullByDefault;",
+        "target": "twilightforest/structures/package-info"
+      }
+    ]
+  },
+  "twilightforest/structures/start/package-info": {
+    "name": "twilightforest/structures/start/package-info",
+    "annotations": [
+      {
+        "type": "CLASS",
+        "name": "Lmcp/MethodsReturnNonnullByDefault;",
+        "target": "twilightforest/structures/start/package-info"
+      }
+    ]
+  },
+  "twilightforest/tileentity/TileEntityTFAntibuilder": {
+    "name": "twilightforest/tileentity/TileEntityTFAntibuilder",
+    "interfaces": [
+      "net/minecraft/util/ITickable"
+    ]
+  },
+  "twilightforest/tileentity/TileEntityTFCReactorActive": {
+    "name": "twilightforest/tileentity/TileEntityTFCReactorActive",
+    "interfaces": [
+      "net/minecraft/util/ITickable"
+    ]
+  },
+  "twilightforest/tileentity/TileEntityTFFlameJet": {
+    "name": "twilightforest/tileentity/TileEntityTFFlameJet",
+    "interfaces": [
+      "net/minecraft/util/ITickable"
+    ]
+  },
+  "twilightforest/tileentity/TileEntityTFGhastTrapActive": {
+    "name": "twilightforest/tileentity/TileEntityTFGhastTrapActive",
+    "interfaces": [
+      "net/minecraft/util/ITickable"
+    ]
+  },
+  "twilightforest/tileentity/TileEntityTFGhastTrapInactive": {
+    "name": "twilightforest/tileentity/TileEntityTFGhastTrapInactive",
+    "interfaces": [
+      "net/minecraft/util/ITickable"
+    ]
+  },
+  "twilightforest/tileentity/TileEntityTFPoppingJet": {
+    "name": "twilightforest/tileentity/TileEntityTFPoppingJet",
+    "interfaces": [
+      "net/minecraft/util/ITickable"
+    ]
+  },
+  "twilightforest/tileentity/TileEntityTFSmoker": {
+    "name": "twilightforest/tileentity/TileEntityTFSmoker",
+    "interfaces": [
+      "net/minecraft/util/ITickable"
+    ]
+  },
+  "twilightforest/tileentity/TileEntityTFTowerBuilder": {
+    "name": "twilightforest/tileentity/TileEntityTFTowerBuilder",
+    "interfaces": [
+      "net/minecraft/util/ITickable"
+    ]
+  },
+  "twilightforest/tileentity/critters/TileEntityTFCicadaTicking": {
+    "name": "twilightforest/tileentity/critters/TileEntityTFCicadaTicking",
+    "interfaces": [
+      "net/minecraft/util/ITickable"
+    ]
+  },
+  "twilightforest/tileentity/critters/TileEntityTFFireflyTicking": {
+    "name": "twilightforest/tileentity/critters/TileEntityTFFireflyTicking",
+    "interfaces": [
+      "net/minecraft/util/ITickable"
+    ]
+  },
+  "twilightforest/tileentity/critters/TileEntityTFMoonwormTicking": {
+    "name": "twilightforest/tileentity/critters/TileEntityTFMoonwormTicking",
+    "interfaces": [
+      "net/minecraft/util/ITickable"
+    ]
+  },
+  "twilightforest/tileentity/spawner/TileEntityTFBossSpawner": {
+    "name": "twilightforest/tileentity/spawner/TileEntityTFBossSpawner",
+    "interfaces": [
+      "net/minecraft/util/ITickable"
+    ]
+  },
+  "twilightforest/world/ChunkGeneratorTFBase": {
+    "name": "twilightforest/world/ChunkGeneratorTFBase",
+    "interfaces": [
+      "net/minecraft/world/gen/IChunkGenerator"
+    ]
+  },
+  "twilightforest/world/feature/TFGenSmallTwilightOak": {
+    "name": "twilightforest/world/feature/TFGenSmallTwilightOak",
+    "interfaces": [
+      "twilightforest/world/feature/IBlockSettable"
+    ]
+  },
+  "twilightforest/world/feature/TFGenerator": {
+    "name": "twilightforest/world/feature/TFGenerator",
+    "interfaces": [
+      "twilightforest/world/feature/IBlockSettable"
+    ]
+  },
+  "twilightforest/world/feature/TFTreeGenerator": {
+    "name": "twilightforest/world/feature/TFTreeGenerator",
+    "interfaces": [
+      "twilightforest/world/feature/IBlockSettable"
+    ]
+  },
+  "twilightforest/world/package-info": {
+    "name": "twilightforest/world/package-info",
+    "annotations": [
+      {
+        "type": "CLASS",
+        "name": "Lmcp/MethodsReturnNonnullByDefault;",
+        "target": "twilightforest/world/package-info"
+      }
+    ]
+  }
+}

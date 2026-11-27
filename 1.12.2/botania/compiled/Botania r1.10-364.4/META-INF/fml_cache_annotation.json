@@ -1,0 +1,4135 @@
+{
+  "vazkii/botania/api/corporea/CorporeaIndexRequestEvent": {
+    "name": "vazkii/botania/api/corporea/CorporeaIndexRequestEvent",
+    "annotations": [
+      {
+        "type": "CLASS",
+        "name": "Lnet/minecraftforge/fml/common/eventhandler/Cancelable;",
+        "target": "vazkii/botania/api/corporea/CorporeaIndexRequestEvent"
+      }
+    ]
+  },
+  "vazkii/botania/api/corporea/CorporeaRequestEvent": {
+    "name": "vazkii/botania/api/corporea/CorporeaRequestEvent",
+    "annotations": [
+      {
+        "type": "CLASS",
+        "name": "Lnet/minecraftforge/fml/common/eventhandler/Cancelable;",
+        "target": "vazkii/botania/api/corporea/CorporeaRequestEvent"
+      }
+    ]
+  },
+  "vazkii/botania/api/internal/DummyManaNetwork": {
+    "name": "vazkii/botania/api/internal/DummyManaNetwork",
+    "interfaces": [
+      "vazkii/botania/api/internal/IManaNetwork"
+    ]
+  },
+  "vazkii/botania/api/internal/DummyMethodHandler": {
+    "name": "vazkii/botania/api/internal/DummyMethodHandler",
+    "interfaces": [
+      "vazkii/botania/api/internal/IInternalMethodHandler"
+    ]
+  },
+  "vazkii/botania/api/item/IAvatarTile": {
+    "name": "vazkii/botania/api/item/IAvatarTile",
+    "interfaces": [
+      "vazkii/botania/api/mana/IManaReceiver"
+    ]
+  },
+  "vazkii/botania/api/item/ICosmeticBauble": {
+    "name": "vazkii/botania/api/item/ICosmeticBauble",
+    "interfaces": [
+      "vazkii/botania/api/item/IBaubleRender"
+    ]
+  },
+  "vazkii/botania/api/lexicon/LexiconCategory": {
+    "name": "vazkii/botania/api/lexicon/LexiconCategory",
+    "interfaces": [
+      "java/lang/Comparable"
+    ]
+  },
+  "vazkii/botania/api/lexicon/LexiconEntry": {
+    "name": "vazkii/botania/api/lexicon/LexiconEntry",
+    "interfaces": [
+      "java/lang/Comparable"
+    ]
+  },
+  "vazkii/botania/api/mana/IClientManaHandler": {
+    "name": "vazkii/botania/api/mana/IClientManaHandler",
+    "interfaces": [
+      "vazkii/botania/api/mana/IManaReceiver"
+    ]
+  },
+  "vazkii/botania/api/mana/ICompositableLens": {
+    "name": "vazkii/botania/api/mana/ICompositableLens",
+    "interfaces": [
+      "vazkii/botania/api/mana/ILens"
+    ]
+  },
+  "vazkii/botania/api/mana/ILens": {
+    "name": "vazkii/botania/api/mana/ILens",
+    "interfaces": [
+      "vazkii/botania/api/mana/ILensEffect"
+    ]
+  },
+  "vazkii/botania/api/mana/ILensControl": {
+    "name": "vazkii/botania/api/mana/ILensControl",
+    "interfaces": [
+      "vazkii/botania/api/mana/ILens"
+    ]
+  },
+  "vazkii/botania/api/mana/IManaCollector": {
+    "name": "vazkii/botania/api/mana/IManaCollector",
+    "interfaces": [
+      "vazkii/botania/api/mana/IManaReceiver"
+    ]
+  },
+  "vazkii/botania/api/mana/IManaPool": {
+    "name": "vazkii/botania/api/mana/IManaPool",
+    "interfaces": [
+      "vazkii/botania/api/mana/IManaReceiver"
+    ]
+  },
+  "vazkii/botania/api/mana/IManaReceiver": {
+    "name": "vazkii/botania/api/mana/IManaReceiver",
+    "interfaces": [
+      "vazkii/botania/api/mana/IManaBlock"
+    ]
+  },
+  "vazkii/botania/api/mana/IManaSpreader": {
+    "name": "vazkii/botania/api/mana/IManaSpreader",
+    "interfaces": [
+      "vazkii/botania/api/mana/IManaBlock",
+      "vazkii/botania/api/mana/IPingable",
+      "vazkii/botania/api/mana/IDirectioned"
+    ]
+  },
+  "vazkii/botania/api/mana/spark/ISparkAttachable": {
+    "name": "vazkii/botania/api/mana/spark/ISparkAttachable",
+    "interfaces": [
+      "vazkii/botania/api/mana/IManaReceiver"
+    ]
+  },
+  "vazkii/botania/api/package-info": {
+    "name": "vazkii/botania/api/package-info",
+    "annotations": [
+      {
+        "type": "CLASS",
+        "name": "Lnet/minecraftforge/fml/common/API;",
+        "target": "vazkii/botania/api/package-info",
+        "values": {
+          "apiVersion": {
+            "value": "93"
+          },
+          "owner": {
+            "value": "Botania"
+          },
+          "provides": {
+            "value": "BotaniaAPI"
+          }
+        }
+      }
+    ]
+  },
+  "vazkii/botania/api/state/BotaniaStateProps$1": {
+    "name": "vazkii/botania/api/state/BotaniaStateProps$1",
+    "interfaces": [
+      "com/google/common/base/Predicate"
+    ]
+  },
+  "vazkii/botania/api/state/BotaniaStateProps$2": {
+    "name": "vazkii/botania/api/state/BotaniaStateProps$2",
+    "interfaces": [
+      "com/google/common/base/Predicate"
+    ]
+  },
+  "vazkii/botania/api/state/BotaniaStateProps$3": {
+    "name": "vazkii/botania/api/state/BotaniaStateProps$3",
+    "interfaces": [
+      "com/google/common/base/Predicate"
+    ]
+  },
+  "vazkii/botania/api/state/BotaniaStateProps$4": {
+    "name": "vazkii/botania/api/state/BotaniaStateProps$4",
+    "interfaces": [
+      "com/google/common/base/Predicate"
+    ]
+  },
+  "vazkii/botania/api/state/PropertyObject": {
+    "name": "vazkii/botania/api/state/PropertyObject",
+    "interfaces": [
+      "net/minecraftforge/common/property/IUnlistedProperty"
+    ]
+  },
+  "vazkii/botania/api/state/PropertyObject$1": {
+    "name": "vazkii/botania/api/state/PropertyObject$1",
+    "interfaces": [
+      "com/google/common/base/Function"
+    ]
+  },
+  "vazkii/botania/api/state/enums/AlfPortalState": {
+    "name": "vazkii/botania/api/state/enums/AlfPortalState",
+    "interfaces": [
+      "net/minecraft/util/IStringSerializable"
+    ]
+  },
+  "vazkii/botania/api/state/enums/AltGrassVariant": {
+    "name": "vazkii/botania/api/state/enums/AltGrassVariant",
+    "interfaces": [
+      "net/minecraft/util/IStringSerializable"
+    ]
+  },
+  "vazkii/botania/api/state/enums/AltarVariant": {
+    "name": "vazkii/botania/api/state/enums/AltarVariant",
+    "interfaces": [
+      "net/minecraft/util/IStringSerializable"
+    ]
+  },
+  "vazkii/botania/api/state/enums/BiomeBrickVariant": {
+    "name": "vazkii/botania/api/state/enums/BiomeBrickVariant",
+    "interfaces": [
+      "net/minecraft/util/IStringSerializable"
+    ]
+  },
+  "vazkii/botania/api/state/enums/BiomeStoneVariant": {
+    "name": "vazkii/botania/api/state/enums/BiomeStoneVariant",
+    "interfaces": [
+      "net/minecraft/util/IStringSerializable"
+    ]
+  },
+  "vazkii/botania/api/state/enums/CratePattern": {
+    "name": "vazkii/botania/api/state/enums/CratePattern",
+    "interfaces": [
+      "net/minecraft/util/IStringSerializable"
+    ]
+  },
+  "vazkii/botania/api/state/enums/CrateVariant": {
+    "name": "vazkii/botania/api/state/enums/CrateVariant",
+    "interfaces": [
+      "net/minecraft/util/IStringSerializable"
+    ]
+  },
+  "vazkii/botania/api/state/enums/CustomBrickVariant": {
+    "name": "vazkii/botania/api/state/enums/CustomBrickVariant",
+    "interfaces": [
+      "net/minecraft/util/IStringSerializable"
+    ]
+  },
+  "vazkii/botania/api/state/enums/DrumVariant": {
+    "name": "vazkii/botania/api/state/enums/DrumVariant",
+    "interfaces": [
+      "net/minecraft/util/IStringSerializable"
+    ]
+  },
+  "vazkii/botania/api/state/enums/LivingRockVariant": {
+    "name": "vazkii/botania/api/state/enums/LivingRockVariant",
+    "interfaces": [
+      "net/minecraft/util/IStringSerializable"
+    ]
+  },
+  "vazkii/botania/api/state/enums/LivingWoodVariant": {
+    "name": "vazkii/botania/api/state/enums/LivingWoodVariant",
+    "interfaces": [
+      "net/minecraft/util/IStringSerializable"
+    ]
+  },
+  "vazkii/botania/api/state/enums/LuminizerVariant": {
+    "name": "vazkii/botania/api/state/enums/LuminizerVariant",
+    "interfaces": [
+      "net/minecraft/util/IStringSerializable"
+    ]
+  },
+  "vazkii/botania/api/state/enums/PlatformVariant": {
+    "name": "vazkii/botania/api/state/enums/PlatformVariant",
+    "interfaces": [
+      "net/minecraft/util/IStringSerializable"
+    ]
+  },
+  "vazkii/botania/api/state/enums/PoolVariant": {
+    "name": "vazkii/botania/api/state/enums/PoolVariant",
+    "interfaces": [
+      "net/minecraft/util/IStringSerializable"
+    ]
+  },
+  "vazkii/botania/api/state/enums/PylonVariant": {
+    "name": "vazkii/botania/api/state/enums/PylonVariant",
+    "interfaces": [
+      "net/minecraft/util/IStringSerializable"
+    ]
+  },
+  "vazkii/botania/api/state/enums/QuartzVariant": {
+    "name": "vazkii/botania/api/state/enums/QuartzVariant",
+    "interfaces": [
+      "net/minecraft/util/IStringSerializable"
+    ]
+  },
+  "vazkii/botania/api/state/enums/SpreaderVariant": {
+    "name": "vazkii/botania/api/state/enums/SpreaderVariant",
+    "interfaces": [
+      "net/minecraft/util/IStringSerializable"
+    ]
+  },
+  "vazkii/botania/api/state/enums/StorageVariant": {
+    "name": "vazkii/botania/api/state/enums/StorageVariant",
+    "interfaces": [
+      "net/minecraft/util/IStringSerializable"
+    ]
+  },
+  "vazkii/botania/api/subtile/ISubTileSlowableContainer": {
+    "name": "vazkii/botania/api/subtile/ISubTileSlowableContainer",
+    "interfaces": [
+      "vazkii/botania/api/subtile/ISubTileContainer"
+    ]
+  },
+  "vazkii/botania/api/subtile/signature/BasicSignature": {
+    "name": "vazkii/botania/api/subtile/signature/BasicSignature",
+    "interfaces": [
+      "vazkii/botania/api/subtile/signature/SubTileSignature"
+    ]
+  },
+  "vazkii/botania/api/wand/IWandBindable": {
+    "name": "vazkii/botania/api/wand/IWandBindable",
+    "interfaces": [
+      "vazkii/botania/api/wand/ITileBound"
+    ]
+  },
+  "vazkii/botania/api/wiki/SimpleWikiProvider": {
+    "name": "vazkii/botania/api/wiki/SimpleWikiProvider",
+    "interfaces": [
+      "vazkii/botania/api/wiki/IWikiProvider"
+    ]
+  },
+  "vazkii/botania/client/core/handler/AstrolabePreviewHandler": {
+    "name": "vazkii/botania/client/core/handler/AstrolabePreviewHandler",
+    "annotations": [
+      {
+        "type": "CLASS",
+        "name": "Lnet/minecraftforge/fml/common/Mod$EventBusSubscriber;",
+        "target": "vazkii/botania/client/core/handler/AstrolabePreviewHandler",
+        "values": {
+          "modid": {
+            "value": "botania"
+          },
+          "value": {
+            "type": "ENUM",
+            "values": [
+              "Lnet/minecraftforge/fml/relauncher/Side;/CLIENT"
+            ]
+          }
+        }
+      },
+      {
+        "type": "METHOD",
+        "name": "Lnet/minecraftforge/fml/common/eventhandler/SubscribeEvent;",
+        "target": "onWorldRenderLast(Lnet/minecraftforge/client/event/RenderWorldLastEvent;)V"
+      }
+    ]
+  },
+  "vazkii/botania/client/core/handler/BaubleRenderHandler": {
+    "name": "vazkii/botania/client/core/handler/BaubleRenderHandler",
+    "interfaces": [
+      "net/minecraft/client/renderer/entity/layers/LayerRenderer"
+    ]
+  },
+  "vazkii/botania/client/core/handler/BlockHighlightRenderHandler": {
+    "name": "vazkii/botania/client/core/handler/BlockHighlightRenderHandler",
+    "annotations": [
+      {
+        "type": "CLASS",
+        "name": "Lnet/minecraftforge/fml/common/Mod$EventBusSubscriber;",
+        "target": "vazkii/botania/client/core/handler/BlockHighlightRenderHandler",
+        "values": {
+          "modid": {
+            "value": "botania"
+          },
+          "value": {
+            "type": "ENUM",
+            "values": [
+              "Lnet/minecraftforge/fml/relauncher/Side;/CLIENT"
+            ]
+          }
+        }
+      },
+      {
+        "type": "METHOD",
+        "name": "Lnet/minecraftforge/fml/common/eventhandler/SubscribeEvent;",
+        "target": "onWorldRenderLast(Lnet/minecraftforge/client/event/RenderWorldLastEvent;)V"
+      }
+    ]
+  },
+  "vazkii/botania/client/core/handler/BossBarHandler": {
+    "name": "vazkii/botania/client/core/handler/BossBarHandler",
+    "annotations": [
+      {
+        "type": "CLASS",
+        "name": "Lnet/minecraftforge/fml/common/Mod$EventBusSubscriber;",
+        "target": "vazkii/botania/client/core/handler/BossBarHandler",
+        "values": {
+          "modid": {
+            "value": "botania"
+          },
+          "value": {
+            "type": "ENUM",
+            "values": [
+              "Lnet/minecraftforge/fml/relauncher/Side;/CLIENT"
+            ]
+          }
+        }
+      },
+      {
+        "type": "METHOD",
+        "name": "Lnet/minecraftforge/fml/common/eventhandler/SubscribeEvent;",
+        "target": "onBarRender(Lnet/minecraftforge/client/event/RenderGameOverlayEvent$BossInfo;)V"
+      }
+    ]
+  },
+  "vazkii/botania/client/core/handler/BossBarHandler$BarCallback": {
+    "name": "vazkii/botania/client/core/handler/BossBarHandler$BarCallback",
+    "interfaces": [
+      "vazkii/botania/api/internal/ShaderCallback"
+    ]
+  },
+  "vazkii/botania/client/core/handler/BoundTileRenderer": {
+    "name": "vazkii/botania/client/core/handler/BoundTileRenderer",
+    "annotations": [
+      {
+        "type": "METHOD",
+        "name": "Lnet/minecraftforge/fml/common/eventhandler/SubscribeEvent;",
+        "target": "onWorldRenderLast(Lnet/minecraftforge/client/event/RenderWorldLastEvent;)V"
+      }
+    ]
+  },
+  "vazkii/botania/client/core/handler/ClientTickHandler": {
+    "name": "vazkii/botania/client/core/handler/ClientTickHandler",
+    "annotations": [
+      {
+        "type": "CLASS",
+        "name": "Lnet/minecraftforge/fml/common/Mod$EventBusSubscriber;",
+        "target": "vazkii/botania/client/core/handler/ClientTickHandler",
+        "values": {
+          "modid": {
+            "value": "botania"
+          },
+          "value": {
+            "type": "ENUM",
+            "values": [
+              "Lnet/minecraftforge/fml/relauncher/Side;/CLIENT"
+            ]
+          }
+        }
+      },
+      {
+        "type": "METHOD",
+        "name": "Lnet/minecraftforge/fml/common/eventhandler/SubscribeEvent;",
+        "target": "renderTick(Lnet/minecraftforge/fml/common/gameevent/TickEvent$RenderTickEvent;)V"
+      },
+      {
+        "type": "METHOD",
+        "name": "Lnet/minecraftforge/fml/common/eventhandler/SubscribeEvent;",
+        "target": "clientTickEnd(Lnet/minecraftforge/fml/common/gameevent/TickEvent$ClientTickEvent;)V"
+      }
+    ]
+  },
+  "vazkii/botania/client/core/handler/ContributorFancinessHandler": {
+    "name": "vazkii/botania/client/core/handler/ContributorFancinessHandler",
+    "interfaces": [
+      "net/minecraft/client/renderer/entity/layers/LayerRenderer"
+    ]
+  },
+  "vazkii/botania/client/core/handler/CorporeaAutoCompleteHandler": {
+    "name": "vazkii/botania/client/core/handler/CorporeaAutoCompleteHandler",
+    "annotations": [
+      {
+        "type": "METHOD",
+        "name": "Lnet/minecraftforge/fml/common/eventhandler/SubscribeEvent;",
+        "target": "onTick(Lnet/minecraftforge/fml/common/gameevent/TickEvent$ClientTickEvent;)V"
+      }
+    ]
+  },
+  "vazkii/botania/client/core/handler/CorporeaAutoCompleteHandler$CompletionData": {
+    "name": "vazkii/botania/client/core/handler/CorporeaAutoCompleteHandler$CompletionData",
+    "interfaces": [
+      "java/lang/Comparable"
+    ]
+  },
+  "vazkii/botania/client/core/handler/CorporeaInputHandler": {
+    "name": "vazkii/botania/client/core/handler/CorporeaInputHandler",
+    "annotations": [
+      {
+        "type": "CLASS",
+        "name": "Lnet/minecraftforge/fml/common/Mod$EventBusSubscriber;",
+        "target": "vazkii/botania/client/core/handler/CorporeaInputHandler",
+        "values": {
+          "modid": {
+            "value": "botania"
+          },
+          "value": {
+            "type": "ENUM",
+            "values": [
+              "Lnet/minecraftforge/fml/relauncher/Side;/CLIENT"
+            ]
+          }
+        }
+      },
+      {
+        "type": "METHOD",
+        "name": "Lnet/minecraftforge/fml/common/eventhandler/SubscribeEvent;",
+        "target": "buttonPressed(Lnet/minecraftforge/client/event/GuiScreenEvent$KeyboardInputEvent$Post;)V"
+      }
+    ]
+  },
+  "vazkii/botania/client/core/handler/DebugHandler": {
+    "name": "vazkii/botania/client/core/handler/DebugHandler",
+    "annotations": [
+      {
+        "type": "CLASS",
+        "name": "Lnet/minecraftforge/fml/common/Mod$EventBusSubscriber;",
+        "target": "vazkii/botania/client/core/handler/DebugHandler",
+        "values": {
+          "modid": {
+            "value": "botania"
+          },
+          "value": {
+            "type": "ENUM",
+            "values": [
+              "Lnet/minecraftforge/fml/relauncher/Side;/CLIENT"
+            ]
+          }
+        }
+      },
+      {
+        "type": "METHOD",
+        "name": "Lnet/minecraftforge/fml/common/eventhandler/SubscribeEvent;",
+        "target": "onDrawDebugText(Lnet/minecraftforge/client/event/RenderGameOverlayEvent$Text;)V"
+      }
+    ]
+  },
+  "vazkii/botania/client/core/handler/HUDHandler": {
+    "name": "vazkii/botania/client/core/handler/HUDHandler",
+    "annotations": [
+      {
+        "type": "CLASS",
+        "name": "Lnet/minecraftforge/fml/common/Mod$EventBusSubscriber;",
+        "target": "vazkii/botania/client/core/handler/HUDHandler",
+        "values": {
+          "modid": {
+            "value": "botania"
+          },
+          "value": {
+            "type": "ENUM",
+            "values": [
+              "Lnet/minecraftforge/fml/relauncher/Side;/CLIENT"
+            ]
+          }
+        }
+      },
+      {
+        "type": "METHOD",
+        "name": "Lnet/minecraftforge/fml/common/eventhandler/SubscribeEvent;",
+        "target": "onDrawScreenPre(Lnet/minecraftforge/client/event/RenderGameOverlayEvent$Pre;)V",
+        "values": {
+          "priority": {
+            "type": "ENUM",
+            "value": "Lnet/minecraftforge/fml/common/eventhandler/EventPriority;/HIGHEST"
+          }
+        }
+      },
+      {
+        "type": "METHOD",
+        "name": "Lnet/minecraftforge/fml/common/eventhandler/SubscribeEvent;",
+        "target": "onDrawScreenPost(Lnet/minecraftforge/client/event/RenderGameOverlayEvent$Post;)V"
+      }
+    ]
+  },
+  "vazkii/botania/client/core/handler/LightningHandler": {
+    "name": "vazkii/botania/client/core/handler/LightningHandler",
+    "annotations": [
+      {
+        "type": "CLASS",
+        "name": "Lnet/minecraftforge/fml/common/Mod$EventBusSubscriber;",
+        "target": "vazkii/botania/client/core/handler/LightningHandler",
+        "values": {
+          "modid": {
+            "value": "botania"
+          },
+          "value": {
+            "type": "ENUM",
+            "values": [
+              "Lnet/minecraftforge/fml/relauncher/Side;/CLIENT"
+            ]
+          }
+        }
+      },
+      {
+        "type": "METHOD",
+        "name": "Lnet/minecraftforge/fml/common/eventhandler/SubscribeEvent;",
+        "target": "onRenderWorldLast(Lnet/minecraftforge/client/event/RenderWorldLastEvent;)V"
+      }
+    ]
+  },
+  "vazkii/botania/client/core/handler/MiscellaneousIcons": {
+    "name": "vazkii/botania/client/core/handler/MiscellaneousIcons",
+    "annotations": [
+      {
+        "type": "METHOD",
+        "name": "Lnet/minecraftforge/fml/common/eventhandler/SubscribeEvent;",
+        "target": "onModelBake(Lnet/minecraftforge/client/event/ModelBakeEvent;)V"
+      },
+      {
+        "type": "METHOD",
+        "name": "Lnet/minecraftforge/fml/common/eventhandler/SubscribeEvent;",
+        "target": "onTextureStitch(Lnet/minecraftforge/client/event/TextureStitchEvent$Pre;)V"
+      }
+    ]
+  },
+  "vazkii/botania/client/core/handler/ModelHandler": {
+    "name": "vazkii/botania/client/core/handler/ModelHandler",
+    "annotations": [
+      {
+        "type": "CLASS",
+        "name": "Lnet/minecraftforge/fml/common/Mod$EventBusSubscriber;",
+        "target": "vazkii/botania/client/core/handler/ModelHandler",
+        "values": {
+          "modid": {
+            "value": "botania"
+          },
+          "value": {
+            "type": "ENUM",
+            "values": [
+              "Lnet/minecraftforge/fml/relauncher/Side;/CLIENT"
+            ]
+          }
+        }
+      },
+      {
+        "type": "METHOD",
+        "name": "Lnet/minecraftforge/fml/common/eventhandler/SubscribeEvent;",
+        "target": "registerModels(Lnet/minecraftforge/client/event/ModelRegistryEvent;)V"
+      }
+    ]
+  },
+  "vazkii/botania/client/core/handler/MultiblockBlockAccess": {
+    "name": "vazkii/botania/client/core/handler/MultiblockBlockAccess",
+    "interfaces": [
+      "net/minecraft/world/IBlockAccess"
+    ]
+  },
+  "vazkii/botania/client/core/handler/MultiblockRenderHandler": {
+    "name": "vazkii/botania/client/core/handler/MultiblockRenderHandler",
+    "annotations": [
+      {
+        "type": "CLASS",
+        "name": "Lnet/minecraftforge/fml/common/Mod$EventBusSubscriber;",
+        "target": "vazkii/botania/client/core/handler/MultiblockRenderHandler",
+        "values": {
+          "modid": {
+            "value": "botania"
+          },
+          "value": {
+            "type": "ENUM",
+            "values": [
+              "Lnet/minecraftforge/fml/relauncher/Side;/CLIENT"
+            ]
+          }
+        }
+      },
+      {
+        "type": "METHOD",
+        "name": "Lnet/minecraftforge/fml/common/eventhandler/SubscribeEvent;",
+        "target": "onWorldRenderLast(Lnet/minecraftforge/client/event/RenderWorldLastEvent;)V"
+      },
+      {
+        "type": "METHOD",
+        "name": "Lnet/minecraftforge/fml/common/eventhandler/SubscribeEvent;",
+        "target": "onPlayerInteract(Lnet/minecraftforge/event/entity/player/PlayerInteractEvent$RightClickBlock;)V"
+      }
+    ]
+  },
+  "vazkii/botania/client/core/handler/RenderLexicon": {
+    "name": "vazkii/botania/client/core/handler/RenderLexicon",
+    "annotations": [
+      {
+        "type": "CLASS",
+        "name": "Lnet/minecraftforge/fml/common/Mod$EventBusSubscriber;",
+        "target": "vazkii/botania/client/core/handler/RenderLexicon",
+        "values": {
+          "modid": {
+            "value": "botania"
+          },
+          "value": {
+            "type": "ENUM",
+            "values": [
+              "Lnet/minecraftforge/fml/relauncher/Side;/CLIENT"
+            ]
+          }
+        }
+      },
+      {
+        "type": "METHOD",
+        "name": "Lnet/minecraftforge/fml/common/eventhandler/SubscribeEvent;",
+        "target": "renderItem(Lnet/minecraftforge/client/event/RenderSpecificHandEvent;)V"
+      }
+    ]
+  },
+  "vazkii/botania/client/core/handler/TooltipAdditionDisplayHandler": {
+    "name": "vazkii/botania/client/core/handler/TooltipAdditionDisplayHandler",
+    "annotations": [
+      {
+        "type": "CLASS",
+        "name": "Lnet/minecraftforge/fml/common/Mod$EventBusSubscriber;",
+        "target": "vazkii/botania/client/core/handler/TooltipAdditionDisplayHandler",
+        "values": {
+          "modid": {
+            "value": "botania"
+          },
+          "value": {
+            "type": "ENUM",
+            "values": [
+              "Lnet/minecraftforge/fml/relauncher/Side;/CLIENT"
+            ]
+          }
+        }
+      },
+      {
+        "type": "METHOD",
+        "name": "Lnet/minecraftforge/fml/common/eventhandler/SubscribeEvent;",
+        "target": "onToolTipRender(Lnet/minecraftforge/client/event/RenderTooltipEvent$PostText;)V"
+      }
+    ]
+  },
+  "vazkii/botania/client/core/handler/TooltipHandler": {
+    "name": "vazkii/botania/client/core/handler/TooltipHandler",
+    "annotations": [
+      {
+        "type": "CLASS",
+        "name": "Lnet/minecraftforge/fml/common/Mod$EventBusSubscriber;",
+        "target": "vazkii/botania/client/core/handler/TooltipHandler",
+        "values": {
+          "modid": {
+            "value": "botania"
+          },
+          "value": {
+            "type": "ENUM",
+            "values": [
+              "Lnet/minecraftforge/fml/relauncher/Side;/CLIENT"
+            ]
+          }
+        }
+      },
+      {
+        "type": "METHOD",
+        "name": "Lnet/minecraftforge/fml/common/eventhandler/SubscribeEvent;",
+        "target": "onTooltipEvent(Lnet/minecraftforge/event/entity/player/ItemTooltipEvent;)V",
+        "values": {
+          "priority": {
+            "type": "ENUM",
+            "value": "Lnet/minecraftforge/fml/common/eventhandler/EventPriority;/HIGHEST"
+          }
+        }
+      }
+    ]
+  },
+  "vazkii/botania/client/core/proxy/ClientProxy": {
+    "name": "vazkii/botania/client/core/proxy/ClientProxy",
+    "interfaces": [
+      "vazkii/botania/common/core/proxy/IProxy"
+    ]
+  },
+  "vazkii/botania/client/core/proxy/GuiFactory": {
+    "name": "vazkii/botania/client/core/proxy/GuiFactory",
+    "interfaces": [
+      "net/minecraftforge/fml/client/IModGuiFactory"
+    ]
+  },
+  "vazkii/botania/client/gui/bag/InventoryFlowerBag": {
+    "name": "vazkii/botania/client/gui/bag/InventoryFlowerBag",
+    "interfaces": [
+      "net/minecraftforge/items/IItemHandlerModifiable"
+    ]
+  },
+  "vazkii/botania/client/gui/box/InventoryBaubleBox": {
+    "name": "vazkii/botania/client/gui/box/InventoryBaubleBox",
+    "interfaces": [
+      "net/minecraftforge/items/IItemHandlerModifiable"
+    ]
+  },
+  "vazkii/botania/client/gui/lexicon/GuiLexiconChallenge": {
+    "name": "vazkii/botania/client/gui/lexicon/GuiLexiconChallenge",
+    "interfaces": [
+      "vazkii/botania/client/gui/lexicon/IParented"
+    ]
+  },
+  "vazkii/botania/client/gui/lexicon/GuiLexiconChallengesList": {
+    "name": "vazkii/botania/client/gui/lexicon/GuiLexiconChallengesList",
+    "interfaces": [
+      "vazkii/botania/client/gui/lexicon/IParented"
+    ]
+  },
+  "vazkii/botania/client/gui/lexicon/GuiLexiconEntry": {
+    "name": "vazkii/botania/client/gui/lexicon/GuiLexiconEntry",
+    "interfaces": [
+      "vazkii/botania/api/internal/IGuiLexiconEntry",
+      "vazkii/botania/client/gui/lexicon/IParented"
+    ]
+  },
+  "vazkii/botania/client/gui/lexicon/GuiLexiconIndex": {
+    "name": "vazkii/botania/client/gui/lexicon/GuiLexiconIndex",
+    "interfaces": [
+      "vazkii/botania/client/gui/lexicon/IParented"
+    ]
+  },
+  "vazkii/botania/client/integration/albedo/AlbedoCompat": {
+    "name": "vazkii/botania/client/integration/albedo/AlbedoCompat",
+    "annotations": [
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/common/capabilities/CapabilityInject;",
+        "target": "LIGHT_CAPABILITY",
+        "value": {
+          "type": "CLASS",
+          "value": "Lelucent/albedo/lighting/ILightProvider;"
+        }
+      },
+      {
+        "type": "METHOD",
+        "name": "Lnet/minecraftforge/fml/common/eventhandler/SubscribeEvent;",
+        "target": "attachLights(Lnet/minecraftforge/event/AttachCapabilitiesEvent;)V"
+      }
+    ]
+  },
+  "vazkii/botania/client/integration/albedo/AlbedoCompat$BotaniaLightProvider": {
+    "name": "vazkii/botania/client/integration/albedo/AlbedoCompat$BotaniaLightProvider",
+    "interfaces": [
+      "elucent/albedo/lighting/ILightProvider",
+      "net/minecraftforge/common/capabilities/ICapabilityProvider"
+    ]
+  },
+  "vazkii/botania/client/integration/jei/JEIBotaniaPlugin": {
+    "name": "vazkii/botania/client/integration/jei/JEIBotaniaPlugin",
+    "interfaces": [
+      "mezz/jei/api/IModPlugin"
+    ],
+    "annotations": [
+      {
+        "type": "CLASS",
+        "name": "Lmezz/jei/api/JEIPlugin;",
+        "target": "vazkii/botania/client/integration/jei/JEIBotaniaPlugin"
+      }
+    ]
+  },
+  "vazkii/botania/client/integration/jei/brewery/BreweryRecipeCategory": {
+    "name": "vazkii/botania/client/integration/jei/brewery/BreweryRecipeCategory",
+    "interfaces": [
+      "mezz/jei/api/recipe/IRecipeCategory"
+    ]
+  },
+  "vazkii/botania/client/integration/jei/brewery/BreweryRecipeWrapper": {
+    "name": "vazkii/botania/client/integration/jei/brewery/BreweryRecipeWrapper",
+    "interfaces": [
+      "mezz/jei/api/recipe/IRecipeWrapper"
+    ]
+  },
+  "vazkii/botania/client/integration/jei/crafting/AncientWillRecipeWrapper": {
+    "name": "vazkii/botania/client/integration/jei/crafting/AncientWillRecipeWrapper",
+    "interfaces": [
+      "mezz/jei/api/recipe/wrapper/ICustomCraftingRecipeWrapper"
+    ]
+  },
+  "vazkii/botania/client/integration/jei/crafting/CompositeLensRecipeWrapper": {
+    "name": "vazkii/botania/client/integration/jei/crafting/CompositeLensRecipeWrapper",
+    "interfaces": [
+      "mezz/jei/api/recipe/wrapper/ICustomCraftingRecipeWrapper"
+    ]
+  },
+  "vazkii/botania/client/integration/jei/crafting/SpecialFloatingFlowerWrapper": {
+    "name": "vazkii/botania/client/integration/jei/crafting/SpecialFloatingFlowerWrapper",
+    "interfaces": [
+      "mezz/jei/api/recipe/wrapper/ICraftingRecipeWrapper"
+    ]
+  },
+  "vazkii/botania/client/integration/jei/crafting/TerraPickTippingRecipeWrapper": {
+    "name": "vazkii/botania/client/integration/jei/crafting/TerraPickTippingRecipeWrapper",
+    "interfaces": [
+      "mezz/jei/api/recipe/wrapper/ICraftingRecipeWrapper"
+    ]
+  },
+  "vazkii/botania/client/integration/jei/elventrade/ElvenTradeRecipeCategory": {
+    "name": "vazkii/botania/client/integration/jei/elventrade/ElvenTradeRecipeCategory",
+    "interfaces": [
+      "mezz/jei/api/recipe/IRecipeCategory"
+    ]
+  },
+  "vazkii/botania/client/integration/jei/elventrade/ElvenTradeRecipeWrapper": {
+    "name": "vazkii/botania/client/integration/jei/elventrade/ElvenTradeRecipeWrapper",
+    "interfaces": [
+      "mezz/jei/api/recipe/IRecipeWrapper"
+    ]
+  },
+  "vazkii/botania/client/integration/jei/manapool/ManaPoolRecipeCategory": {
+    "name": "vazkii/botania/client/integration/jei/manapool/ManaPoolRecipeCategory",
+    "interfaces": [
+      "mezz/jei/api/recipe/IRecipeCategory"
+    ]
+  },
+  "vazkii/botania/client/integration/jei/manapool/ManaPoolRecipeWrapper": {
+    "name": "vazkii/botania/client/integration/jei/manapool/ManaPoolRecipeWrapper",
+    "interfaces": [
+      "mezz/jei/api/recipe/IRecipeWrapper"
+    ]
+  },
+  "vazkii/botania/client/integration/jei/orechid/OrechidIgnemRecipeCategory": {
+    "name": "vazkii/botania/client/integration/jei/orechid/OrechidIgnemRecipeCategory",
+    "interfaces": [
+      "mezz/jei/api/recipe/IRecipeCategory"
+    ]
+  },
+  "vazkii/botania/client/integration/jei/orechid/OrechidRecipeCategory": {
+    "name": "vazkii/botania/client/integration/jei/orechid/OrechidRecipeCategory",
+    "interfaces": [
+      "mezz/jei/api/recipe/IRecipeCategory"
+    ]
+  },
+  "vazkii/botania/client/integration/jei/orechid/OrechidRecipeWrapper": {
+    "name": "vazkii/botania/client/integration/jei/orechid/OrechidRecipeWrapper",
+    "interfaces": [
+      "mezz/jei/api/recipe/IRecipeWrapper",
+      "java/lang/Comparable"
+    ]
+  },
+  "vazkii/botania/client/integration/jei/petalapothecary/PetalApothecaryRecipeCategory": {
+    "name": "vazkii/botania/client/integration/jei/petalapothecary/PetalApothecaryRecipeCategory",
+    "interfaces": [
+      "mezz/jei/api/recipe/IRecipeCategory"
+    ]
+  },
+  "vazkii/botania/client/integration/jei/petalapothecary/PetalApothecaryRecipeWrapper": {
+    "name": "vazkii/botania/client/integration/jei/petalapothecary/PetalApothecaryRecipeWrapper",
+    "interfaces": [
+      "mezz/jei/api/recipe/IRecipeWrapper"
+    ]
+  },
+  "vazkii/botania/client/integration/jei/puredaisy/PureDaisyRecipeCategory": {
+    "name": "vazkii/botania/client/integration/jei/puredaisy/PureDaisyRecipeCategory",
+    "interfaces": [
+      "mezz/jei/api/recipe/IRecipeCategory"
+    ]
+  },
+  "vazkii/botania/client/integration/jei/puredaisy/PureDaisyRecipeWrapper": {
+    "name": "vazkii/botania/client/integration/jei/puredaisy/PureDaisyRecipeWrapper",
+    "interfaces": [
+      "mezz/jei/api/recipe/IRecipeWrapper"
+    ]
+  },
+  "vazkii/botania/client/integration/jei/runicaltar/RunicAltarRecipeCategory": {
+    "name": "vazkii/botania/client/integration/jei/runicaltar/RunicAltarRecipeCategory",
+    "interfaces": [
+      "mezz/jei/api/recipe/IRecipeCategory"
+    ]
+  },
+  "vazkii/botania/client/integration/jei/runicaltar/RunicAltarRecipeWrapper": {
+    "name": "vazkii/botania/client/integration/jei/runicaltar/RunicAltarRecipeWrapper",
+    "interfaces": [
+      "mezz/jei/api/recipe/IRecipeWrapper"
+    ]
+  },
+  "vazkii/botania/client/model/FloatingFlowerModel": {
+    "name": "vazkii/botania/client/model/FloatingFlowerModel",
+    "interfaces": [
+      "net/minecraft/client/renderer/block/model/IBakedModel"
+    ]
+  },
+  "vazkii/botania/client/model/FloatingFlowerModel$CompositeBakedModel": {
+    "name": "vazkii/botania/client/model/FloatingFlowerModel$CompositeBakedModel",
+    "interfaces": [
+      "net/minecraft/client/renderer/block/model/IBakedModel"
+    ]
+  },
+  "vazkii/botania/client/model/GunModel": {
+    "name": "vazkii/botania/client/model/GunModel",
+    "interfaces": [
+      "net/minecraft/client/renderer/block/model/IBakedModel"
+    ]
+  },
+  "vazkii/botania/client/model/GunModel$CompositeBakedModel": {
+    "name": "vazkii/botania/client/model/GunModel$CompositeBakedModel",
+    "interfaces": [
+      "net/minecraft/client/renderer/block/model/IBakedModel"
+    ]
+  },
+  "vazkii/botania/client/model/LexiconModel": {
+    "name": "vazkii/botania/client/model/LexiconModel",
+    "interfaces": [
+      "net/minecraft/client/renderer/block/model/IBakedModel"
+    ]
+  },
+  "vazkii/botania/client/model/ModelPylonGaia": {
+    "name": "vazkii/botania/client/model/ModelPylonGaia",
+    "interfaces": [
+      "vazkii/botania/client/model/IPylonModel"
+    ]
+  },
+  "vazkii/botania/client/model/ModelPylonMana": {
+    "name": "vazkii/botania/client/model/ModelPylonMana",
+    "interfaces": [
+      "vazkii/botania/client/model/IPylonModel"
+    ]
+  },
+  "vazkii/botania/client/model/ModelPylonNatura": {
+    "name": "vazkii/botania/client/model/ModelPylonNatura",
+    "interfaces": [
+      "vazkii/botania/client/model/IPylonModel"
+    ]
+  },
+  "vazkii/botania/client/model/PlatformModel": {
+    "name": "vazkii/botania/client/model/PlatformModel",
+    "interfaces": [
+      "net/minecraft/client/renderer/block/model/IBakedModel"
+    ]
+  },
+  "vazkii/botania/client/model/PlatformModel$FakeBlockAccess": {
+    "name": "vazkii/botania/client/model/PlatformModel$FakeBlockAccess",
+    "interfaces": [
+      "net/minecraft/world/IBlockAccess"
+    ]
+  },
+  "vazkii/botania/client/model/SpecialFlowerModel": {
+    "name": "vazkii/botania/client/model/SpecialFlowerModel",
+    "interfaces": [
+      "net/minecraftforge/client/model/IModel"
+    ]
+  },
+  "vazkii/botania/client/model/SpecialFlowerModel$Loader": {
+    "name": "vazkii/botania/client/model/SpecialFlowerModel$Loader",
+    "interfaces": [
+      "net/minecraftforge/client/model/ICustomModelLoader"
+    ]
+  },
+  "vazkii/botania/client/model/SpecialFlowerModel$SpecialFlowerBakedModel": {
+    "name": "vazkii/botania/client/model/SpecialFlowerModel$SpecialFlowerBakedModel",
+    "interfaces": [
+      "net/minecraft/client/renderer/block/model/IBakedModel"
+    ]
+  },
+  "vazkii/botania/client/render/entity/LayerGaiaHead": {
+    "name": "vazkii/botania/client/render/entity/LayerGaiaHead",
+    "interfaces": [
+      "net/minecraft/client/renderer/entity/layers/LayerRenderer"
+    ]
+  },
+  "vazkii/botania/client/render/tile/RenderTilePylon": {
+    "name": "vazkii/botania/client/render/tile/RenderTilePylon",
+    "interfaces": [
+      "vazkii/botania/api/lexicon/multiblock/IMultiblockRenderHook"
+    ]
+  },
+  "vazkii/botania/client/render/world/SkyblockRenderEvents": {
+    "name": "vazkii/botania/client/render/world/SkyblockRenderEvents",
+    "annotations": [
+      {
+        "type": "CLASS",
+        "name": "Lnet/minecraftforge/fml/common/Mod$EventBusSubscriber;",
+        "target": "vazkii/botania/client/render/world/SkyblockRenderEvents",
+        "values": {
+          "modid": {
+            "value": "botania"
+          },
+          "value": {
+            "type": "ENUM",
+            "values": [
+              "Lnet/minecraftforge/fml/relauncher/Side;/CLIENT"
+            ]
+          }
+        }
+      },
+      {
+        "type": "METHOD",
+        "name": "Lnet/minecraftforge/fml/common/eventhandler/SubscribeEvent;",
+        "target": "onRender(Lnet/minecraftforge/client/event/RenderWorldLastEvent;)V"
+      }
+    ]
+  },
+  "vazkii/botania/common/Botania": {
+    "name": "vazkii/botania/common/Botania",
+    "annotations": [
+      {
+        "type": "CLASS",
+        "name": "Lnet/minecraftforge/fml/common/Mod;",
+        "target": "vazkii/botania/common/Botania",
+        "values": {
+          "acceptedMinecraftVersions": {
+            "value": "[1.12.2]"
+          },
+          "dependencies": {
+            "value": "required-after:baubles@[1.5.2,);after:thaumcraft@[6.1.BETA21,);after:jei@[1.12.2-4.13.1.220,);after:albedo@[1.0.0,)"
+          },
+          "guiFactory": {
+            "value": "vazkii.botania.client.core.proxy.GuiFactory"
+          },
+          "modid": {
+            "value": "botania"
+          },
+          "name": {
+            "value": "Botania"
+          },
+          "version": {
+            "value": "r1.10-364"
+          }
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/fml/common/Mod$Instance;",
+        "target": "instance",
+        "value": {
+          "value": "botania"
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/fml/common/SidedProxy;",
+        "target": "proxy",
+        "values": {
+          "clientSide": {
+            "value": "vazkii.botania.client.core.proxy.ClientProxy"
+          },
+          "serverSide": {
+            "value": "vazkii.botania.common.core.proxy.ServerProxy"
+          }
+        }
+      },
+      {
+        "type": "METHOD",
+        "name": "Lnet/minecraftforge/fml/common/Mod$EventHandler;",
+        "target": "preInit(Lnet/minecraftforge/fml/common/event/FMLPreInitializationEvent;)V"
+      },
+      {
+        "type": "METHOD",
+        "name": "Lnet/minecraftforge/fml/common/Mod$EventHandler;",
+        "target": "init(Lnet/minecraftforge/fml/common/event/FMLInitializationEvent;)V"
+      },
+      {
+        "type": "METHOD",
+        "name": "Lnet/minecraftforge/fml/common/Mod$EventHandler;",
+        "target": "postInit(Lnet/minecraftforge/fml/common/event/FMLPostInitializationEvent;)V"
+      },
+      {
+        "type": "METHOD",
+        "name": "Lnet/minecraftforge/fml/common/Mod$EventHandler;",
+        "target": "serverStarting(Lnet/minecraftforge/fml/common/event/FMLServerAboutToStartEvent;)V"
+      },
+      {
+        "type": "METHOD",
+        "name": "Lnet/minecraftforge/fml/common/Mod$EventHandler;",
+        "target": "serverStarting(Lnet/minecraftforge/fml/common/event/FMLServerStartingEvent;)V"
+      },
+      {
+        "type": "METHOD",
+        "name": "Lnet/minecraftforge/fml/common/Mod$EventHandler;",
+        "target": "serverStopping(Lnet/minecraftforge/fml/common/event/FMLServerStoppingEvent;)V"
+      },
+      {
+        "type": "METHOD",
+        "name": "Lnet/minecraftforge/fml/common/Mod$EventHandler;",
+        "target": "handleIMC(Lnet/minecraftforge/fml/common/event/FMLInterModComms$IMCEvent;)V"
+      }
+    ]
+  },
+  "vazkii/botania/common/advancements/AlfPortalTrigger": {
+    "name": "vazkii/botania/common/advancements/AlfPortalTrigger",
+    "interfaces": [
+      "net/minecraft/advancements/ICriterionTrigger"
+    ]
+  },
+  "vazkii/botania/common/advancements/AlfPortalTrigger$Instance": {
+    "name": "vazkii/botania/common/advancements/AlfPortalTrigger$Instance",
+    "interfaces": [
+      "net/minecraft/advancements/ICriterionInstance"
+    ]
+  },
+  "vazkii/botania/common/advancements/CorporeaRequestTrigger": {
+    "name": "vazkii/botania/common/advancements/CorporeaRequestTrigger",
+    "interfaces": [
+      "net/minecraft/advancements/ICriterionTrigger"
+    ]
+  },
+  "vazkii/botania/common/advancements/CorporeaRequestTrigger$Instance": {
+    "name": "vazkii/botania/common/advancements/CorporeaRequestTrigger$Instance",
+    "interfaces": [
+      "net/minecraft/advancements/ICriterionInstance"
+    ]
+  },
+  "vazkii/botania/common/advancements/DopplegangerNoArmorTrigger": {
+    "name": "vazkii/botania/common/advancements/DopplegangerNoArmorTrigger",
+    "interfaces": [
+      "net/minecraft/advancements/ICriterionTrigger"
+    ]
+  },
+  "vazkii/botania/common/advancements/DopplegangerNoArmorTrigger$Instance": {
+    "name": "vazkii/botania/common/advancements/DopplegangerNoArmorTrigger$Instance",
+    "interfaces": [
+      "net/minecraft/advancements/ICriterionInstance"
+    ]
+  },
+  "vazkii/botania/common/advancements/RelicBindTrigger": {
+    "name": "vazkii/botania/common/advancements/RelicBindTrigger",
+    "interfaces": [
+      "net/minecraft/advancements/ICriterionTrigger"
+    ]
+  },
+  "vazkii/botania/common/advancements/RelicBindTrigger$Instance": {
+    "name": "vazkii/botania/common/advancements/RelicBindTrigger$Instance",
+    "interfaces": [
+      "net/minecraft/advancements/ICriterionInstance"
+    ]
+  },
+  "vazkii/botania/common/advancements/UseItemSuccessTrigger": {
+    "name": "vazkii/botania/common/advancements/UseItemSuccessTrigger",
+    "interfaces": [
+      "net/minecraft/advancements/ICriterionTrigger"
+    ]
+  },
+  "vazkii/botania/common/advancements/UseItemSuccessTrigger$Instance": {
+    "name": "vazkii/botania/common/advancements/UseItemSuccessTrigger$Instance",
+    "interfaces": [
+      "net/minecraft/advancements/ICriterionInstance"
+    ]
+  },
+  "vazkii/botania/common/block/BlockAlfPortal": {
+    "name": "vazkii/botania/common/block/BlockAlfPortal",
+    "interfaces": [
+      "vazkii/botania/api/wand/IWandable",
+      "vazkii/botania/api/lexicon/ILexiconable"
+    ]
+  },
+  "vazkii/botania/common/block/BlockAltGrass": {
+    "name": "vazkii/botania/common/block/BlockAltGrass",
+    "interfaces": [
+      "vazkii/botania/api/lexicon/ILexiconable"
+    ]
+  },
+  "vazkii/botania/common/block/BlockAltar": {
+    "name": "vazkii/botania/common/block/BlockAltar",
+    "interfaces": [
+      "vazkii/botania/api/lexicon/ILexiconable"
+    ]
+  },
+  "vazkii/botania/common/block/BlockAnimatedTorch": {
+    "name": "vazkii/botania/common/block/BlockAnimatedTorch",
+    "interfaces": [
+      "vazkii/botania/api/wand/IWandable",
+      "vazkii/botania/api/mana/IManaTrigger",
+      "vazkii/botania/api/item/IHourglassTrigger",
+      "vazkii/botania/api/wand/IWandHUD",
+      "vazkii/botania/api/lexicon/ILexiconable"
+    ]
+  },
+  "vazkii/botania/common/block/BlockAvatar": {
+    "name": "vazkii/botania/common/block/BlockAvatar",
+    "interfaces": [
+      "vazkii/botania/api/lexicon/ILexiconable"
+    ]
+  },
+  "vazkii/botania/common/block/BlockBifrost": {
+    "name": "vazkii/botania/common/block/BlockBifrost",
+    "interfaces": [
+      "vazkii/botania/api/lexicon/ILexiconable"
+    ]
+  },
+  "vazkii/botania/common/block/BlockBifrostPerm": {
+    "name": "vazkii/botania/common/block/BlockBifrostPerm",
+    "interfaces": [
+      "vazkii/botania/api/lexicon/ILexiconable"
+    ]
+  },
+  "vazkii/botania/common/block/BlockCell": {
+    "name": "vazkii/botania/common/block/BlockCell",
+    "interfaces": [
+      "vazkii/botania/api/lexicon/ILexiconable"
+    ]
+  },
+  "vazkii/botania/common/block/BlockCocoon": {
+    "name": "vazkii/botania/common/block/BlockCocoon",
+    "interfaces": [
+      "vazkii/botania/api/lexicon/ILexiconable"
+    ]
+  },
+  "vazkii/botania/common/block/BlockEnchantedSoil": {
+    "name": "vazkii/botania/common/block/BlockEnchantedSoil",
+    "interfaces": [
+      "vazkii/botania/api/lexicon/ILexiconable"
+    ]
+  },
+  "vazkii/botania/common/block/BlockEnderEye": {
+    "name": "vazkii/botania/common/block/BlockEnderEye",
+    "interfaces": [
+      "vazkii/botania/api/lexicon/ILexiconable"
+    ]
+  },
+  "vazkii/botania/common/block/BlockFelPumpkin": {
+    "name": "vazkii/botania/common/block/BlockFelPumpkin",
+    "interfaces": [
+      "vazkii/botania/api/lexicon/ILexiconable"
+    ],
+    "annotations": [
+      {
+        "type": "CLASS",
+        "name": "Lnet/minecraftforge/fml/common/Mod$EventBusSubscriber;",
+        "target": "vazkii/botania/common/block/BlockFelPumpkin",
+        "values": {
+          "modid": {
+            "value": "botania"
+          }
+        }
+      },
+      {
+        "type": "METHOD",
+        "name": "Lnet/minecraftforge/fml/common/eventhandler/SubscribeEvent;",
+        "target": "onDrops(Lnet/minecraftforge/event/entity/living/LivingDropsEvent;)V"
+      }
+    ]
+  },
+  "vazkii/botania/common/block/BlockFloatingSpecialFlower": {
+    "name": "vazkii/botania/common/block/BlockFloatingSpecialFlower",
+    "interfaces": [
+      "vazkii/botania/api/subtile/ISpecialFlower",
+      "vazkii/botania/api/wand/IWandable",
+      "vazkii/botania/api/lexicon/ILexiconable",
+      "vazkii/botania/api/wand/IWandHUD"
+    ]
+  },
+  "vazkii/botania/common/block/BlockForestEye": {
+    "name": "vazkii/botania/common/block/BlockForestEye",
+    "interfaces": [
+      "vazkii/botania/api/lexicon/ILexiconable"
+    ]
+  },
+  "vazkii/botania/common/block/BlockGaiaHead": {
+    "name": "vazkii/botania/common/block/BlockGaiaHead",
+    "interfaces": [
+      "vazkii/botania/client/render/IModelRegister"
+    ]
+  },
+  "vazkii/botania/common/block/BlockGhostRail": {
+    "name": "vazkii/botania/common/block/BlockGhostRail",
+    "interfaces": [
+      "vazkii/botania/api/lexicon/ILexiconable",
+      "vazkii/botania/client/render/IModelRegister"
+    ],
+    "annotations": [
+      {
+        "type": "CLASS",
+        "name": "Lnet/minecraftforge/fml/common/Mod$EventBusSubscriber;",
+        "target": "vazkii/botania/common/block/BlockGhostRail",
+        "values": {
+          "modid": {
+            "value": "botania"
+          }
+        }
+      },
+      {
+        "type": "METHOD",
+        "name": "Lnet/minecraftforge/fml/common/eventhandler/SubscribeEvent;",
+        "target": "onMinecartUpdate(Lnet/minecraftforge/event/entity/minecart/MinecartUpdateEvent;)V"
+      }
+    ]
+  },
+  "vazkii/botania/common/block/BlockHourglass": {
+    "name": "vazkii/botania/common/block/BlockHourglass",
+    "interfaces": [
+      "vazkii/botania/api/mana/IManaTrigger",
+      "vazkii/botania/api/wand/IWandable",
+      "vazkii/botania/api/wand/IWandHUD",
+      "vazkii/botania/api/lexicon/ILexiconable"
+    ]
+  },
+  "vazkii/botania/common/block/BlockIncensePlate": {
+    "name": "vazkii/botania/common/block/BlockIncensePlate",
+    "interfaces": [
+      "vazkii/botania/api/lexicon/ILexiconable"
+    ]
+  },
+  "vazkii/botania/common/block/BlockLightLauncher": {
+    "name": "vazkii/botania/common/block/BlockLightLauncher",
+    "interfaces": [
+      "vazkii/botania/api/lexicon/ILexiconable"
+    ]
+  },
+  "vazkii/botania/common/block/BlockLightRelay": {
+    "name": "vazkii/botania/common/block/BlockLightRelay",
+    "interfaces": [
+      "vazkii/botania/api/wand/IWandable",
+      "vazkii/botania/api/lexicon/ILexiconable"
+    ]
+  },
+  "vazkii/botania/common/block/BlockLivingrock": {
+    "name": "vazkii/botania/common/block/BlockLivingrock",
+    "interfaces": [
+      "vazkii/botania/api/lexicon/ILexiconable"
+    ]
+  },
+  "vazkii/botania/common/block/BlockLivingwood": {
+    "name": "vazkii/botania/common/block/BlockLivingwood",
+    "interfaces": [
+      "vazkii/botania/api/lexicon/ILexiconable"
+    ]
+  },
+  "vazkii/botania/common/block/BlockManaBomb": {
+    "name": "vazkii/botania/common/block/BlockManaBomb",
+    "interfaces": [
+      "vazkii/botania/api/mana/IManaTrigger",
+      "vazkii/botania/api/lexicon/ILexiconable"
+    ]
+  },
+  "vazkii/botania/common/block/BlockMod": {
+    "name": "vazkii/botania/common/block/BlockMod",
+    "interfaces": [
+      "vazkii/botania/client/render/IModelRegister"
+    ]
+  },
+  "vazkii/botania/common/block/BlockModDoubleFlower": {
+    "name": "vazkii/botania/common/block/BlockModDoubleFlower",
+    "interfaces": [
+      "vazkii/botania/api/lexicon/ILexiconable",
+      "vazkii/botania/client/render/IModelRegister"
+    ]
+  },
+  "vazkii/botania/common/block/BlockModFlower": {
+    "name": "vazkii/botania/common/block/BlockModFlower",
+    "interfaces": [
+      "vazkii/botania/api/lexicon/ILexiconable",
+      "net/minecraft/block/IGrowable",
+      "vazkii/botania/client/render/IModelRegister"
+    ]
+  },
+  "vazkii/botania/common/block/BlockOpenCrate": {
+    "name": "vazkii/botania/common/block/BlockOpenCrate",
+    "interfaces": [
+      "vazkii/botania/api/lexicon/ILexiconable",
+      "vazkii/botania/api/wand/IWandable",
+      "vazkii/botania/api/wand/IWandHUD"
+    ]
+  },
+  "vazkii/botania/common/block/BlockPistonRelay": {
+    "name": "vazkii/botania/common/block/BlockPistonRelay",
+    "interfaces": [
+      "vazkii/botania/api/wand/IWandable",
+      "vazkii/botania/api/lexicon/ILexiconable"
+    ],
+    "annotations": [
+      {
+        "type": "METHOD",
+        "name": "Lnet/minecraftforge/fml/common/eventhandler/SubscribeEvent;",
+        "target": "onWorldLoad(Lnet/minecraftforge/event/world/WorldEvent$Load;)V"
+      },
+      {
+        "type": "METHOD",
+        "name": "Lnet/minecraftforge/fml/common/eventhandler/SubscribeEvent;",
+        "target": "onWorldUnload(Lnet/minecraftforge/event/world/WorldEvent$Unload;)V"
+      },
+      {
+        "type": "METHOD",
+        "name": "Lnet/minecraftforge/fml/common/eventhandler/SubscribeEvent;",
+        "target": "tickEnd(Lnet/minecraftforge/fml/common/gameevent/TickEvent;)V"
+      }
+    ]
+  },
+  "vazkii/botania/common/block/BlockPlatform": {
+    "name": "vazkii/botania/common/block/BlockPlatform",
+    "interfaces": [
+      "vazkii/botania/api/lexicon/ILexiconable",
+      "vazkii/botania/api/wand/IWandable",
+      "vazkii/botania/api/mana/IManaCollisionGhost"
+    ]
+  },
+  "vazkii/botania/common/block/BlockPylon": {
+    "name": "vazkii/botania/common/block/BlockPylon",
+    "interfaces": [
+      "vazkii/botania/api/lexicon/ILexiconable",
+      "thaumcraft/api/crafting/IInfusionStabiliser"
+    ],
+    "annotations": [
+      {
+        "type": "CLASS",
+        "name": "Lnet/minecraftforge/fml/common/Optional$Interface;",
+        "target": "vazkii/botania/common/block/BlockPylon",
+        "values": {
+          "iface": {
+            "value": "thaumcraft.api.crafting.IInfusionStabiliser"
+          },
+          "modid": {
+            "value": "thaumcraft"
+          },
+          "striprefs": {
+            "type": "BOOL",
+            "value": "true"
+          }
+        }
+      }
+    ]
+  },
+  "vazkii/botania/common/block/BlockRoot": {
+    "name": "vazkii/botania/common/block/BlockRoot",
+    "interfaces": [
+      "vazkii/botania/api/lexicon/ILexiconable"
+    ]
+  },
+  "vazkii/botania/common/block/BlockSolidVines": {
+    "name": "vazkii/botania/common/block/BlockSolidVines",
+    "interfaces": [
+      "vazkii/botania/api/lexicon/ILexiconable"
+    ]
+  },
+  "vazkii/botania/common/block/BlockSparkChanger": {
+    "name": "vazkii/botania/common/block/BlockSparkChanger",
+    "interfaces": [
+      "vazkii/botania/api/lexicon/ILexiconable"
+    ]
+  },
+  "vazkii/botania/common/block/BlockSpecialFlower": {
+    "name": "vazkii/botania/common/block/BlockSpecialFlower",
+    "interfaces": [
+      "vazkii/botania/api/subtile/ISpecialFlower",
+      "vazkii/botania/api/wand/IWandable",
+      "vazkii/botania/api/lexicon/ILexiconable",
+      "vazkii/botania/api/wand/IWandHUD",
+      "vazkii/botania/client/render/IModelRegister"
+    ]
+  },
+  "vazkii/botania/common/block/BlockStorage": {
+    "name": "vazkii/botania/common/block/BlockStorage",
+    "interfaces": [
+      "vazkii/botania/api/lexicon/ILexiconable"
+    ]
+  },
+  "vazkii/botania/common/block/BlockTeruTeruBozu": {
+    "name": "vazkii/botania/common/block/BlockTeruTeruBozu",
+    "interfaces": [
+      "vazkii/botania/api/lexicon/ILexiconable"
+    ]
+  },
+  "vazkii/botania/common/block/BlockTinyPlanet": {
+    "name": "vazkii/botania/common/block/BlockTinyPlanet",
+    "interfaces": [
+      "vazkii/botania/api/lexicon/ILexiconable",
+      "vazkii/botania/api/mana/IManaCollisionGhost"
+    ]
+  },
+  "vazkii/botania/common/block/ModBlocks": {
+    "name": "vazkii/botania/common/block/ModBlocks",
+    "annotations": [
+      {
+        "type": "CLASS",
+        "name": "Lnet/minecraftforge/fml/common/Mod$EventBusSubscriber;",
+        "target": "vazkii/botania/common/block/ModBlocks",
+        "values": {
+          "modid": {
+            "value": "botania"
+          }
+        }
+      },
+      {
+        "type": "METHOD",
+        "name": "Lnet/minecraftforge/fml/common/eventhandler/SubscribeEvent;",
+        "target": "registerBlocks(Lnet/minecraftforge/event/RegistryEvent$Register;)V"
+      },
+      {
+        "type": "METHOD",
+        "name": "Lnet/minecraftforge/fml/common/eventhandler/SubscribeEvent;",
+        "target": "registerItemBlocks(Lnet/minecraftforge/event/RegistryEvent$Register;)V"
+      }
+    ]
+  },
+  "vazkii/botania/common/block/ModFluffBlocks": {
+    "name": "vazkii/botania/common/block/ModFluffBlocks",
+    "annotations": [
+      {
+        "type": "CLASS",
+        "name": "Lnet/minecraftforge/fml/common/Mod$EventBusSubscriber;",
+        "target": "vazkii/botania/common/block/ModFluffBlocks",
+        "values": {
+          "modid": {
+            "value": "botania"
+          }
+        }
+      },
+      {
+        "type": "METHOD",
+        "name": "Lnet/minecraftforge/fml/common/eventhandler/SubscribeEvent;",
+        "target": "register(Lnet/minecraftforge/event/RegistryEvent$Register;)V"
+      },
+      {
+        "type": "METHOD",
+        "name": "Lnet/minecraftforge/fml/common/eventhandler/SubscribeEvent;",
+        "target": "registerItemBlocks(Lnet/minecraftforge/event/RegistryEvent$Register;)V"
+      }
+    ]
+  },
+  "vazkii/botania/common/block/corporea/BlockCorporeaCrystalCube": {
+    "name": "vazkii/botania/common/block/corporea/BlockCorporeaCrystalCube",
+    "interfaces": [
+      "vazkii/botania/api/lexicon/ILexiconable",
+      "vazkii/botania/api/wand/IWandable"
+    ]
+  },
+  "vazkii/botania/common/block/corporea/BlockCorporeaFunnel": {
+    "name": "vazkii/botania/common/block/corporea/BlockCorporeaFunnel",
+    "interfaces": [
+      "vazkii/botania/api/lexicon/ILexiconable"
+    ]
+  },
+  "vazkii/botania/common/block/corporea/BlockCorporeaIndex": {
+    "name": "vazkii/botania/common/block/corporea/BlockCorporeaIndex",
+    "interfaces": [
+      "vazkii/botania/api/lexicon/ILexiconable"
+    ]
+  },
+  "vazkii/botania/common/block/corporea/BlockCorporeaInterceptor": {
+    "name": "vazkii/botania/common/block/corporea/BlockCorporeaInterceptor",
+    "interfaces": [
+      "vazkii/botania/api/lexicon/ILexiconable"
+    ]
+  },
+  "vazkii/botania/common/block/corporea/BlockCorporeaRetainer": {
+    "name": "vazkii/botania/common/block/corporea/BlockCorporeaRetainer",
+    "interfaces": [
+      "vazkii/botania/api/lexicon/ILexiconable"
+    ]
+  },
+  "vazkii/botania/common/block/decor/BlockBlaze": {
+    "name": "vazkii/botania/common/block/decor/BlockBlaze",
+    "interfaces": [
+      "vazkii/botania/api/lexicon/ILexiconable"
+    ]
+  },
+  "vazkii/botania/common/block/decor/BlockCustomBrick": {
+    "name": "vazkii/botania/common/block/decor/BlockCustomBrick",
+    "interfaces": [
+      "vazkii/botania/api/lexicon/ILexiconable"
+    ]
+  },
+  "vazkii/botania/common/block/decor/BlockElfGlass": {
+    "name": "vazkii/botania/common/block/decor/BlockElfGlass",
+    "interfaces": [
+      "vazkii/botania/api/recipe/IElvenItem",
+      "vazkii/botania/api/lexicon/ILexiconable"
+    ]
+  },
+  "vazkii/botania/common/block/decor/BlockFloatingFlower": {
+    "name": "vazkii/botania/common/block/decor/BlockFloatingFlower",
+    "interfaces": [
+      "vazkii/botania/api/lexicon/ILexiconable",
+      "thaumcraft/api/crafting/IInfusionStabiliser"
+    ],
+    "annotations": [
+      {
+        "type": "CLASS",
+        "name": "Lnet/minecraftforge/fml/common/Optional$Interface;",
+        "target": "vazkii/botania/common/block/decor/BlockFloatingFlower",
+        "values": {
+          "iface": {
+            "value": "thaumcraft.api.crafting.IInfusionStabiliser"
+          },
+          "modid": {
+            "value": "thaumcraft"
+          },
+          "striprefs": {
+            "type": "BOOL",
+            "value": "true"
+          }
+        }
+      }
+    ]
+  },
+  "vazkii/botania/common/block/decor/BlockManaFlame": {
+    "name": "vazkii/botania/common/block/decor/BlockManaFlame",
+    "interfaces": [
+      "vazkii/botania/api/lexicon/ILexiconable"
+    ],
+    "annotations": [
+      {
+        "type": "METHOD",
+        "name": "Lnet/minecraftforge/fml/common/Optional$Method;",
+        "target": "getLightValue(Lnet/minecraft/block/state/IBlockState;Lnet/minecraft/world/IBlockAccess;Lnet/minecraft/util/math/BlockPos;)I",
+        "values": {
+          "modid": {
+            "value": "easycoloredlights"
+          }
+        }
+      }
+    ]
+  },
+  "vazkii/botania/common/block/decor/BlockManaGlass": {
+    "name": "vazkii/botania/common/block/decor/BlockManaGlass",
+    "interfaces": [
+      "vazkii/botania/api/lexicon/ILexiconable"
+    ]
+  },
+  "vazkii/botania/common/block/decor/BlockModMushroom": {
+    "name": "vazkii/botania/common/block/decor/BlockModMushroom",
+    "interfaces": [
+      "thaumcraft/api/crafting/IInfusionStabiliser",
+      "vazkii/botania/api/item/IHornHarvestable",
+      "vazkii/botania/api/lexicon/ILexiconable",
+      "vazkii/botania/client/render/IModelRegister",
+      "vazkii/botania/api/recipe/IFlowerComponent"
+    ],
+    "annotations": [
+      {
+        "type": "CLASS",
+        "name": "Lnet/minecraftforge/fml/common/Optional$Interface;",
+        "target": "vazkii/botania/common/block/decor/BlockModMushroom",
+        "values": {
+          "iface": {
+            "value": "thaumcraft.api.crafting.IInfusionStabiliser"
+          },
+          "modid": {
+            "value": "thaumcraft"
+          },
+          "striprefs": {
+            "type": "BOOL",
+            "value": "true"
+          }
+        }
+      }
+    ]
+  },
+  "vazkii/botania/common/block/decor/BlockPetalBlock": {
+    "name": "vazkii/botania/common/block/decor/BlockPetalBlock",
+    "interfaces": [
+      "vazkii/botania/api/lexicon/ILexiconable"
+    ]
+  },
+  "vazkii/botania/common/block/decor/BlockShimmerrock": {
+    "name": "vazkii/botania/common/block/decor/BlockShimmerrock",
+    "interfaces": [
+      "vazkii/botania/api/lexicon/ILexiconable"
+    ]
+  },
+  "vazkii/botania/common/block/decor/BlockShimmerwoodPlanks": {
+    "name": "vazkii/botania/common/block/decor/BlockShimmerwoodPlanks",
+    "interfaces": [
+      "vazkii/botania/api/lexicon/ILexiconable"
+    ]
+  },
+  "vazkii/botania/common/block/decor/BlockShinyFlower": {
+    "name": "vazkii/botania/common/block/decor/BlockShinyFlower",
+    "interfaces": [
+      "thaumcraft/api/crafting/IInfusionStabiliser",
+      "vazkii/botania/api/item/IHornHarvestable"
+    ],
+    "annotations": [
+      {
+        "type": "CLASS",
+        "name": "Lnet/minecraftforge/fml/common/Optional$Interface;",
+        "target": "vazkii/botania/common/block/decor/BlockShinyFlower",
+        "values": {
+          "iface": {
+            "value": "thaumcraft.api.crafting.IInfusionStabiliser"
+          },
+          "modid": {
+            "value": "thaumcraft"
+          },
+          "striprefs": {
+            "type": "BOOL",
+            "value": "true"
+          }
+        }
+      }
+    ]
+  },
+  "vazkii/botania/common/block/decor/BlockStarfield": {
+    "name": "vazkii/botania/common/block/decor/BlockStarfield",
+    "interfaces": [
+      "vazkii/botania/api/lexicon/ILexiconable"
+    ]
+  },
+  "vazkii/botania/common/block/decor/BlockTinyPotato": {
+    "name": "vazkii/botania/common/block/decor/BlockTinyPotato",
+    "interfaces": [
+      "vazkii/botania/api/lexicon/ILexiconable"
+    ]
+  },
+  "vazkii/botania/common/block/decor/biomestone/BlockBiomeStone": {
+    "name": "vazkii/botania/common/block/decor/biomestone/BlockBiomeStone",
+    "interfaces": [
+      "vazkii/botania/api/lexicon/ILexiconable"
+    ]
+  },
+  "vazkii/botania/common/block/decor/panes/BlockModPane": {
+    "name": "vazkii/botania/common/block/decor/panes/BlockModPane",
+    "interfaces": [
+      "vazkii/botania/client/render/IModelRegister"
+    ]
+  },
+  "vazkii/botania/common/block/decor/quartz/BlockSpecialQuartz": {
+    "name": "vazkii/botania/common/block/decor/quartz/BlockSpecialQuartz",
+    "interfaces": [
+      "vazkii/botania/api/lexicon/ILexiconable"
+    ]
+  },
+  "vazkii/botania/common/block/decor/slabs/BlockModSlab": {
+    "name": "vazkii/botania/common/block/decor/slabs/BlockModSlab",
+    "interfaces": [
+      "vazkii/botania/api/lexicon/ILexiconable",
+      "vazkii/botania/client/render/IModelRegister"
+    ]
+  },
+  "vazkii/botania/common/block/decor/slabs/BlockModSlab$DummyEnum": {
+    "name": "vazkii/botania/common/block/decor/slabs/BlockModSlab$DummyEnum",
+    "interfaces": [
+      "net/minecraft/util/IStringSerializable"
+    ]
+  },
+  "vazkii/botania/common/block/decor/stairs/BlockModStairs": {
+    "name": "vazkii/botania/common/block/decor/stairs/BlockModStairs",
+    "interfaces": [
+      "vazkii/botania/api/lexicon/ILexiconable",
+      "vazkii/botania/client/render/IModelRegister"
+    ]
+  },
+  "vazkii/botania/common/block/decor/walls/BlockModWall": {
+    "name": "vazkii/botania/common/block/decor/walls/BlockModWall",
+    "interfaces": [
+      "vazkii/botania/api/lexicon/ILexiconable",
+      "vazkii/botania/client/render/IModelRegister"
+    ]
+  },
+  "vazkii/botania/common/block/mana/BlockAlchemyCatalyst": {
+    "name": "vazkii/botania/common/block/mana/BlockAlchemyCatalyst",
+    "interfaces": [
+      "vazkii/botania/api/lexicon/ILexiconable",
+      "vazkii/botania/api/mana/IPoolOverlayProvider"
+    ]
+  },
+  "vazkii/botania/common/block/mana/BlockBellows": {
+    "name": "vazkii/botania/common/block/mana/BlockBellows",
+    "interfaces": [
+      "vazkii/botania/api/lexicon/ILexiconable"
+    ]
+  },
+  "vazkii/botania/common/block/mana/BlockBrewery": {
+    "name": "vazkii/botania/common/block/mana/BlockBrewery",
+    "interfaces": [
+      "vazkii/botania/api/lexicon/ILexiconable",
+      "vazkii/botania/api/wand/IWandHUD"
+    ]
+  },
+  "vazkii/botania/common/block/mana/BlockDistributor": {
+    "name": "vazkii/botania/common/block/mana/BlockDistributor",
+    "interfaces": [
+      "vazkii/botania/api/lexicon/ILexiconable"
+    ]
+  },
+  "vazkii/botania/common/block/mana/BlockEnchanter": {
+    "name": "vazkii/botania/common/block/mana/BlockEnchanter",
+    "interfaces": [
+      "vazkii/botania/api/wand/IWandable",
+      "vazkii/botania/api/lexicon/ILexiconable",
+      "vazkii/botania/api/wand/IWandHUD"
+    ]
+  },
+  "vazkii/botania/common/block/mana/BlockForestDrum": {
+    "name": "vazkii/botania/common/block/mana/BlockForestDrum",
+    "interfaces": [
+      "vazkii/botania/api/mana/IManaTrigger",
+      "vazkii/botania/api/lexicon/ILexiconable"
+    ]
+  },
+  "vazkii/botania/common/block/mana/BlockManaDetector": {
+    "name": "vazkii/botania/common/block/mana/BlockManaDetector",
+    "interfaces": [
+      "vazkii/botania/api/lexicon/ILexiconable",
+      "vazkii/botania/api/mana/IManaCollisionGhost"
+    ]
+  },
+  "vazkii/botania/common/block/mana/BlockManaVoid": {
+    "name": "vazkii/botania/common/block/mana/BlockManaVoid",
+    "interfaces": [
+      "vazkii/botania/api/lexicon/ILexiconable",
+      "vazkii/botania/api/mana/IPoolOverlayProvider"
+    ]
+  },
+  "vazkii/botania/common/block/mana/BlockPool": {
+    "name": "vazkii/botania/common/block/mana/BlockPool",
+    "interfaces": [
+      "vazkii/botania/api/wand/IWandHUD",
+      "vazkii/botania/api/wand/IWandable",
+      "vazkii/botania/api/lexicon/ILexiconable"
+    ]
+  },
+  "vazkii/botania/common/block/mana/BlockPrism": {
+    "name": "vazkii/botania/common/block/mana/BlockPrism",
+    "interfaces": [
+      "vazkii/botania/api/mana/IManaTrigger",
+      "vazkii/botania/api/lexicon/ILexiconable",
+      "vazkii/botania/api/mana/IManaCollisionGhost"
+    ]
+  },
+  "vazkii/botania/common/block/mana/BlockPump": {
+    "name": "vazkii/botania/common/block/mana/BlockPump",
+    "interfaces": [
+      "vazkii/botania/api/lexicon/ILexiconable"
+    ]
+  },
+  "vazkii/botania/common/block/mana/BlockRFGenerator": {
+    "name": "vazkii/botania/common/block/mana/BlockRFGenerator",
+    "interfaces": [
+      "vazkii/botania/api/lexicon/ILexiconable"
+    ]
+  },
+  "vazkii/botania/common/block/mana/BlockRuneAltar": {
+    "name": "vazkii/botania/common/block/mana/BlockRuneAltar",
+    "interfaces": [
+      "vazkii/botania/api/wand/IWandable",
+      "vazkii/botania/api/lexicon/ILexiconable"
+    ]
+  },
+  "vazkii/botania/common/block/mana/BlockSpawnerClaw": {
+    "name": "vazkii/botania/common/block/mana/BlockSpawnerClaw",
+    "interfaces": [
+      "vazkii/botania/api/lexicon/ILexiconable"
+    ]
+  },
+  "vazkii/botania/common/block/mana/BlockSpreader": {
+    "name": "vazkii/botania/common/block/mana/BlockSpreader",
+    "interfaces": [
+      "vazkii/botania/api/wand/IWandable",
+      "vazkii/botania/api/wand/IWandHUD",
+      "vazkii/botania/api/lexicon/ILexiconable",
+      "vazkii/botania/api/wand/IWireframeAABBProvider"
+    ]
+  },
+  "vazkii/botania/common/block/mana/BlockTerraPlate": {
+    "name": "vazkii/botania/common/block/mana/BlockTerraPlate",
+    "interfaces": [
+      "vazkii/botania/api/lexicon/ILexiconable"
+    ]
+  },
+  "vazkii/botania/common/block/mana/BlockTurntable": {
+    "name": "vazkii/botania/common/block/mana/BlockTurntable",
+    "interfaces": [
+      "vazkii/botania/api/wand/IWandable",
+      "vazkii/botania/api/wand/IWandHUD",
+      "vazkii/botania/api/lexicon/ILexiconable"
+    ]
+  },
+  "vazkii/botania/common/block/string/BlockRedString": {
+    "name": "vazkii/botania/common/block/string/BlockRedString",
+    "interfaces": [
+      "vazkii/botania/api/lexicon/ILexiconable"
+    ]
+  },
+  "vazkii/botania/common/block/string/BlockRedStringFertilizer": {
+    "name": "vazkii/botania/common/block/string/BlockRedStringFertilizer",
+    "interfaces": [
+      "net/minecraft/block/IGrowable"
+    ]
+  },
+  "vazkii/botania/common/block/string/BlockRedStringInterceptor": {
+    "name": "vazkii/botania/common/block/string/BlockRedStringInterceptor",
+    "annotations": [
+      {
+        "type": "CLASS",
+        "name": "Lnet/minecraftforge/fml/common/Mod$EventBusSubscriber;",
+        "target": "vazkii/botania/common/block/string/BlockRedStringInterceptor",
+        "values": {
+          "modid": {
+            "value": "botania"
+          }
+        }
+      },
+      {
+        "type": "METHOD",
+        "name": "Lnet/minecraftforge/fml/common/eventhandler/SubscribeEvent;",
+        "target": "onInteract(Lnet/minecraftforge/event/entity/player/PlayerInteractEvent$RightClickBlock;)V"
+      }
+    ]
+  },
+  "vazkii/botania/common/block/subtile/functional/BergamuteEventHandler": {
+    "name": "vazkii/botania/common/block/subtile/functional/BergamuteEventHandler",
+    "annotations": [
+      {
+        "type": "CLASS",
+        "name": "Lnet/minecraftforge/fml/common/Mod$EventBusSubscriber;",
+        "target": "vazkii/botania/common/block/subtile/functional/BergamuteEventHandler",
+        "values": {
+          "modid": {
+            "value": "botania"
+          },
+          "value": {
+            "type": "ENUM",
+            "values": [
+              "Lnet/minecraftforge/fml/relauncher/Side;/CLIENT"
+            ]
+          }
+        }
+      },
+      {
+        "type": "METHOD",
+        "name": "Lnet/minecraftforge/fml/common/eventhandler/SubscribeEvent;",
+        "target": "onSoundEvent(Lnet/minecraftforge/client/event/sound/PlaySoundEvent;)V",
+        "values": {
+          "priority": {
+            "type": "ENUM",
+            "value": "Lnet/minecraftforge/fml/common/eventhandler/EventPriority;/LOWEST"
+          }
+        }
+      }
+    ]
+  },
+  "vazkii/botania/common/block/subtile/functional/BergamuteEventHandler$WrappedSound": {
+    "name": "vazkii/botania/common/block/subtile/functional/BergamuteEventHandler$WrappedSound",
+    "interfaces": [
+      "net/minecraft/client/audio/ISound"
+    ]
+  },
+  "vazkii/botania/common/block/subtile/functional/BergamuteEventHandler$WrappedTickableSound": {
+    "name": "vazkii/botania/common/block/subtile/functional/BergamuteEventHandler$WrappedTickableSound",
+    "interfaces": [
+      "net/minecraft/client/audio/ITickableSound"
+    ]
+  },
+  "vazkii/botania/common/block/subtile/functional/SubTileDaffomill": {
+    "name": "vazkii/botania/common/block/subtile/functional/SubTileDaffomill",
+    "annotations": [
+      {
+        "type": "METHOD",
+        "name": "Lnet/minecraftforge/fml/common/eventhandler/SubscribeEvent;",
+        "target": "onItemTrack(Lnet/minecraftforge/event/entity/player/PlayerEvent$StartTracking;)V"
+      }
+    ]
+  },
+  "vazkii/botania/common/block/subtile/functional/SubTileLoonuim": {
+    "name": "vazkii/botania/common/block/subtile/functional/SubTileLoonuim",
+    "annotations": [
+      {
+        "type": "CLASS",
+        "name": "Lnet/minecraftforge/fml/common/Mod$EventBusSubscriber;",
+        "target": "vazkii/botania/common/block/subtile/functional/SubTileLoonuim",
+        "values": {
+          "modid": {
+            "value": "botania"
+          }
+        }
+      },
+      {
+        "type": "METHOD",
+        "name": "Lnet/minecraftforge/fml/common/eventhandler/SubscribeEvent;",
+        "target": "onDrops(Lnet/minecraftforge/event/entity/living/LivingDropsEvent;)V",
+        "values": {
+          "priority": {
+            "type": "ENUM",
+            "value": "Lnet/minecraftforge/fml/common/eventhandler/EventPriority;/LOWEST"
+          }
+        }
+      }
+    ]
+  },
+  "vazkii/botania/common/block/subtile/functional/SubTileVinculotus": {
+    "name": "vazkii/botania/common/block/subtile/functional/SubTileVinculotus",
+    "annotations": [
+      {
+        "type": "CLASS",
+        "name": "Lnet/minecraftforge/fml/common/Mod$EventBusSubscriber;",
+        "target": "vazkii/botania/common/block/subtile/functional/SubTileVinculotus",
+        "values": {
+          "modid": {
+            "value": "botania"
+          }
+        }
+      },
+      {
+        "type": "METHOD",
+        "name": "Lnet/minecraftforge/fml/common/eventhandler/SubscribeEvent;",
+        "target": "onEndermanTeleport(Lnet/minecraftforge/event/entity/living/EnderTeleportEvent;)V"
+      }
+    ]
+  },
+  "vazkii/botania/common/block/subtile/generating/SubTileNarslimmus": {
+    "name": "vazkii/botania/common/block/subtile/generating/SubTileNarslimmus",
+    "annotations": [
+      {
+        "type": "CLASS",
+        "name": "Lnet/minecraftforge/fml/common/Mod$EventBusSubscriber;",
+        "target": "vazkii/botania/common/block/subtile/generating/SubTileNarslimmus",
+        "values": {
+          "modid": {
+            "value": "botania"
+          }
+        }
+      },
+      {
+        "type": "METHOD",
+        "name": "Lnet/minecraftforge/fml/common/eventhandler/SubscribeEvent;",
+        "target": "onSpawn(Lnet/minecraftforge/event/entity/living/LivingSpawnEvent$CheckSpawn;)V"
+      }
+    ]
+  },
+  "vazkii/botania/common/block/tile/TileAlfPortal": {
+    "name": "vazkii/botania/common/block/tile/TileAlfPortal",
+    "interfaces": [
+      "net/minecraft/util/ITickable"
+    ]
+  },
+  "vazkii/botania/common/block/tile/TileAltar": {
+    "name": "vazkii/botania/common/block/tile/TileAltar",
+    "interfaces": [
+      "vazkii/botania/api/item/IPetalApothecary",
+      "net/minecraft/util/ITickable"
+    ]
+  },
+  "vazkii/botania/common/block/tile/TileAnimatedTorch": {
+    "name": "vazkii/botania/common/block/tile/TileAnimatedTorch",
+    "interfaces": [
+      "net/minecraft/util/ITickable"
+    ]
+  },
+  "vazkii/botania/common/block/tile/TileAvatar": {
+    "name": "vazkii/botania/common/block/tile/TileAvatar",
+    "interfaces": [
+      "vazkii/botania/api/item/IAvatarTile",
+      "net/minecraft/util/ITickable"
+    ]
+  },
+  "vazkii/botania/common/block/tile/TileBifrost": {
+    "name": "vazkii/botania/common/block/tile/TileBifrost",
+    "interfaces": [
+      "net/minecraft/util/ITickable"
+    ]
+  },
+  "vazkii/botania/common/block/tile/TileBrewery": {
+    "name": "vazkii/botania/common/block/tile/TileBrewery",
+    "interfaces": [
+      "vazkii/botania/api/mana/IManaReceiver",
+      "net/minecraft/util/ITickable"
+    ]
+  },
+  "vazkii/botania/common/block/tile/TileCocoon": {
+    "name": "vazkii/botania/common/block/tile/TileCocoon",
+    "interfaces": [
+      "net/minecraft/util/ITickable"
+    ]
+  },
+  "vazkii/botania/common/block/tile/TileEnchanter": {
+    "name": "vazkii/botania/common/block/tile/TileEnchanter",
+    "interfaces": [
+      "vazkii/botania/api/mana/spark/ISparkAttachable",
+      "net/minecraft/util/ITickable"
+    ]
+  },
+  "vazkii/botania/common/block/tile/TileEnderEye": {
+    "name": "vazkii/botania/common/block/tile/TileEnderEye",
+    "interfaces": [
+      "net/minecraft/util/ITickable"
+    ]
+  },
+  "vazkii/botania/common/block/tile/TileFloatingFlower": {
+    "name": "vazkii/botania/common/block/tile/TileFloatingFlower",
+    "interfaces": [
+      "vazkii/botania/api/item/IFloatingFlower"
+    ]
+  },
+  "vazkii/botania/common/block/tile/TileFloatingSpecialFlower": {
+    "name": "vazkii/botania/common/block/tile/TileFloatingSpecialFlower",
+    "interfaces": [
+      "vazkii/botania/api/item/IFloatingFlower"
+    ]
+  },
+  "vazkii/botania/common/block/tile/TileForestEye": {
+    "name": "vazkii/botania/common/block/tile/TileForestEye",
+    "interfaces": [
+      "net/minecraft/util/ITickable"
+    ]
+  },
+  "vazkii/botania/common/block/tile/TileHourglass": {
+    "name": "vazkii/botania/common/block/tile/TileHourglass",
+    "interfaces": [
+      "net/minecraft/util/ITickable"
+    ]
+  },
+  "vazkii/botania/common/block/tile/TileIncensePlate": {
+    "name": "vazkii/botania/common/block/tile/TileIncensePlate",
+    "interfaces": [
+      "net/minecraft/util/ITickable"
+    ]
+  },
+  "vazkii/botania/common/block/tile/TileLightRelay": {
+    "name": "vazkii/botania/common/block/tile/TileLightRelay",
+    "interfaces": [
+      "net/minecraft/util/ITickable",
+      "vazkii/botania/api/wand/IWandBindable"
+    ]
+  },
+  "vazkii/botania/common/block/tile/TileManaFlame": {
+    "name": "vazkii/botania/common/block/tile/TileManaFlame",
+    "interfaces": [
+      "net/minecraft/util/ITickable"
+    ]
+  },
+  "vazkii/botania/common/block/tile/TileOpenCrate": {
+    "name": "vazkii/botania/common/block/tile/TileOpenCrate",
+    "interfaces": [
+      "net/minecraft/util/ITickable"
+    ]
+  },
+  "vazkii/botania/common/block/tile/TilePylon": {
+    "name": "vazkii/botania/common/block/tile/TilePylon",
+    "interfaces": [
+      "net/minecraft/util/ITickable"
+    ]
+  },
+  "vazkii/botania/common/block/tile/TileRuneAltar": {
+    "name": "vazkii/botania/common/block/tile/TileRuneAltar",
+    "interfaces": [
+      "vazkii/botania/api/mana/IManaReceiver",
+      "net/minecraft/util/ITickable"
+    ]
+  },
+  "vazkii/botania/common/block/tile/TileSpawnerClaw": {
+    "name": "vazkii/botania/common/block/tile/TileSpawnerClaw",
+    "interfaces": [
+      "vazkii/botania/api/mana/IManaReceiver",
+      "net/minecraft/util/ITickable"
+    ]
+  },
+  "vazkii/botania/common/block/tile/TileSpecialFlower": {
+    "name": "vazkii/botania/common/block/tile/TileSpecialFlower",
+    "interfaces": [
+      "vazkii/botania/api/wand/IWandBindable",
+      "vazkii/botania/api/subtile/ISubTileSlowableContainer",
+      "net/minecraft/util/ITickable"
+    ]
+  },
+  "vazkii/botania/common/block/tile/TileSpiritShrine": {
+    "name": "vazkii/botania/common/block/tile/TileSpiritShrine",
+    "interfaces": [
+      "net/minecraft/util/ITickable"
+    ]
+  },
+  "vazkii/botania/common/block/tile/TileStarfield": {
+    "name": "vazkii/botania/common/block/tile/TileStarfield",
+    "interfaces": [
+      "net/minecraft/util/ITickable"
+    ]
+  },
+  "vazkii/botania/common/block/tile/TileTerraPlate": {
+    "name": "vazkii/botania/common/block/tile/TileTerraPlate",
+    "interfaces": [
+      "vazkii/botania/api/mana/spark/ISparkAttachable",
+      "net/minecraft/util/ITickable"
+    ]
+  },
+  "vazkii/botania/common/block/tile/TileTeruTeruBozu": {
+    "name": "vazkii/botania/common/block/tile/TileTeruTeruBozu",
+    "interfaces": [
+      "net/minecraft/util/ITickable"
+    ]
+  },
+  "vazkii/botania/common/block/tile/TileTinyPlanet": {
+    "name": "vazkii/botania/common/block/tile/TileTinyPlanet",
+    "interfaces": [
+      "net/minecraft/util/ITickable"
+    ]
+  },
+  "vazkii/botania/common/block/tile/TileTinyPotato": {
+    "name": "vazkii/botania/common/block/tile/TileTinyPotato",
+    "interfaces": [
+      "net/minecraft/util/ITickable"
+    ]
+  },
+  "vazkii/botania/common/block/tile/corporea/TileCorporeaCrystalCube": {
+    "name": "vazkii/botania/common/block/tile/corporea/TileCorporeaCrystalCube",
+    "interfaces": [
+      "vazkii/botania/api/corporea/ICorporeaRequestor",
+      "net/minecraft/util/ITickable"
+    ]
+  },
+  "vazkii/botania/common/block/tile/corporea/TileCorporeaFunnel": {
+    "name": "vazkii/botania/common/block/tile/corporea/TileCorporeaFunnel",
+    "interfaces": [
+      "vazkii/botania/api/corporea/ICorporeaRequestor"
+    ]
+  },
+  "vazkii/botania/common/block/tile/corporea/TileCorporeaIndex": {
+    "name": "vazkii/botania/common/block/tile/corporea/TileCorporeaIndex",
+    "interfaces": [
+      "vazkii/botania/api/corporea/ICorporeaRequestor",
+      "net/minecraft/util/ITickable"
+    ]
+  },
+  "vazkii/botania/common/block/tile/corporea/TileCorporeaIndex$1": {
+    "name": "vazkii/botania/common/block/tile/corporea/TileCorporeaIndex$1",
+    "interfaces": [
+      "vazkii/botania/common/block/tile/corporea/TileCorporeaIndex$IRegexStacker"
+    ]
+  },
+  "vazkii/botania/common/block/tile/corporea/TileCorporeaIndex$10": {
+    "name": "vazkii/botania/common/block/tile/corporea/TileCorporeaIndex$10",
+    "interfaces": [
+      "vazkii/botania/common/block/tile/corporea/TileCorporeaIndex$IRegexStacker"
+    ]
+  },
+  "vazkii/botania/common/block/tile/corporea/TileCorporeaIndex$11": {
+    "name": "vazkii/botania/common/block/tile/corporea/TileCorporeaIndex$11",
+    "interfaces": [
+      "vazkii/botania/common/block/tile/corporea/TileCorporeaIndex$IRegexStacker"
+    ]
+  },
+  "vazkii/botania/common/block/tile/corporea/TileCorporeaIndex$12": {
+    "name": "vazkii/botania/common/block/tile/corporea/TileCorporeaIndex$12",
+    "interfaces": [
+      "vazkii/botania/common/block/tile/corporea/TileCorporeaIndex$IRegexStacker"
+    ]
+  },
+  "vazkii/botania/common/block/tile/corporea/TileCorporeaIndex$13": {
+    "name": "vazkii/botania/common/block/tile/corporea/TileCorporeaIndex$13",
+    "interfaces": [
+      "vazkii/botania/common/block/tile/corporea/TileCorporeaIndex$IRegexStacker"
+    ]
+  },
+  "vazkii/botania/common/block/tile/corporea/TileCorporeaIndex$14": {
+    "name": "vazkii/botania/common/block/tile/corporea/TileCorporeaIndex$14",
+    "interfaces": [
+      "vazkii/botania/common/block/tile/corporea/TileCorporeaIndex$IRegexStacker"
+    ]
+  },
+  "vazkii/botania/common/block/tile/corporea/TileCorporeaIndex$15": {
+    "name": "vazkii/botania/common/block/tile/corporea/TileCorporeaIndex$15",
+    "interfaces": [
+      "vazkii/botania/common/block/tile/corporea/TileCorporeaIndex$IRegexStacker"
+    ]
+  },
+  "vazkii/botania/common/block/tile/corporea/TileCorporeaIndex$16": {
+    "name": "vazkii/botania/common/block/tile/corporea/TileCorporeaIndex$16",
+    "interfaces": [
+      "vazkii/botania/common/block/tile/corporea/TileCorporeaIndex$IRegexStacker"
+    ]
+  },
+  "vazkii/botania/common/block/tile/corporea/TileCorporeaIndex$2": {
+    "name": "vazkii/botania/common/block/tile/corporea/TileCorporeaIndex$2",
+    "interfaces": [
+      "vazkii/botania/common/block/tile/corporea/TileCorporeaIndex$IRegexStacker"
+    ]
+  },
+  "vazkii/botania/common/block/tile/corporea/TileCorporeaIndex$3": {
+    "name": "vazkii/botania/common/block/tile/corporea/TileCorporeaIndex$3",
+    "interfaces": [
+      "vazkii/botania/common/block/tile/corporea/TileCorporeaIndex$IRegexStacker"
+    ]
+  },
+  "vazkii/botania/common/block/tile/corporea/TileCorporeaIndex$4": {
+    "name": "vazkii/botania/common/block/tile/corporea/TileCorporeaIndex$4",
+    "interfaces": [
+      "vazkii/botania/common/block/tile/corporea/TileCorporeaIndex$IRegexStacker"
+    ]
+  },
+  "vazkii/botania/common/block/tile/corporea/TileCorporeaIndex$5": {
+    "name": "vazkii/botania/common/block/tile/corporea/TileCorporeaIndex$5",
+    "interfaces": [
+      "vazkii/botania/common/block/tile/corporea/TileCorporeaIndex$IRegexStacker"
+    ]
+  },
+  "vazkii/botania/common/block/tile/corporea/TileCorporeaIndex$6": {
+    "name": "vazkii/botania/common/block/tile/corporea/TileCorporeaIndex$6",
+    "interfaces": [
+      "vazkii/botania/common/block/tile/corporea/TileCorporeaIndex$IRegexStacker"
+    ]
+  },
+  "vazkii/botania/common/block/tile/corporea/TileCorporeaIndex$7": {
+    "name": "vazkii/botania/common/block/tile/corporea/TileCorporeaIndex$7",
+    "interfaces": [
+      "vazkii/botania/common/block/tile/corporea/TileCorporeaIndex$IRegexStacker"
+    ]
+  },
+  "vazkii/botania/common/block/tile/corporea/TileCorporeaIndex$8": {
+    "name": "vazkii/botania/common/block/tile/corporea/TileCorporeaIndex$8",
+    "interfaces": [
+      "vazkii/botania/common/block/tile/corporea/TileCorporeaIndex$IRegexStacker"
+    ]
+  },
+  "vazkii/botania/common/block/tile/corporea/TileCorporeaIndex$9": {
+    "name": "vazkii/botania/common/block/tile/corporea/TileCorporeaIndex$9",
+    "interfaces": [
+      "vazkii/botania/common/block/tile/corporea/TileCorporeaIndex$IRegexStacker"
+    ]
+  },
+  "vazkii/botania/common/block/tile/corporea/TileCorporeaIndex$InputHandler": {
+    "name": "vazkii/botania/common/block/tile/corporea/TileCorporeaIndex$InputHandler",
+    "interfaces": [
+      "vazkii/botania/api/corporea/ICorporeaAutoCompleteController"
+    ],
+    "annotations": [
+      {
+        "type": "METHOD",
+        "name": "Lnet/minecraftforge/fml/common/eventhandler/SubscribeEvent;",
+        "target": "onChatMessage(Lnet/minecraftforge/event/ServerChatEvent;)V",
+        "values": {
+          "priority": {
+            "type": "ENUM",
+            "value": "Lnet/minecraftforge/fml/common/eventhandler/EventPriority;/HIGHEST"
+          }
+        }
+      }
+    ]
+  },
+  "vazkii/botania/common/block/tile/corporea/TileCorporeaInterceptor": {
+    "name": "vazkii/botania/common/block/tile/corporea/TileCorporeaInterceptor",
+    "interfaces": [
+      "vazkii/botania/api/corporea/ICorporeaInterceptor"
+    ]
+  },
+  "vazkii/botania/common/block/tile/mana/TileBellows": {
+    "name": "vazkii/botania/common/block/tile/mana/TileBellows",
+    "interfaces": [
+      "net/minecraft/util/ITickable"
+    ]
+  },
+  "vazkii/botania/common/block/tile/mana/TileDistributor": {
+    "name": "vazkii/botania/common/block/tile/mana/TileDistributor",
+    "interfaces": [
+      "vazkii/botania/api/mana/IManaReceiver",
+      "net/minecraft/util/ITickable"
+    ]
+  },
+  "vazkii/botania/common/block/tile/mana/TileManaDetector": {
+    "name": "vazkii/botania/common/block/tile/mana/TileManaDetector",
+    "interfaces": [
+      "net/minecraft/util/ITickable"
+    ]
+  },
+  "vazkii/botania/common/block/tile/mana/TileManaVoid": {
+    "name": "vazkii/botania/common/block/tile/mana/TileManaVoid",
+    "interfaces": [
+      "vazkii/botania/api/mana/IClientManaHandler"
+    ]
+  },
+  "vazkii/botania/common/block/tile/mana/TilePool": {
+    "name": "vazkii/botania/common/block/tile/mana/TilePool",
+    "interfaces": [
+      "vazkii/botania/api/mana/IManaPool",
+      "vazkii/botania/api/mana/IKeyLocked",
+      "vazkii/botania/api/mana/spark/ISparkAttachable",
+      "vazkii/botania/api/mana/IThrottledPacket",
+      "net/minecraft/util/ITickable"
+    ]
+  },
+  "vazkii/botania/common/block/tile/mana/TilePump": {
+    "name": "vazkii/botania/common/block/tile/mana/TilePump",
+    "interfaces": [
+      "net/minecraft/util/ITickable"
+    ]
+  },
+  "vazkii/botania/common/block/tile/mana/TileRFGenerator": {
+    "name": "vazkii/botania/common/block/tile/mana/TileRFGenerator",
+    "interfaces": [
+      "vazkii/botania/api/mana/IManaReceiver",
+      "net/minecraft/util/ITickable"
+    ]
+  },
+  "vazkii/botania/common/block/tile/mana/TileRFGenerator$1": {
+    "name": "vazkii/botania/common/block/tile/mana/TileRFGenerator$1",
+    "interfaces": [
+      "net/minecraftforge/energy/IEnergyStorage"
+    ]
+  },
+  "vazkii/botania/common/block/tile/mana/TileSpreader": {
+    "name": "vazkii/botania/common/block/tile/mana/TileSpreader",
+    "interfaces": [
+      "vazkii/botania/api/mana/IManaCollector",
+      "vazkii/botania/api/wand/IWandBindable",
+      "vazkii/botania/api/mana/IKeyLocked",
+      "vazkii/botania/api/mana/IThrottledPacket",
+      "vazkii/botania/api/mana/IManaSpreader",
+      "vazkii/botania/api/mana/IDirectioned",
+      "net/minecraft/util/ITickable"
+    ]
+  },
+  "vazkii/botania/common/block/tile/mana/TileTurntable": {
+    "name": "vazkii/botania/common/block/tile/mana/TileTurntable",
+    "interfaces": [
+      "net/minecraft/util/ITickable"
+    ]
+  },
+  "vazkii/botania/common/block/tile/string/TileRedString": {
+    "name": "vazkii/botania/common/block/tile/string/TileRedString",
+    "interfaces": [
+      "vazkii/botania/api/wand/ITileBound",
+      "net/minecraft/util/ITickable"
+    ]
+  },
+  "vazkii/botania/common/brew/ModPotions": {
+    "name": "vazkii/botania/common/brew/ModPotions",
+    "annotations": [
+      {
+        "type": "CLASS",
+        "name": "Lnet/minecraftforge/fml/common/Mod$EventBusSubscriber;",
+        "target": "vazkii/botania/common/brew/ModPotions",
+        "values": {
+          "modid": {
+            "value": "botania"
+          }
+        }
+      },
+      {
+        "type": "METHOD",
+        "name": "Lnet/minecraftforge/fml/common/eventhandler/SubscribeEvent;",
+        "target": "registerPotions(Lnet/minecraftforge/event/RegistryEvent$Register;)V"
+      }
+    ]
+  },
+  "vazkii/botania/common/brew/potion/PotionBloodthirst": {
+    "name": "vazkii/botania/common/brew/potion/PotionBloodthirst",
+    "annotations": [
+      {
+        "type": "METHOD",
+        "name": "Lnet/minecraftforge/fml/common/eventhandler/SubscribeEvent;",
+        "target": "onSpawn(Lnet/minecraftforge/event/entity/living/LivingSpawnEvent$CheckSpawn;)V"
+      }
+    ]
+  },
+  "vazkii/botania/common/brew/potion/PotionEmptiness": {
+    "name": "vazkii/botania/common/brew/potion/PotionEmptiness",
+    "annotations": [
+      {
+        "type": "METHOD",
+        "name": "Lnet/minecraftforge/fml/common/eventhandler/SubscribeEvent;",
+        "target": "onSpawn(Lnet/minecraftforge/event/entity/living/LivingSpawnEvent$CheckSpawn;)V"
+      }
+    ]
+  },
+  "vazkii/botania/common/brew/potion/PotionSoulCross": {
+    "name": "vazkii/botania/common/brew/potion/PotionSoulCross",
+    "annotations": [
+      {
+        "type": "METHOD",
+        "name": "Lnet/minecraftforge/fml/common/eventhandler/SubscribeEvent;",
+        "target": "onEntityKill(Lnet/minecraftforge/event/entity/living/LivingDeathEvent;)V"
+      }
+    ]
+  },
+  "vazkii/botania/common/core/handler/BiomeDecorationHandler": {
+    "name": "vazkii/botania/common/core/handler/BiomeDecorationHandler",
+    "annotations": [
+      {
+        "type": "METHOD",
+        "name": "Lnet/minecraftforge/fml/common/eventhandler/SubscribeEvent;",
+        "target": "onWorldDecoration(Lnet/minecraftforge/event/terraingen/DecorateBiomeEvent$Decorate;)V",
+        "values": {
+          "priority": {
+            "type": "ENUM",
+            "value": "Lnet/minecraftforge/fml/common/eventhandler/EventPriority;/LOWEST"
+          }
+        }
+      }
+    ]
+  },
+  "vazkii/botania/common/core/handler/CommonTickHandler": {
+    "name": "vazkii/botania/common/core/handler/CommonTickHandler",
+    "annotations": [
+      {
+        "type": "CLASS",
+        "name": "Lnet/minecraftforge/fml/common/Mod$EventBusSubscriber;",
+        "target": "vazkii/botania/common/core/handler/CommonTickHandler",
+        "values": {
+          "modid": {
+            "value": "botania"
+          }
+        }
+      },
+      {
+        "type": "METHOD",
+        "name": "Lnet/minecraftforge/fml/common/eventhandler/SubscribeEvent;",
+        "target": "onTick(Lnet/minecraftforge/fml/common/gameevent/TickEvent$WorldTickEvent;)V"
+      }
+    ]
+  },
+  "vazkii/botania/common/core/handler/ConfigHandler$ChangeListener": {
+    "name": "vazkii/botania/common/core/handler/ConfigHandler$ChangeListener",
+    "annotations": [
+      {
+        "type": "CLASS",
+        "name": "Lnet/minecraftforge/fml/common/Mod$EventBusSubscriber;",
+        "target": "vazkii/botania/common/core/handler/ConfigHandler$ChangeListener",
+        "values": {
+          "modid": {
+            "value": "botania"
+          }
+        }
+      },
+      {
+        "type": "METHOD",
+        "name": "Lnet/minecraftforge/fml/common/eventhandler/SubscribeEvent;",
+        "target": "onConfigChanged(Lnet/minecraftforge/fml/client/event/ConfigChangedEvent$OnConfigChangedEvent;)V"
+      }
+    ]
+  },
+  "vazkii/botania/common/core/handler/InternalMethodHandler": {
+    "name": "vazkii/botania/common/core/handler/InternalMethodHandler",
+    "annotations": [
+      {
+        "type": "METHOD",
+        "name": "Lnet/minecraftforge/fml/common/Optional$Method;",
+        "target": "isBuildcraftPipe(Lnet/minecraft/tileentity/TileEntity;)Z",
+        "values": {
+          "modid": {
+            "value": "BuildCraft|Transport"
+          }
+        }
+      }
+    ]
+  },
+  "vazkii/botania/common/core/handler/ManaNetworkHandler": {
+    "name": "vazkii/botania/common/core/handler/ManaNetworkHandler",
+    "interfaces": [
+      "vazkii/botania/api/internal/IManaNetwork"
+    ],
+    "annotations": [
+      {
+        "type": "METHOD",
+        "name": "Lnet/minecraftforge/fml/common/eventhandler/SubscribeEvent;",
+        "target": "onNetworkEvent(Lvazkii/botania/api/mana/ManaNetworkEvent;)V"
+      }
+    ]
+  },
+  "vazkii/botania/common/core/handler/ModSounds": {
+    "name": "vazkii/botania/common/core/handler/ModSounds",
+    "annotations": [
+      {
+        "type": "CLASS",
+        "name": "Lnet/minecraftforge/fml/common/Mod$EventBusSubscriber;",
+        "target": "vazkii/botania/common/core/handler/ModSounds",
+        "values": {
+          "modid": {
+            "value": "botania"
+          }
+        }
+      },
+      {
+        "type": "METHOD",
+        "name": "Lnet/minecraftforge/fml/common/eventhandler/SubscribeEvent;",
+        "target": "registerSounds(Lnet/minecraftforge/event/RegistryEvent$Register;)V"
+      }
+    ]
+  },
+  "vazkii/botania/common/core/handler/PixieHandler": {
+    "name": "vazkii/botania/common/core/handler/PixieHandler",
+    "annotations": [
+      {
+        "type": "CLASS",
+        "name": "Lnet/minecraftforge/fml/common/Mod$EventBusSubscriber;",
+        "target": "vazkii/botania/common/core/handler/PixieHandler",
+        "values": {
+          "modid": {
+            "value": "botania"
+          }
+        }
+      },
+      {
+        "type": "METHOD",
+        "name": "Lnet/minecraftforge/fml/common/eventhandler/SubscribeEvent;",
+        "target": "onDamageTaken(Lnet/minecraftforge/event/entity/living/LivingHurtEvent;)V"
+      }
+    ]
+  },
+  "vazkii/botania/common/core/handler/SheddingHandler": {
+    "name": "vazkii/botania/common/core/handler/SheddingHandler",
+    "annotations": [
+      {
+        "type": "CLASS",
+        "name": "Lnet/minecraftforge/fml/common/Mod$EventBusSubscriber;",
+        "target": "vazkii/botania/common/core/handler/SheddingHandler",
+        "values": {
+          "modid": {
+            "value": "botania"
+          }
+        }
+      },
+      {
+        "type": "METHOD",
+        "name": "Lnet/minecraftforge/fml/common/eventhandler/SubscribeEvent;",
+        "target": "onLivingUpdate(Lnet/minecraftforge/event/entity/living/LivingEvent$LivingUpdateEvent;)V"
+      }
+    ]
+  },
+  "vazkii/botania/common/core/handler/SleepingHandler": {
+    "name": "vazkii/botania/common/core/handler/SleepingHandler",
+    "annotations": [
+      {
+        "type": "CLASS",
+        "name": "Lnet/minecraftforge/fml/common/Mod$EventBusSubscriber;",
+        "target": "vazkii/botania/common/core/handler/SleepingHandler",
+        "values": {
+          "modid": {
+            "value": "botania"
+          }
+        }
+      },
+      {
+        "type": "METHOD",
+        "name": "Lnet/minecraftforge/fml/common/eventhandler/SubscribeEvent;",
+        "target": "trySleep(Lnet/minecraftforge/event/entity/player/PlayerSleepInBedEvent;)V"
+      }
+    ]
+  },
+  "vazkii/botania/common/core/loot/EnableRelics": {
+    "name": "vazkii/botania/common/core/loot/EnableRelics",
+    "interfaces": [
+      "net/minecraft/world/storage/loot/conditions/LootCondition"
+    ]
+  },
+  "vazkii/botania/common/core/loot/LootHandler": {
+    "name": "vazkii/botania/common/core/loot/LootHandler",
+    "annotations": [
+      {
+        "type": "METHOD",
+        "name": "Lnet/minecraftforge/fml/common/eventhandler/SubscribeEvent;",
+        "target": "lootLoad(Lnet/minecraftforge/event/LootTableLoadEvent;)V"
+      }
+    ]
+  },
+  "vazkii/botania/common/core/loot/TrueGuardianKiller": {
+    "name": "vazkii/botania/common/core/loot/TrueGuardianKiller",
+    "interfaces": [
+      "net/minecraft/world/storage/loot/conditions/LootCondition"
+    ]
+  },
+  "vazkii/botania/common/core/proxy/ServerProxy": {
+    "name": "vazkii/botania/common/core/proxy/ServerProxy",
+    "interfaces": [
+      "vazkii/botania/common/core/proxy/IProxy"
+    ]
+  },
+  "vazkii/botania/common/core/version/AdaptorNotifier": {
+    "name": "vazkii/botania/common/core/version/AdaptorNotifier",
+    "annotations": [
+      {
+        "type": "METHOD",
+        "name": "Lnet/minecraftforge/fml/common/eventhandler/SubscribeEvent;",
+        "target": "onTick(Lnet/minecraftforge/fml/common/gameevent/TickEvent$ClientTickEvent;)V"
+      }
+    ]
+  },
+  "vazkii/botania/common/core/version/VersionChecker": {
+    "name": "vazkii/botania/common/core/version/VersionChecker",
+    "annotations": [
+      {
+        "type": "CLASS",
+        "name": "Lnet/minecraftforge/fml/common/Mod$EventBusSubscriber;",
+        "target": "vazkii/botania/common/core/version/VersionChecker",
+        "values": {
+          "modid": {
+            "value": "botania"
+          },
+          "value": {
+            "type": "ENUM",
+            "values": [
+              "Lnet/minecraftforge/fml/relauncher/Side;/CLIENT"
+            ]
+          }
+        }
+      },
+      {
+        "type": "METHOD",
+        "name": "Lnet/minecraftforge/fml/common/eventhandler/SubscribeEvent;",
+        "target": "onTick(Lnet/minecraftforge/fml/common/gameevent/TickEvent$ClientTickEvent;)V"
+      }
+    ]
+  },
+  "vazkii/botania/common/crafting/DarkQuartzConditionFactory": {
+    "name": "vazkii/botania/common/crafting/DarkQuartzConditionFactory",
+    "interfaces": [
+      "net/minecraftforge/common/crafting/IConditionFactory"
+    ]
+  },
+  "vazkii/botania/common/crafting/FluxfieldConditionFactory": {
+    "name": "vazkii/botania/common/crafting/FluxfieldConditionFactory",
+    "interfaces": [
+      "net/minecraftforge/common/crafting/IConditionFactory"
+    ]
+  },
+  "vazkii/botania/common/crafting/ModCraftingRecipes": {
+    "name": "vazkii/botania/common/crafting/ModCraftingRecipes",
+    "annotations": [
+      {
+        "type": "CLASS",
+        "name": "Lnet/minecraftforge/fml/common/Mod$EventBusSubscriber;",
+        "target": "vazkii/botania/common/crafting/ModCraftingRecipes",
+        "values": {
+          "modid": {
+            "value": "botania"
+          }
+        }
+      },
+      {
+        "type": "METHOD",
+        "name": "Lnet/minecraftforge/fml/common/eventhandler/SubscribeEvent;",
+        "target": "registerRecipes(Lnet/minecraftforge/event/RegistryEvent$Register;)V"
+      }
+    ]
+  },
+  "vazkii/botania/common/crafting/recipe/AncientWillRecipe": {
+    "name": "vazkii/botania/common/crafting/recipe/AncientWillRecipe",
+    "interfaces": [
+      "net/minecraft/item/crafting/IRecipe"
+    ]
+  },
+  "vazkii/botania/common/crafting/recipe/BlackHoleTalismanExtractRecipe": {
+    "name": "vazkii/botania/common/crafting/recipe/BlackHoleTalismanExtractRecipe",
+    "interfaces": [
+      "net/minecraft/item/crafting/IRecipe"
+    ]
+  },
+  "vazkii/botania/common/crafting/recipe/CompositeLensRecipe": {
+    "name": "vazkii/botania/common/crafting/recipe/CompositeLensRecipe",
+    "interfaces": [
+      "net/minecraft/item/crafting/IRecipe"
+    ]
+  },
+  "vazkii/botania/common/crafting/recipe/CosmeticAttachRecipe": {
+    "name": "vazkii/botania/common/crafting/recipe/CosmeticAttachRecipe",
+    "interfaces": [
+      "net/minecraft/item/crafting/IRecipe"
+    ]
+  },
+  "vazkii/botania/common/crafting/recipe/CosmeticRemoveRecipe": {
+    "name": "vazkii/botania/common/crafting/recipe/CosmeticRemoveRecipe",
+    "interfaces": [
+      "net/minecraft/item/crafting/IRecipe"
+    ]
+  },
+  "vazkii/botania/common/crafting/recipe/HelmRevealingRecipe": {
+    "name": "vazkii/botania/common/crafting/recipe/HelmRevealingRecipe",
+    "annotations": [
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/fml/common/registry/GameRegistry$ObjectHolder;",
+        "target": "goggles",
+        "value": {
+          "value": "thaumcraft:goggles"
+        }
+      }
+    ]
+  },
+  "vazkii/botania/common/crafting/recipe/KeepIvyRecipe": {
+    "name": "vazkii/botania/common/crafting/recipe/KeepIvyRecipe",
+    "interfaces": [
+      "net/minecraft/item/crafting/IRecipe"
+    ]
+  },
+  "vazkii/botania/common/crafting/recipe/LensDyeingRecipe": {
+    "name": "vazkii/botania/common/crafting/recipe/LensDyeingRecipe",
+    "interfaces": [
+      "net/minecraft/item/crafting/IRecipe"
+    ]
+  },
+  "vazkii/botania/common/crafting/recipe/ManaGunClipRecipe": {
+    "name": "vazkii/botania/common/crafting/recipe/ManaGunClipRecipe",
+    "interfaces": [
+      "net/minecraft/item/crafting/IRecipe"
+    ]
+  },
+  "vazkii/botania/common/crafting/recipe/ManaGunLensRecipe": {
+    "name": "vazkii/botania/common/crafting/recipe/ManaGunLensRecipe",
+    "interfaces": [
+      "net/minecraft/item/crafting/IRecipe"
+    ]
+  },
+  "vazkii/botania/common/crafting/recipe/ManaGunRemoveLensRecipe": {
+    "name": "vazkii/botania/common/crafting/recipe/ManaGunRemoveLensRecipe",
+    "interfaces": [
+      "net/minecraft/item/crafting/IRecipe"
+    ]
+  },
+  "vazkii/botania/common/crafting/recipe/PhantomInkRecipe": {
+    "name": "vazkii/botania/common/crafting/recipe/PhantomInkRecipe",
+    "interfaces": [
+      "net/minecraft/item/crafting/IRecipe"
+    ]
+  },
+  "vazkii/botania/common/crafting/recipe/SpecialFloatingFlowerRecipe": {
+    "name": "vazkii/botania/common/crafting/recipe/SpecialFloatingFlowerRecipe",
+    "interfaces": [
+      "net/minecraft/item/crafting/IRecipe"
+    ]
+  },
+  "vazkii/botania/common/crafting/recipe/SpellClothRecipe": {
+    "name": "vazkii/botania/common/crafting/recipe/SpellClothRecipe",
+    "interfaces": [
+      "net/minecraft/item/crafting/IRecipe"
+    ]
+  },
+  "vazkii/botania/common/crafting/recipe/TerraPickTippingRecipe": {
+    "name": "vazkii/botania/common/crafting/recipe/TerraPickTippingRecipe",
+    "interfaces": [
+      "net/minecraft/item/crafting/IRecipe"
+    ]
+  },
+  "vazkii/botania/common/entity/EntityCorporeaSpark": {
+    "name": "vazkii/botania/common/entity/EntityCorporeaSpark",
+    "interfaces": [
+      "vazkii/botania/api/corporea/ICorporeaSpark"
+    ]
+  },
+  "vazkii/botania/common/entity/EntityDoppleganger": {
+    "name": "vazkii/botania/common/entity/EntityDoppleganger",
+    "interfaces": [
+      "vazkii/botania/api/boss/IBotaniaBoss",
+      "net/minecraftforge/fml/common/registry/IEntityAdditionalSpawnData"
+    ]
+  },
+  "vazkii/botania/common/entity/EntityManaBurst": {
+    "name": "vazkii/botania/common/entity/EntityManaBurst",
+    "interfaces": [
+      "vazkii/botania/api/internal/IManaBurst"
+    ]
+  },
+  "vazkii/botania/common/entity/EntitySpark": {
+    "name": "vazkii/botania/common/entity/EntitySpark",
+    "interfaces": [
+      "vazkii/botania/api/mana/spark/ISparkEntity"
+    ]
+  },
+  "vazkii/botania/common/entity/EntityThrowableCopy": {
+    "name": "vazkii/botania/common/entity/EntityThrowableCopy",
+    "interfaces": [
+      "net/minecraft/entity/IProjectile"
+    ]
+  },
+  "vazkii/botania/common/integration/buildcraft/StatementAPIPlugin": {
+    "name": "vazkii/botania/common/integration/buildcraft/StatementAPIPlugin",
+    "interfaces": [
+      "buildcraft/api/statements/ITriggerProvider"
+    ]
+  },
+  "vazkii/botania/common/integration/buildcraft/StatementBase": {
+    "name": "vazkii/botania/common/integration/buildcraft/StatementBase",
+    "interfaces": [
+      "buildcraft/api/statements/IStatement"
+    ]
+  },
+  "vazkii/botania/common/integration/buildcraft/TASprite": {
+    "name": "vazkii/botania/common/integration/buildcraft/TASprite",
+    "interfaces": [
+      "buildcraft/api/core/render/ISprite"
+    ]
+  },
+  "vazkii/botania/common/integration/buildcraft/TriggerManaDetector": {
+    "name": "vazkii/botania/common/integration/buildcraft/TriggerManaDetector",
+    "interfaces": [
+      "buildcraft/api/statements/ITriggerInternal"
+    ]
+  },
+  "vazkii/botania/common/integration/buildcraft/TriggerManaLevel": {
+    "name": "vazkii/botania/common/integration/buildcraft/TriggerManaLevel",
+    "interfaces": [
+      "buildcraft/api/statements/ITriggerExternal"
+    ]
+  },
+  "vazkii/botania/common/integration/buildcraft/TriggerRuneAltarCanCraft": {
+    "name": "vazkii/botania/common/integration/buildcraft/TriggerRuneAltarCanCraft",
+    "interfaces": [
+      "buildcraft/api/statements/ITriggerExternal"
+    ]
+  },
+  "vazkii/botania/common/integration/corporea/WrappedInventoryBase": {
+    "name": "vazkii/botania/common/integration/corporea/WrappedInventoryBase",
+    "interfaces": [
+      "vazkii/botania/api/corporea/IWrappedInventory"
+    ]
+  },
+  "vazkii/botania/common/integration/thaumcraft/TCAspects": {
+    "name": "vazkii/botania/common/integration/thaumcraft/TCAspects",
+    "annotations": [
+      {
+        "type": "METHOD",
+        "name": "Lnet/minecraftforge/fml/common/eventhandler/SubscribeEvent;",
+        "target": "registerAspects(Lthaumcraft/api/aspects/AspectRegistryEvent;)V"
+      }
+    ]
+  },
+  "vazkii/botania/common/item/ItemBaubleBox$InvProvider": {
+    "name": "vazkii/botania/common/item/ItemBaubleBox$InvProvider",
+    "interfaces": [
+      "net/minecraftforge/common/capabilities/ICapabilitySerializable"
+    ]
+  },
+  "vazkii/botania/common/item/ItemBlackHoleTalisman": {
+    "name": "vazkii/botania/common/item/ItemBlackHoleTalisman",
+    "interfaces": [
+      "vazkii/botania/api/item/IBlockProvider"
+    ]
+  },
+  "vazkii/botania/common/item/ItemBlackLotus": {
+    "name": "vazkii/botania/common/item/ItemBlackLotus",
+    "interfaces": [
+      "vazkii/botania/api/item/IManaDissolvable"
+    ]
+  },
+  "vazkii/botania/common/item/ItemCraftingHalo": {
+    "name": "vazkii/botania/common/item/ItemCraftingHalo",
+    "annotations": [
+      {
+        "type": "METHOD",
+        "name": "Lnet/minecraftforge/fml/common/eventhandler/SubscribeEvent;",
+        "target": "onItemCrafted(Lnet/minecraftforge/fml/common/gameevent/PlayerEvent$ItemCraftedEvent;)V"
+      },
+      {
+        "type": "METHOD",
+        "name": "Lnet/minecraftforge/fml/common/eventhandler/SubscribeEvent;",
+        "target": "onRenderWorldLast(Lnet/minecraftforge/client/event/RenderWorldLastEvent;)V"
+      }
+    ]
+  },
+  "vazkii/botania/common/item/ItemEnderHand": {
+    "name": "vazkii/botania/common/item/ItemEnderHand",
+    "interfaces": [
+      "vazkii/botania/api/mana/IManaUsingItem",
+      "vazkii/botania/api/item/IBlockProvider"
+    ]
+  },
+  "vazkii/botania/common/item/ItemFlowerBag": {
+    "name": "vazkii/botania/common/item/ItemFlowerBag",
+    "annotations": [
+      {
+        "type": "METHOD",
+        "name": "Lnet/minecraftforge/fml/common/eventhandler/SubscribeEvent;",
+        "target": "onPickupItem(Lnet/minecraftforge/event/entity/player/EntityItemPickupEvent;)V"
+      }
+    ]
+  },
+  "vazkii/botania/common/item/ItemFlowerBag$InvProvider": {
+    "name": "vazkii/botania/common/item/ItemFlowerBag$InvProvider",
+    "interfaces": [
+      "net/minecraftforge/common/capabilities/ICapabilitySerializable"
+    ]
+  },
+  "vazkii/botania/common/item/ItemGrassSeeds": {
+    "name": "vazkii/botania/common/item/ItemGrassSeeds",
+    "interfaces": [
+      "vazkii/botania/common/item/IFloatingFlowerVariant"
+    ],
+    "annotations": [
+      {
+        "type": "METHOD",
+        "name": "Lnet/minecraftforge/fml/common/eventhandler/SubscribeEvent;",
+        "target": "onTickEnd(Lnet/minecraftforge/fml/common/gameevent/TickEvent$WorldTickEvent;)V"
+      }
+    ]
+  },
+  "vazkii/botania/common/item/ItemKeepIvy": {
+    "name": "vazkii/botania/common/item/ItemKeepIvy",
+    "annotations": [
+      {
+        "type": "METHOD",
+        "name": "Lnet/minecraftforge/fml/common/eventhandler/SubscribeEvent;",
+        "target": "onPlayerDrops(Lnet/minecraftforge/event/entity/player/PlayerDropsEvent;)V"
+      },
+      {
+        "type": "METHOD",
+        "name": "Lnet/minecraftforge/fml/common/eventhandler/SubscribeEvent;",
+        "target": "onPlayerRespawn(Lnet/minecraftforge/fml/common/gameevent/PlayerEvent$PlayerRespawnEvent;)V"
+      }
+    ]
+  },
+  "vazkii/botania/common/item/ItemLaputaShard": {
+    "name": "vazkii/botania/common/item/ItemLaputaShard",
+    "interfaces": [
+      "vazkii/botania/api/mana/ILensEffect",
+      "vazkii/botania/api/mana/ITinyPlanetExcempt"
+    ]
+  },
+  "vazkii/botania/common/item/ItemLexicon": {
+    "name": "vazkii/botania/common/item/ItemLexicon",
+    "interfaces": [
+      "vazkii/botania/api/lexicon/ILexicon",
+      "vazkii/botania/api/recipe/IElvenItem"
+    ]
+  },
+  "vazkii/botania/common/item/ItemManaCookie": {
+    "name": "vazkii/botania/common/item/ItemManaCookie",
+    "interfaces": [
+      "vazkii/botania/client/render/IModelRegister"
+    ]
+  },
+  "vazkii/botania/common/item/ItemManaGun": {
+    "name": "vazkii/botania/common/item/ItemManaGun",
+    "interfaces": [
+      "vazkii/botania/api/mana/IManaUsingItem"
+    ]
+  },
+  "vazkii/botania/common/item/ItemManaMirror": {
+    "name": "vazkii/botania/common/item/ItemManaMirror",
+    "interfaces": [
+      "vazkii/botania/api/mana/IManaItem",
+      "vazkii/botania/api/wand/ICoordBoundItem",
+      "vazkii/botania/api/mana/IManaTooltipDisplay"
+    ]
+  },
+  "vazkii/botania/common/item/ItemManaMirror$DummyPool": {
+    "name": "vazkii/botania/common/item/ItemManaMirror$DummyPool",
+    "interfaces": [
+      "vazkii/botania/api/mana/IManaPool"
+    ]
+  },
+  "vazkii/botania/common/item/ItemManaTablet": {
+    "name": "vazkii/botania/common/item/ItemManaTablet",
+    "interfaces": [
+      "vazkii/botania/api/mana/IManaItem",
+      "vazkii/botania/api/mana/ICreativeManaProvider",
+      "vazkii/botania/api/mana/IManaTooltipDisplay"
+    ]
+  },
+  "vazkii/botania/common/item/ItemMod": {
+    "name": "vazkii/botania/common/item/ItemMod",
+    "interfaces": [
+      "vazkii/botania/client/render/IModelRegister"
+    ]
+  },
+  "vazkii/botania/common/item/ItemSpark": {
+    "name": "vazkii/botania/common/item/ItemSpark",
+    "interfaces": [
+      "vazkii/botania/api/mana/IManaGivingItem"
+    ]
+  },
+  "vazkii/botania/common/item/ItemTwigWand": {
+    "name": "vazkii/botania/common/item/ItemTwigWand",
+    "interfaces": [
+      "vazkii/botania/api/wand/ICoordBoundItem"
+    ]
+  },
+  "vazkii/botania/common/item/ItemVirus": {
+    "name": "vazkii/botania/common/item/ItemVirus",
+    "annotations": [
+      {
+        "type": "METHOD",
+        "name": "Lnet/minecraftforge/fml/common/eventhandler/SubscribeEvent;",
+        "target": "onLivingHurt(Lnet/minecraftforge/event/entity/living/LivingHurtEvent;)V"
+      }
+    ]
+  },
+  "vazkii/botania/common/item/ModItems": {
+    "name": "vazkii/botania/common/item/ModItems",
+    "annotations": [
+      {
+        "type": "CLASS",
+        "name": "Lnet/minecraftforge/fml/common/Mod$EventBusSubscriber;",
+        "target": "vazkii/botania/common/item/ModItems",
+        "values": {
+          "modid": {
+            "value": "botania"
+          }
+        }
+      },
+      {
+        "type": "METHOD",
+        "name": "Lnet/minecraftforge/fml/common/eventhandler/SubscribeEvent;",
+        "target": "registerItems(Lnet/minecraftforge/event/RegistryEvent$Register;)V"
+      }
+    ]
+  },
+  "vazkii/botania/common/item/block/ItemBlockDreamwood": {
+    "name": "vazkii/botania/common/item/block/ItemBlockDreamwood",
+    "interfaces": [
+      "vazkii/botania/api/recipe/IElvenItem"
+    ]
+  },
+  "vazkii/botania/common/item/block/ItemBlockElven": {
+    "name": "vazkii/botania/common/item/block/ItemBlockElven",
+    "interfaces": [
+      "vazkii/botania/api/recipe/IElvenItem"
+    ]
+  },
+  "vazkii/botania/common/item/block/ItemBlockSpecialFlower": {
+    "name": "vazkii/botania/common/item/block/ItemBlockSpecialFlower",
+    "interfaces": [
+      "vazkii/botania/api/lexicon/IRecipeKeyProvider"
+    ],
+    "annotations": [
+      {
+        "type": "CLASS",
+        "name": "Lnet/minecraftforge/fml/common/Mod$EventBusSubscriber;",
+        "target": "vazkii/botania/common/item/block/ItemBlockSpecialFlower",
+        "values": {
+          "modid": {
+            "value": "botania"
+          }
+        }
+      },
+      {
+        "type": "METHOD",
+        "name": "Lnet/minecraftforge/fml/common/eventhandler/SubscribeEvent;",
+        "target": "onItemPickup(Lnet/minecraftforge/event/entity/player/EntityItemPickupEvent;)V"
+      }
+    ]
+  },
+  "vazkii/botania/common/item/block/ItemBlockStorage": {
+    "name": "vazkii/botania/common/item/block/ItemBlockStorage",
+    "interfaces": [
+      "vazkii/botania/api/recipe/IElvenItem"
+    ]
+  },
+  "vazkii/botania/common/item/brew/ItemBrewBase": {
+    "name": "vazkii/botania/common/item/brew/ItemBrewBase",
+    "interfaces": [
+      "vazkii/botania/api/brew/IBrewItem"
+    ]
+  },
+  "vazkii/botania/common/item/brew/ItemIncenseStick": {
+    "name": "vazkii/botania/common/item/brew/ItemIncenseStick",
+    "interfaces": [
+      "vazkii/botania/api/brew/IBrewItem",
+      "vazkii/botania/api/brew/IBrewContainer"
+    ]
+  },
+  "vazkii/botania/common/item/brew/ItemVial": {
+    "name": "vazkii/botania/common/item/brew/ItemVial",
+    "interfaces": [
+      "vazkii/botania/api/brew/IBrewContainer"
+    ]
+  },
+  "vazkii/botania/common/item/equipment/armor/elementium/ItemElementiumArmor": {
+    "name": "vazkii/botania/common/item/equipment/armor/elementium/ItemElementiumArmor",
+    "interfaces": [
+      "vazkii/botania/api/item/IPixieSpawner"
+    ]
+  },
+  "vazkii/botania/common/item/equipment/armor/elementium/ItemElementiumHelm": {
+    "name": "vazkii/botania/common/item/equipment/armor/elementium/ItemElementiumHelm",
+    "interfaces": [
+      "vazkii/botania/api/mana/IManaDiscountArmor"
+    ]
+  },
+  "vazkii/botania/common/item/equipment/armor/manasteel/ItemManasteelArmor": {
+    "name": "vazkii/botania/common/item/equipment/armor/manasteel/ItemManasteelArmor",
+    "interfaces": [
+      "net/minecraftforge/common/ISpecialArmor",
+      "vazkii/botania/api/mana/IManaUsingItem",
+      "vazkii/botania/api/item/IPhantomInkable",
+      "vazkii/botania/client/render/IModelRegister"
+    ]
+  },
+  "vazkii/botania/common/item/equipment/armor/manasteel/ItemManasteelHelm": {
+    "name": "vazkii/botania/common/item/equipment/armor/manasteel/ItemManasteelHelm",
+    "interfaces": [
+      "vazkii/botania/api/mana/IManaDiscountArmor"
+    ]
+  },
+  "vazkii/botania/common/item/equipment/armor/manaweave/ItemManaweaveHelm": {
+    "name": "vazkii/botania/common/item/equipment/armor/manaweave/ItemManaweaveHelm",
+    "interfaces": [
+      "vazkii/botania/api/mana/IManaDiscountArmor",
+      "vazkii/botania/api/item/IManaProficiencyArmor"
+    ]
+  },
+  "vazkii/botania/common/item/equipment/armor/terrasteel/ItemTerrasteelHelm": {
+    "name": "vazkii/botania/common/item/equipment/armor/terrasteel/ItemTerrasteelHelm",
+    "interfaces": [
+      "vazkii/botania/api/mana/IManaDiscountArmor",
+      "vazkii/botania/api/item/IAncientWillContainer",
+      "vazkii/botania/api/mana/IManaGivingItem"
+    ],
+    "annotations": [
+      {
+        "type": "METHOD",
+        "name": "Lnet/minecraftforge/fml/common/eventhandler/SubscribeEvent;",
+        "target": "onEntityAttacked(Lnet/minecraftforge/event/entity/living/LivingHurtEvent;)V"
+      }
+    ]
+  },
+  "vazkii/botania/common/item/equipment/bauble/ItemAuraRing": {
+    "name": "vazkii/botania/common/item/equipment/bauble/ItemAuraRing",
+    "interfaces": [
+      "vazkii/botania/api/mana/IManaGivingItem"
+    ]
+  },
+  "vazkii/botania/common/item/equipment/bauble/ItemBauble": {
+    "name": "vazkii/botania/common/item/equipment/bauble/ItemBauble",
+    "interfaces": [
+      "baubles/api/IBauble",
+      "vazkii/botania/api/item/ICosmeticAttachable",
+      "vazkii/botania/api/item/IPhantomInkable"
+    ],
+    "annotations": [
+      {
+        "type": "CLASS",
+        "name": "Lnet/minecraftforge/fml/common/Mod$EventBusSubscriber;",
+        "target": "vazkii/botania/common/item/equipment/bauble/ItemBauble",
+        "values": {
+          "modid": {
+            "value": "botania"
+          }
+        }
+      },
+      {
+        "type": "METHOD",
+        "name": "Lnet/minecraftforge/fml/common/eventhandler/SubscribeEvent;",
+        "target": "onDeath(Lnet/minecraftforge/event/entity/living/LivingDeathEvent;)V"
+      }
+    ]
+  },
+  "vazkii/botania/common/item/equipment/bauble/ItemBaubleCosmetic": {
+    "name": "vazkii/botania/common/item/equipment/bauble/ItemBaubleCosmetic",
+    "interfaces": [
+      "vazkii/botania/api/item/ICosmeticBauble"
+    ]
+  },
+  "vazkii/botania/common/item/equipment/bauble/ItemBloodPendant": {
+    "name": "vazkii/botania/common/item/equipment/bauble/ItemBloodPendant",
+    "interfaces": [
+      "vazkii/botania/api/brew/IBrewContainer",
+      "vazkii/botania/api/brew/IBrewItem",
+      "vazkii/botania/api/mana/IManaUsingItem",
+      "vazkii/botania/api/item/IBaubleRender"
+    ]
+  },
+  "vazkii/botania/common/item/equipment/bauble/ItemCloudPendant": {
+    "name": "vazkii/botania/common/item/equipment/bauble/ItemCloudPendant",
+    "interfaces": [
+      "vazkii/botania/api/item/IBaubleRender"
+    ]
+  },
+  "vazkii/botania/common/item/equipment/bauble/ItemDivaCharm": {
+    "name": "vazkii/botania/common/item/equipment/bauble/ItemDivaCharm",
+    "interfaces": [
+      "vazkii/botania/api/mana/IManaUsingItem",
+      "vazkii/botania/api/item/IBaubleRender"
+    ],
+    "annotations": [
+      {
+        "type": "METHOD",
+        "name": "Lnet/minecraftforge/fml/common/eventhandler/SubscribeEvent;",
+        "target": "onEntityDamaged(Lnet/minecraftforge/event/entity/living/LivingHurtEvent;)V"
+      }
+    ]
+  },
+  "vazkii/botania/common/item/equipment/bauble/ItemDodgeRing": {
+    "name": "vazkii/botania/common/item/equipment/bauble/ItemDodgeRing",
+    "annotations": [
+      {
+        "type": "CLASS",
+        "name": "Lnet/minecraftforge/fml/common/Mod$EventBusSubscriber;",
+        "target": "vazkii/botania/common/item/equipment/bauble/ItemDodgeRing",
+        "values": {
+          "modid": {
+            "value": "botania"
+          },
+          "value": {
+            "type": "ENUM",
+            "values": [
+              "Lnet/minecraftforge/fml/relauncher/Side;/CLIENT"
+            ]
+          }
+        }
+      },
+      {
+        "type": "METHOD",
+        "name": "Lnet/minecraftforge/fml/common/eventhandler/SubscribeEvent;",
+        "target": "onKeyDown(Lnet/minecraftforge/fml/common/gameevent/InputEvent$KeyInputEvent;)V"
+      }
+    ]
+  },
+  "vazkii/botania/common/item/equipment/bauble/ItemFlightTiara": {
+    "name": "vazkii/botania/common/item/equipment/bauble/ItemFlightTiara",
+    "interfaces": [
+      "vazkii/botania/api/mana/IManaUsingItem",
+      "vazkii/botania/api/item/IBaubleRender"
+    ],
+    "annotations": [
+      {
+        "type": "METHOD",
+        "name": "Lnet/minecraftforge/fml/common/eventhandler/SubscribeEvent;",
+        "target": "updatePlayerFlyStatus(Lnet/minecraftforge/event/entity/living/LivingEvent$LivingUpdateEvent;)V"
+      },
+      {
+        "type": "METHOD",
+        "name": "Lnet/minecraftforge/fml/common/eventhandler/SubscribeEvent;",
+        "target": "playerLoggedOut(Lnet/minecraftforge/fml/common/gameevent/PlayerEvent$PlayerLoggedOutEvent;)V"
+      }
+    ]
+  },
+  "vazkii/botania/common/item/equipment/bauble/ItemGoddessCharm": {
+    "name": "vazkii/botania/common/item/equipment/bauble/ItemGoddessCharm",
+    "interfaces": [
+      "vazkii/botania/api/mana/IManaUsingItem",
+      "vazkii/botania/api/item/IBaubleRender"
+    ],
+    "annotations": [
+      {
+        "type": "CLASS",
+        "name": "Lnet/minecraftforge/fml/common/Mod$EventBusSubscriber;",
+        "target": "vazkii/botania/common/item/equipment/bauble/ItemGoddessCharm",
+        "values": {
+          "modid": {
+            "value": "botania"
+          }
+        }
+      },
+      {
+        "type": "METHOD",
+        "name": "Lnet/minecraftforge/fml/common/eventhandler/SubscribeEvent;",
+        "target": "onExplosion(Lnet/minecraftforge/event/world/ExplosionEvent$Detonate;)V"
+      }
+    ]
+  },
+  "vazkii/botania/common/item/equipment/bauble/ItemHolyCloak": {
+    "name": "vazkii/botania/common/item/equipment/bauble/ItemHolyCloak",
+    "interfaces": [
+      "vazkii/botania/api/item/IBaubleRender"
+    ],
+    "annotations": [
+      {
+        "type": "METHOD",
+        "name": "Lnet/minecraftforge/fml/common/eventhandler/SubscribeEvent;",
+        "target": "onPlayerDamage(Lnet/minecraftforge/event/entity/living/LivingHurtEvent;)V"
+      }
+    ]
+  },
+  "vazkii/botania/common/item/equipment/bauble/ItemIcePendant": {
+    "name": "vazkii/botania/common/item/equipment/bauble/ItemIcePendant",
+    "interfaces": [
+      "vazkii/botania/api/item/IBaubleRender"
+    ]
+  },
+  "vazkii/botania/common/item/equipment/bauble/ItemInvisibilityCloak": {
+    "name": "vazkii/botania/common/item/equipment/bauble/ItemInvisibilityCloak",
+    "interfaces": [
+      "vazkii/botania/api/mana/IManaUsingItem"
+    ]
+  },
+  "vazkii/botania/common/item/equipment/bauble/ItemItemFinder": {
+    "name": "vazkii/botania/common/item/equipment/bauble/ItemItemFinder",
+    "interfaces": [
+      "vazkii/botania/api/item/IBaubleRender"
+    ]
+  },
+  "vazkii/botania/common/item/equipment/bauble/ItemKnockbackBelt": {
+    "name": "vazkii/botania/common/item/equipment/bauble/ItemKnockbackBelt",
+    "interfaces": [
+      "vazkii/botania/api/item/IBaubleRender"
+    ]
+  },
+  "vazkii/botania/common/item/equipment/bauble/ItemLavaPendant": {
+    "name": "vazkii/botania/common/item/equipment/bauble/ItemLavaPendant",
+    "interfaces": [
+      "vazkii/botania/api/item/IBaubleRender"
+    ]
+  },
+  "vazkii/botania/common/item/equipment/bauble/ItemMagnetRing": {
+    "name": "vazkii/botania/common/item/equipment/bauble/ItemMagnetRing",
+    "annotations": [
+      {
+        "type": "METHOD",
+        "name": "Lnet/minecraftforge/fml/common/eventhandler/SubscribeEvent;",
+        "target": "onTossItem(Lnet/minecraftforge/event/entity/item/ItemTossEvent;)V"
+      }
+    ]
+  },
+  "vazkii/botania/common/item/equipment/bauble/ItemManaRing": {
+    "name": "vazkii/botania/common/item/equipment/bauble/ItemManaRing",
+    "interfaces": [
+      "vazkii/botania/api/mana/IManaItem",
+      "vazkii/botania/api/mana/IManaTooltipDisplay"
+    ]
+  },
+  "vazkii/botania/common/item/equipment/bauble/ItemMiningRing": {
+    "name": "vazkii/botania/common/item/equipment/bauble/ItemMiningRing",
+    "interfaces": [
+      "vazkii/botania/api/mana/IManaUsingItem"
+    ]
+  },
+  "vazkii/botania/common/item/equipment/bauble/ItemMonocle": {
+    "name": "vazkii/botania/common/item/equipment/bauble/ItemMonocle",
+    "interfaces": [
+      "vazkii/botania/api/item/IBurstViewerBauble",
+      "vazkii/botania/api/item/ICosmeticBauble"
+    ]
+  },
+  "vazkii/botania/common/item/equipment/bauble/ItemPixieRing": {
+    "name": "vazkii/botania/common/item/equipment/bauble/ItemPixieRing",
+    "interfaces": [
+      "vazkii/botania/api/item/IPixieSpawner"
+    ]
+  },
+  "vazkii/botania/common/item/equipment/bauble/ItemSuperLavaPendant": {
+    "name": "vazkii/botania/common/item/equipment/bauble/ItemSuperLavaPendant",
+    "interfaces": [
+      "vazkii/botania/api/item/IBaubleRender"
+    ]
+  },
+  "vazkii/botania/common/item/equipment/bauble/ItemThirdEye": {
+    "name": "vazkii/botania/common/item/equipment/bauble/ItemThirdEye",
+    "interfaces": [
+      "vazkii/botania/api/mana/IManaUsingItem",
+      "vazkii/botania/api/item/IBaubleRender"
+    ]
+  },
+  "vazkii/botania/common/item/equipment/bauble/ItemTinyPlanet": {
+    "name": "vazkii/botania/common/item/equipment/bauble/ItemTinyPlanet",
+    "interfaces": [
+      "vazkii/botania/api/item/IBaubleRender"
+    ]
+  },
+  "vazkii/botania/common/item/equipment/bauble/ItemTravelBelt": {
+    "name": "vazkii/botania/common/item/equipment/bauble/ItemTravelBelt",
+    "interfaces": [
+      "vazkii/botania/api/item/IBaubleRender",
+      "vazkii/botania/api/mana/IManaUsingItem"
+    ],
+    "annotations": [
+      {
+        "type": "METHOD",
+        "name": "Lnet/minecraftforge/fml/common/eventhandler/SubscribeEvent;",
+        "target": "updatePlayerStepStatus(Lnet/minecraftforge/event/entity/living/LivingEvent$LivingUpdateEvent;)V"
+      },
+      {
+        "type": "METHOD",
+        "name": "Lnet/minecraftforge/fml/common/eventhandler/SubscribeEvent;",
+        "target": "onPlayerJump(Lnet/minecraftforge/event/entity/living/LivingEvent$LivingJumpEvent;)V"
+      },
+      {
+        "type": "METHOD",
+        "name": "Lnet/minecraftforge/fml/common/eventhandler/SubscribeEvent;",
+        "target": "playerLoggedOut(Lnet/minecraftforge/fml/common/gameevent/PlayerEvent$PlayerLoggedOutEvent;)V"
+      }
+    ]
+  },
+  "vazkii/botania/common/item/equipment/bauble/ItemWaterRing": {
+    "name": "vazkii/botania/common/item/equipment/bauble/ItemWaterRing",
+    "interfaces": [
+      "vazkii/botania/api/mana/IManaUsingItem"
+    ]
+  },
+  "vazkii/botania/common/item/equipment/tool/ItemGlassPick": {
+    "name": "vazkii/botania/common/item/equipment/tool/ItemGlassPick",
+    "annotations": [
+      {
+        "type": "METHOD",
+        "name": "Lnet/minecraftforge/fml/common/eventhandler/SubscribeEvent;",
+        "target": "onBlockDrops(Lnet/minecraftforge/event/world/BlockEvent$HarvestDropsEvent;)V"
+      }
+    ]
+  },
+  "vazkii/botania/common/item/equipment/tool/bow/ItemLivingwoodBow": {
+    "name": "vazkii/botania/common/item/equipment/tool/bow/ItemLivingwoodBow",
+    "interfaces": [
+      "vazkii/botania/api/mana/IManaUsingItem",
+      "vazkii/botania/client/render/IModelRegister"
+    ]
+  },
+  "vazkii/botania/common/item/equipment/tool/elementium/ItemElementiumAxe": {
+    "name": "vazkii/botania/common/item/equipment/tool/elementium/ItemElementiumAxe",
+    "annotations": [
+      {
+        "type": "METHOD",
+        "name": "Lnet/minecraftforge/fml/common/eventhandler/SubscribeEvent;",
+        "target": "onEntityDrops(Lnet/minecraftforge/event/entity/living/LivingDropsEvent;)V"
+      }
+    ]
+  },
+  "vazkii/botania/common/item/equipment/tool/elementium/ItemElementiumPick": {
+    "name": "vazkii/botania/common/item/equipment/tool/elementium/ItemElementiumPick",
+    "annotations": [
+      {
+        "type": "METHOD",
+        "name": "Lnet/minecraftforge/fml/common/eventhandler/SubscribeEvent;",
+        "target": "onHarvestDrops(Lnet/minecraftforge/event/world/BlockEvent$HarvestDropsEvent;)V"
+      }
+    ]
+  },
+  "vazkii/botania/common/item/equipment/tool/elementium/ItemElementiumSword": {
+    "name": "vazkii/botania/common/item/equipment/tool/elementium/ItemElementiumSword",
+    "interfaces": [
+      "vazkii/botania/api/item/IPixieSpawner"
+    ]
+  },
+  "vazkii/botania/common/item/equipment/tool/manasteel/ItemManasteelAxe": {
+    "name": "vazkii/botania/common/item/equipment/tool/manasteel/ItemManasteelAxe",
+    "interfaces": [
+      "vazkii/botania/api/mana/IManaUsingItem",
+      "vazkii/botania/api/item/ISortableTool",
+      "vazkii/botania/client/render/IModelRegister"
+    ]
+  },
+  "vazkii/botania/common/item/equipment/tool/manasteel/ItemManasteelPick": {
+    "name": "vazkii/botania/common/item/equipment/tool/manasteel/ItemManasteelPick",
+    "interfaces": [
+      "vazkii/botania/api/mana/IManaUsingItem",
+      "vazkii/botania/api/item/ISortableTool",
+      "vazkii/botania/client/render/IModelRegister"
+    ]
+  },
+  "vazkii/botania/common/item/equipment/tool/manasteel/ItemManasteelShears": {
+    "name": "vazkii/botania/common/item/equipment/tool/manasteel/ItemManasteelShears",
+    "interfaces": [
+      "vazkii/botania/api/mana/IManaUsingItem",
+      "vazkii/botania/client/render/IModelRegister"
+    ]
+  },
+  "vazkii/botania/common/item/equipment/tool/manasteel/ItemManasteelShovel": {
+    "name": "vazkii/botania/common/item/equipment/tool/manasteel/ItemManasteelShovel",
+    "interfaces": [
+      "vazkii/botania/api/mana/IManaUsingItem",
+      "vazkii/botania/api/item/ISortableTool",
+      "vazkii/botania/client/render/IModelRegister"
+    ]
+  },
+  "vazkii/botania/common/item/equipment/tool/manasteel/ItemManasteelSword": {
+    "name": "vazkii/botania/common/item/equipment/tool/manasteel/ItemManasteelSword",
+    "interfaces": [
+      "vazkii/botania/api/mana/IManaUsingItem",
+      "vazkii/botania/client/render/IModelRegister"
+    ]
+  },
+  "vazkii/botania/common/item/equipment/tool/terrasteel/ItemTerraAxe": {
+    "name": "vazkii/botania/common/item/equipment/tool/terrasteel/ItemTerraAxe",
+    "interfaces": [
+      "vazkii/botania/api/item/ISequentialBreaker"
+    ],
+    "annotations": [
+      {
+        "type": "METHOD",
+        "name": "Lnet/minecraftforge/fml/common/eventhandler/SubscribeEvent;",
+        "target": "onTickEnd(Lnet/minecraftforge/fml/common/gameevent/TickEvent$WorldTickEvent;)V"
+      }
+    ]
+  },
+  "vazkii/botania/common/item/equipment/tool/terrasteel/ItemTerraAxe$BlockSwapper$SwapCandidate": {
+    "name": "vazkii/botania/common/item/equipment/tool/terrasteel/ItemTerraAxe$BlockSwapper$SwapCandidate",
+    "interfaces": [
+      "java/lang/Comparable"
+    ]
+  },
+  "vazkii/botania/common/item/equipment/tool/terrasteel/ItemTerraPick": {
+    "name": "vazkii/botania/common/item/equipment/tool/terrasteel/ItemTerraPick",
+    "interfaces": [
+      "vazkii/botania/api/mana/IManaItem",
+      "vazkii/botania/api/item/ISequentialBreaker"
+    ]
+  },
+  "vazkii/botania/common/item/equipment/tool/terrasteel/ItemTerraSword": {
+    "name": "vazkii/botania/common/item/equipment/tool/terrasteel/ItemTerraSword",
+    "interfaces": [
+      "vazkii/botania/api/mana/ILensEffect"
+    ],
+    "annotations": [
+      {
+        "type": "METHOD",
+        "name": "Lnet/minecraftforge/fml/common/eventhandler/SubscribeEvent;",
+        "target": "leftClick(Lnet/minecraftforge/event/entity/player/PlayerInteractEvent$LeftClickEmpty;)V"
+      },
+      {
+        "type": "METHOD",
+        "name": "Lnet/minecraftforge/fml/common/eventhandler/SubscribeEvent;",
+        "target": "attackEntity(Lnet/minecraftforge/event/entity/player/AttackEntityEvent;)V"
+      }
+    ]
+  },
+  "vazkii/botania/common/item/interaction/thaumcraft/ItemElementiumHelmRevealing": {
+    "name": "vazkii/botania/common/item/interaction/thaumcraft/ItemElementiumHelmRevealing",
+    "interfaces": [
+      "thaumcraft/api/items/IGoggles",
+      "thaumcraft/api/items/IRevealer"
+    ],
+    "annotations": [
+      {
+        "type": "SUBTYPE",
+        "name": "Lnet/minecraftforge/fml/common/Optional$Interface;",
+        "id": 5,
+        "values": {
+          "iface": {
+            "value": "thaumcraft.api.items.IGoggles"
+          },
+          "modid": {
+            "value": "thaumcraft"
+          },
+          "striprefs": {
+            "type": "BOOL",
+            "value": "true"
+          }
+        }
+      },
+      {
+        "type": "SUBTYPE",
+        "name": "Lnet/minecraftforge/fml/common/Optional$Interface;",
+        "id": 6,
+        "values": {
+          "iface": {
+            "value": "thaumcraft.api.items.IRevealer"
+          },
+          "modid": {
+            "value": "thaumcraft"
+          },
+          "striprefs": {
+            "type": "BOOL",
+            "value": "true"
+          }
+        }
+      },
+      {
+        "type": "CLASS",
+        "name": "Lnet/minecraftforge/fml/common/Optional$InterfaceList;",
+        "target": "vazkii/botania/common/item/interaction/thaumcraft/ItemElementiumHelmRevealing",
+        "value": {
+          "type": "ANNOTATION",
+          "values": [
+            "5",
+            "6"
+          ]
+        }
+      }
+    ]
+  },
+  "vazkii/botania/common/item/interaction/thaumcraft/ItemManaInkwell": {
+    "name": "vazkii/botania/common/item/interaction/thaumcraft/ItemManaInkwell",
+    "interfaces": [
+      "vazkii/botania/api/mana/IManaItem",
+      "thaumcraft/api/items/IScribeTools"
+    ],
+    "annotations": [
+      {
+        "type": "CLASS",
+        "name": "Lnet/minecraftforge/fml/common/Optional$Interface;",
+        "target": "vazkii/botania/common/item/interaction/thaumcraft/ItemManaInkwell",
+        "values": {
+          "iface": {
+            "value": "thaumcraft.api.items.IScribeTools"
+          },
+          "modid": {
+            "value": "thaumcraft"
+          }
+        }
+      }
+    ]
+  },
+  "vazkii/botania/common/item/interaction/thaumcraft/ItemManasteelHelmRevealing": {
+    "name": "vazkii/botania/common/item/interaction/thaumcraft/ItemManasteelHelmRevealing",
+    "interfaces": [
+      "thaumcraft/api/items/IGoggles",
+      "thaumcraft/api/items/IRevealer"
+    ],
+    "annotations": [
+      {
+        "type": "SUBTYPE",
+        "name": "Lnet/minecraftforge/fml/common/Optional$Interface;",
+        "id": 3,
+        "values": {
+          "iface": {
+            "value": "thaumcraft.api.items.IGoggles"
+          },
+          "modid": {
+            "value": "thaumcraft"
+          },
+          "striprefs": {
+            "type": "BOOL",
+            "value": "true"
+          }
+        }
+      },
+      {
+        "type": "SUBTYPE",
+        "name": "Lnet/minecraftforge/fml/common/Optional$Interface;",
+        "id": 4,
+        "values": {
+          "iface": {
+            "value": "thaumcraft.api.items.IRevealer"
+          },
+          "modid": {
+            "value": "thaumcraft"
+          },
+          "striprefs": {
+            "type": "BOOL",
+            "value": "true"
+          }
+        }
+      },
+      {
+        "type": "CLASS",
+        "name": "Lnet/minecraftforge/fml/common/Optional$InterfaceList;",
+        "target": "vazkii/botania/common/item/interaction/thaumcraft/ItemManasteelHelmRevealing",
+        "value": {
+          "type": "ANNOTATION",
+          "values": [
+            "3",
+            "4"
+          ]
+        }
+      }
+    ]
+  },
+  "vazkii/botania/common/item/interaction/thaumcraft/ItemTerrasteelHelmRevealing": {
+    "name": "vazkii/botania/common/item/interaction/thaumcraft/ItemTerrasteelHelmRevealing",
+    "interfaces": [
+      "thaumcraft/api/items/IGoggles",
+      "thaumcraft/api/items/IRevealer"
+    ],
+    "annotations": [
+      {
+        "type": "SUBTYPE",
+        "name": "Lnet/minecraftforge/fml/common/Optional$Interface;",
+        "id": 1,
+        "values": {
+          "iface": {
+            "value": "thaumcraft.api.items.IGoggles"
+          },
+          "modid": {
+            "value": "thaumcraft"
+          },
+          "striprefs": {
+            "type": "BOOL",
+            "value": "true"
+          }
+        }
+      },
+      {
+        "type": "SUBTYPE",
+        "name": "Lnet/minecraftforge/fml/common/Optional$Interface;",
+        "id": 2,
+        "values": {
+          "iface": {
+            "value": "thaumcraft.api.items.IRevealer"
+          },
+          "modid": {
+            "value": "thaumcraft"
+          },
+          "striprefs": {
+            "type": "BOOL",
+            "value": "true"
+          }
+        }
+      },
+      {
+        "type": "CLASS",
+        "name": "Lnet/minecraftforge/fml/common/Optional$InterfaceList;",
+        "target": "vazkii/botania/common/item/interaction/thaumcraft/ItemTerrasteelHelmRevealing",
+        "value": {
+          "type": "ANNOTATION",
+          "values": [
+            "1",
+            "2"
+          ]
+        }
+      }
+    ]
+  },
+  "vazkii/botania/common/item/lens/ItemLens": {
+    "name": "vazkii/botania/common/item/lens/ItemLens",
+    "interfaces": [
+      "vazkii/botania/api/mana/ILensControl",
+      "vazkii/botania/api/mana/ICompositableLens",
+      "vazkii/botania/api/mana/ITinyPlanetExcempt"
+    ]
+  },
+  "vazkii/botania/common/item/material/ItemManaResource": {
+    "name": "vazkii/botania/common/item/material/ItemManaResource",
+    "interfaces": [
+      "vazkii/botania/api/recipe/IFlowerComponent",
+      "vazkii/botania/api/recipe/IElvenItem"
+    ],
+    "annotations": [
+      {
+        "type": "METHOD",
+        "name": "Lnet/minecraftforge/fml/common/eventhandler/SubscribeEvent;",
+        "target": "onPlayerInteract(Lnet/minecraftforge/event/entity/player/PlayerInteractEvent$RightClickBlock;)V"
+      }
+    ]
+  },
+  "vazkii/botania/common/item/material/ItemPetal": {
+    "name": "vazkii/botania/common/item/material/ItemPetal",
+    "interfaces": [
+      "vazkii/botania/api/recipe/IFlowerComponent"
+    ]
+  },
+  "vazkii/botania/common/item/material/ItemQuartz": {
+    "name": "vazkii/botania/common/item/material/ItemQuartz",
+    "interfaces": [
+      "vazkii/botania/api/recipe/IElvenItem"
+    ]
+  },
+  "vazkii/botania/common/item/material/ItemRune": {
+    "name": "vazkii/botania/common/item/material/ItemRune",
+    "interfaces": [
+      "vazkii/botania/api/recipe/IFlowerComponent"
+    ]
+  },
+  "vazkii/botania/common/item/record/ItemModRecord": {
+    "name": "vazkii/botania/common/item/record/ItemModRecord",
+    "interfaces": [
+      "vazkii/botania/client/render/IModelRegister"
+    ]
+  },
+  "vazkii/botania/common/item/relic/ItemFlugelEye": {
+    "name": "vazkii/botania/common/item/relic/ItemFlugelEye",
+    "interfaces": [
+      "vazkii/botania/api/wand/ICoordBoundItem",
+      "vazkii/botania/api/mana/IManaUsingItem"
+    ]
+  },
+  "vazkii/botania/common/item/relic/ItemInfiniteFruit": {
+    "name": "vazkii/botania/common/item/relic/ItemInfiniteFruit",
+    "interfaces": [
+      "vazkii/botania/api/mana/IManaUsingItem"
+    ]
+  },
+  "vazkii/botania/common/item/relic/ItemKingKey": {
+    "name": "vazkii/botania/common/item/relic/ItemKingKey",
+    "interfaces": [
+      "vazkii/botania/api/mana/IManaUsingItem"
+    ]
+  },
+  "vazkii/botania/common/item/relic/ItemLokiRing": {
+    "name": "vazkii/botania/common/item/relic/ItemLokiRing",
+    "interfaces": [
+      "vazkii/botania/api/item/IWireframeCoordinateListProvider",
+      "vazkii/botania/api/mana/IManaUsingItem"
+    ],
+    "annotations": [
+      {
+        "type": "CLASS",
+        "name": "Lnet/minecraftforge/fml/common/Mod$EventBusSubscriber;",
+        "target": "vazkii/botania/common/item/relic/ItemLokiRing",
+        "values": {
+          "modid": {
+            "value": "botania"
+          }
+        }
+      },
+      {
+        "type": "METHOD",
+        "name": "Lnet/minecraftforge/fml/common/eventhandler/SubscribeEvent;",
+        "target": "onPlayerInteract(Lnet/minecraftforge/event/entity/player/PlayerInteractEvent$RightClickBlock;)V"
+      }
+    ]
+  },
+  "vazkii/botania/common/item/relic/ItemOdinRing": {
+    "name": "vazkii/botania/common/item/relic/ItemOdinRing",
+    "annotations": [
+      {
+        "type": "CLASS",
+        "name": "Lnet/minecraftforge/fml/common/Mod$EventBusSubscriber;",
+        "target": "vazkii/botania/common/item/relic/ItemOdinRing",
+        "values": {
+          "modid": {
+            "value": "botania"
+          }
+        }
+      },
+      {
+        "type": "METHOD",
+        "name": "Lnet/minecraftforge/fml/common/eventhandler/SubscribeEvent;",
+        "target": "onPlayerAttacked(Lnet/minecraftforge/event/entity/living/LivingAttackEvent;)V"
+      }
+    ]
+  },
+  "vazkii/botania/common/item/relic/ItemRelic": {
+    "name": "vazkii/botania/common/item/relic/ItemRelic",
+    "interfaces": [
+      "vazkii/botania/api/item/IRelic"
+    ]
+  },
+  "vazkii/botania/common/item/relic/ItemRelicBauble": {
+    "name": "vazkii/botania/common/item/relic/ItemRelicBauble",
+    "interfaces": [
+      "vazkii/botania/api/item/IRelic"
+    ]
+  },
+  "vazkii/botania/common/item/rod/ItemCobbleRod": {
+    "name": "vazkii/botania/common/item/rod/ItemCobbleRod",
+    "interfaces": [
+      "vazkii/botania/api/mana/IManaUsingItem",
+      "vazkii/botania/api/item/IBlockProvider"
+    ]
+  },
+  "vazkii/botania/common/item/rod/ItemDirtRod": {
+    "name": "vazkii/botania/common/item/rod/ItemDirtRod",
+    "interfaces": [
+      "vazkii/botania/api/mana/IManaUsingItem",
+      "vazkii/botania/api/item/IBlockProvider",
+      "vazkii/botania/api/item/IAvatarWieldable"
+    ]
+  },
+  "vazkii/botania/common/item/rod/ItemDiviningRod": {
+    "name": "vazkii/botania/common/item/rod/ItemDiviningRod",
+    "interfaces": [
+      "vazkii/botania/api/mana/IManaUsingItem",
+      "vazkii/botania/api/item/IAvatarWieldable"
+    ]
+  },
+  "vazkii/botania/common/item/rod/ItemExchangeRod": {
+    "name": "vazkii/botania/common/item/rod/ItemExchangeRod",
+    "interfaces": [
+      "vazkii/botania/api/mana/IManaUsingItem",
+      "vazkii/botania/api/item/IWireframeCoordinateListProvider"
+    ],
+    "annotations": [
+      {
+        "type": "METHOD",
+        "name": "Lnet/minecraftforge/fml/common/eventhandler/SubscribeEvent;",
+        "target": "onLeftClick(Lnet/minecraftforge/event/entity/player/PlayerInteractEvent$LeftClickBlock;)V"
+      }
+    ]
+  },
+  "vazkii/botania/common/item/rod/ItemFireRod": {
+    "name": "vazkii/botania/common/item/rod/ItemFireRod",
+    "interfaces": [
+      "vazkii/botania/api/mana/IManaUsingItem",
+      "vazkii/botania/api/item/IAvatarWieldable"
+    ]
+  },
+  "vazkii/botania/common/item/rod/ItemGravityRod": {
+    "name": "vazkii/botania/common/item/rod/ItemGravityRod",
+    "interfaces": [
+      "vazkii/botania/api/mana/IManaUsingItem"
+    ]
+  },
+  "vazkii/botania/common/item/rod/ItemMissileRod": {
+    "name": "vazkii/botania/common/item/rod/ItemMissileRod",
+    "interfaces": [
+      "vazkii/botania/api/mana/IManaUsingItem",
+      "vazkii/botania/api/item/IAvatarWieldable"
+    ]
+  },
+  "vazkii/botania/common/item/rod/ItemRainbowRod": {
+    "name": "vazkii/botania/common/item/rod/ItemRainbowRod",
+    "interfaces": [
+      "vazkii/botania/api/mana/IManaUsingItem",
+      "vazkii/botania/api/item/IAvatarWieldable"
+    ]
+  },
+  "vazkii/botania/common/item/rod/ItemSmeltRod": {
+    "name": "vazkii/botania/common/item/rod/ItemSmeltRod",
+    "interfaces": [
+      "vazkii/botania/api/mana/IManaUsingItem"
+    ]
+  },
+  "vazkii/botania/common/item/rod/ItemTerraformRod": {
+    "name": "vazkii/botania/common/item/rod/ItemTerraformRod",
+    "interfaces": [
+      "vazkii/botania/api/mana/IManaUsingItem",
+      "vazkii/botania/api/item/IBlockProvider"
+    ]
+  },
+  "vazkii/botania/common/item/rod/ItemTornadoRod": {
+    "name": "vazkii/botania/common/item/rod/ItemTornadoRod",
+    "interfaces": [
+      "vazkii/botania/api/mana/IManaUsingItem",
+      "vazkii/botania/api/item/IAvatarWieldable"
+    ]
+  },
+  "vazkii/botania/common/item/rod/ItemWaterRod": {
+    "name": "vazkii/botania/common/item/rod/ItemWaterRod",
+    "interfaces": [
+      "vazkii/botania/api/mana/IManaUsingItem"
+    ]
+  },
+  "vazkii/botania/common/lexicon/CompatLexiconEntry": {
+    "name": "vazkii/botania/common/lexicon/CompatLexiconEntry",
+    "interfaces": [
+      "vazkii/botania/api/lexicon/IAddonEntry"
+    ]
+  },
+  "vazkii/botania/common/lexicon/WIPLexiconEntry": {
+    "name": "vazkii/botania/common/lexicon/WIPLexiconEntry",
+    "interfaces": [
+      "vazkii/botania/api/lexicon/IAddonEntry"
+    ]
+  },
+  "vazkii/botania/common/lexicon/page/PageBrew": {
+    "name": "vazkii/botania/common/lexicon/page/PageBrew",
+    "interfaces": [
+      "vazkii/botania/api/lexicon/ITwoNamedPage"
+    ]
+  },
+  "vazkii/botania/common/network/GuiHandler": {
+    "name": "vazkii/botania/common/network/GuiHandler",
+    "interfaces": [
+      "net/minecraftforge/fml/common/network/IGuiHandler"
+    ]
+  },
+  "vazkii/botania/common/network/PacketBotaniaEffect": {
+    "name": "vazkii/botania/common/network/PacketBotaniaEffect",
+    "interfaces": [
+      "net/minecraftforge/fml/common/network/simpleimpl/IMessage"
+    ]
+  },
+  "vazkii/botania/common/network/PacketBotaniaEffect$Handler": {
+    "name": "vazkii/botania/common/network/PacketBotaniaEffect$Handler",
+    "interfaces": [
+      "net/minecraftforge/fml/common/network/simpleimpl/IMessageHandler"
+    ]
+  },
+  "vazkii/botania/common/network/PacketBotaniaEffect$Handler$1": {
+    "name": "vazkii/botania/common/network/PacketBotaniaEffect$Handler$1",
+    "interfaces": [
+      "java/lang/Runnable"
+    ]
+  },
+  "vazkii/botania/common/network/PacketDodge": {
+    "name": "vazkii/botania/common/network/PacketDodge",
+    "interfaces": [
+      "net/minecraftforge/fml/common/network/simpleimpl/IMessage"
+    ]
+  },
+  "vazkii/botania/common/network/PacketDodge$Handler": {
+    "name": "vazkii/botania/common/network/PacketDodge$Handler",
+    "interfaces": [
+      "net/minecraftforge/fml/common/network/simpleimpl/IMessageHandler"
+    ]
+  },
+  "vazkii/botania/common/network/PacketItemAge": {
+    "name": "vazkii/botania/common/network/PacketItemAge",
+    "interfaces": [
+      "net/minecraftforge/fml/common/network/simpleimpl/IMessage"
+    ]
+  },
+  "vazkii/botania/common/network/PacketItemAge$Handler": {
+    "name": "vazkii/botania/common/network/PacketItemAge$Handler",
+    "interfaces": [
+      "net/minecraftforge/fml/common/network/simpleimpl/IMessageHandler"
+    ]
+  },
+  "vazkii/botania/common/network/PacketJump": {
+    "name": "vazkii/botania/common/network/PacketJump",
+    "interfaces": [
+      "net/minecraftforge/fml/common/network/simpleimpl/IMessage"
+    ]
+  },
+  "vazkii/botania/common/network/PacketJump$Handler": {
+    "name": "vazkii/botania/common/network/PacketJump$Handler",
+    "interfaces": [
+      "net/minecraftforge/fml/common/network/simpleimpl/IMessageHandler"
+    ]
+  },
+  "vazkii/botania/common/network/PacketLeftClick": {
+    "name": "vazkii/botania/common/network/PacketLeftClick",
+    "interfaces": [
+      "net/minecraftforge/fml/common/network/simpleimpl/IMessage"
+    ]
+  },
+  "vazkii/botania/common/network/PacketLeftClick$Handler": {
+    "name": "vazkii/botania/common/network/PacketLeftClick$Handler",
+    "interfaces": [
+      "net/minecraftforge/fml/common/network/simpleimpl/IMessageHandler"
+    ]
+  },
+  "vazkii/botania/common/world/SkyblockWorldEvents": {
+    "name": "vazkii/botania/common/world/SkyblockWorldEvents",
+    "annotations": [
+      {
+        "type": "METHOD",
+        "name": "Lnet/minecraftforge/fml/common/eventhandler/SubscribeEvent;",
+        "target": "onPlayerUpdate(Lnet/minecraftforge/event/entity/living/LivingEvent$LivingUpdateEvent;)V"
+      },
+      {
+        "type": "METHOD",
+        "name": "Lnet/minecraftforge/fml/common/eventhandler/SubscribeEvent;",
+        "target": "onPlayerInteract(Lnet/minecraftforge/event/entity/player/PlayerInteractEvent$RightClickBlock;)V"
+      },
+      {
+        "type": "METHOD",
+        "name": "Lnet/minecraftforge/fml/common/eventhandler/SubscribeEvent;",
+        "target": "onDrops(Lnet/minecraftforge/event/world/BlockEvent$HarvestDropsEvent;)V"
+      }
+    ]
+  }
+}

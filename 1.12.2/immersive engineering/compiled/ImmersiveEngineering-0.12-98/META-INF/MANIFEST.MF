@@ -1,0 +1,6 @@
+Manifest-Version: 1.0
+FMLAT: ImmersiveEngineering_at.cfg
+ContainedDeps: META-INF/libraries/ImmersiveEngineering-0.12-98-core.ja
+ r
+Maven-Artifact: blusunrize:ImmersiveEngineering:0.12-98
+

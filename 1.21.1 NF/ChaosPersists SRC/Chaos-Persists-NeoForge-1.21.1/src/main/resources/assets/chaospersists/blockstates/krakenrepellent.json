@@ -1,0 +1,26 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "chaospersists:block/krakenrepellent_wall"
+    },
+    "facing=south": {
+      "y": 90,
+      "model": "chaospersists:block/krakenrepellent_wall"
+    },
+    "facing=north": {
+      "y": 270,
+      "model": "chaospersists:block/krakenrepellent_wall"
+    },
+    "facing=up": {
+      "model": "chaospersists:block/krakenrepellent"
+    },
+    "facing=west": {
+      "y": 180,
+      "model": "chaospersists:block/krakenrepellent_wall"
+    },
+    "facing=down": {
+      "model": "chaospersists:block/krakenrepellent",
+      "x": 180
+    }
+  }
+}
