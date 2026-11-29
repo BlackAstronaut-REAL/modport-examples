@@ -1,0 +1,170 @@
+package xol.lostinfinity.mob.model.nebula;
+
+import net.minecraft.client.model.ModelBase;
+import net.minecraft.client.model.ModelBox;
+import net.minecraft.client.model.ModelRenderer;
+import net.minecraft.client.renderer.GlStateManager;
+import net.minecraft.entity.Entity;
+import net.minecraft.util.math.MathHelper;
+import xol.lostinfinity.mob.entity.nebula.EntityNebulaGrunt;
+
+public class ModelNebulaGrunt extends ModelBase {
+   private final ModelRenderer GlowOrb;
+   private final ModelRenderer Body;
+   private final ModelRenderer Tendril1;
+   private final ModelRenderer Tendril2;
+   private final ModelRenderer Tendril3;
+   private final ModelRenderer Tendril4;
+   private final ModelRenderer Leg1;
+   private final ModelRenderer Leg1P2;
+   private final ModelRenderer Leg1P3;
+   private final ModelRenderer Leg3;
+   private final ModelRenderer Leg3P2;
+   private final ModelRenderer Leg3P3;
+   private final ModelRenderer Leg2;
+   private final ModelRenderer Leg2P2;
+   private final ModelRenderer Leg2P3;
+   private final ModelRenderer Leg4;
+   private final ModelRenderer Leg4P2;
+   private final ModelRenderer Leg4P3;
+
+   public ModelNebulaGrunt() {
+      this.field_78090_t = 128;
+      this.field_78089_u = 64;
+      this.GlowOrb = new ModelRenderer(this);
+      this.GlowOrb.func_78793_a(0.0F, -19.0F, 0.0F);
+      this.GlowOrb.field_78804_l.add(new ModelBox(this.GlowOrb, 0, 0, -8.0F, -8.0F, -8.0F, 16, 16, 16, 0.0F, false));
+      this.Body = new ModelRenderer(this);
+      this.Body.func_78793_a(0.0F, 17.0F, 0.0F);
+      this.Body.field_78804_l.add(new ModelBox(this.Body, 80, 49, -6.0F, -28.0F, -6.0F, 12, 3, 12, 0.0F, false));
+      this.Body.field_78804_l.add(new ModelBox(this.Body, 0, 40, -8.0F, -25.0F, -8.0F, 16, 8, 16, 0.0F, false));
+      this.Tendril1 = new ModelRenderer(this);
+      this.Tendril1.func_78793_a(0.0F, -18.0F, -6.0F);
+      this.Body.func_78792_a(this.Tendril1);
+      this.Tendril1.field_78804_l.add(new ModelBox(this.Tendril1, 70, 14, -1.0F, 0.0F, -1.0F, 2, 16, 2, 0.0F, false));
+      this.Tendril1.field_78804_l.add(new ModelBox(this.Tendril1, 68, 4, -1.5F, 16.0F, -1.5F, 3, 3, 3, 0.0F, false));
+      this.Tendril2 = new ModelRenderer(this);
+      this.Tendril2.func_78793_a(-6.0F, -18.0F, 0.0F);
+      this.Body.func_78792_a(this.Tendril2);
+      this.Tendril2.field_78804_l.add(new ModelBox(this.Tendril2, 70, 14, -1.0F, 0.0F, -1.0F, 2, 16, 2, 0.0F, false));
+      this.Tendril2.field_78804_l.add(new ModelBox(this.Tendril2, 68, 4, -1.5F, 16.0F, -1.5F, 3, 3, 3, 0.0F, false));
+      this.Tendril3 = new ModelRenderer(this);
+      this.Tendril3.func_78793_a(0.0F, -18.0F, 6.0F);
+      this.Body.func_78792_a(this.Tendril3);
+      this.Tendril3.field_78804_l.add(new ModelBox(this.Tendril3, 70, 14, -1.0F, 0.0F, -1.0F, 2, 16, 2, 0.0F, false));
+      this.Tendril3.field_78804_l.add(new ModelBox(this.Tendril3, 68, 4, -1.5F, 16.0F, -1.5F, 3, 3, 3, 0.0F, false));
+      this.Tendril4 = new ModelRenderer(this);
+      this.Tendril4.func_78793_a(6.0F, -18.0F, 0.0F);
+      this.Body.func_78792_a(this.Tendril4);
+      this.Tendril4.field_78804_l.add(new ModelBox(this.Tendril4, 70, 14, -1.0F, 0.0F, -1.0F, 2, 16, 2, 0.0F, false));
+      this.Tendril4.field_78804_l.add(new ModelBox(this.Tendril4, 68, 4, -1.5F, 16.0F, -1.5F, 3, 3, 3, 0.0F, false));
+      this.Leg1 = new ModelRenderer(this);
+      this.Leg1.func_78793_a(7.0F, -20.0F, 0.0F);
+      this.Body.func_78792_a(this.Leg1);
+      this.Leg1.field_78804_l.add(new ModelBox(this.Leg1, 88, 2, 0.0F, -2.0F, -5.0F, 10, 4, 10, 0.0F, false));
+      this.Leg1P2 = new ModelRenderer(this);
+      this.Leg1P2.func_78793_a(10.0F, 0.0F, 0.0F);
+      this.Leg1.func_78792_a(this.Leg1P2);
+      this.setRotationAngle(this.Leg1P2, 0.0F, 0.0F, 0.3491F);
+      this.Leg1P2.field_78804_l.add(new ModelBox(this.Leg1P2, 88, 18, -1.0F, -2.0F, -5.0F, 10, 4, 10, -0.1F, false));
+      this.Leg1P3 = new ModelRenderer(this);
+      this.Leg1P3.func_78793_a(9.0F, 0.0F, 0.0F);
+      this.Leg1P2.func_78792_a(this.Leg1P3);
+      this.setRotationAngle(this.Leg1P3, 0.0F, 0.0F, 0.3491F);
+      this.Leg1P3.field_78804_l.add(new ModelBox(this.Leg1P3, 88, 34, -1.0F, -2.0F, -5.0F, 10, 4, 10, -0.2F, false));
+      this.Leg3 = new ModelRenderer(this);
+      this.Leg3.func_78793_a(-8.0F, -20.0F, 0.0F);
+      this.Body.func_78792_a(this.Leg3);
+      this.setRotationAngle(this.Leg3, 0.0F, 3.1416F, 0.0F);
+      this.Leg3.field_78804_l.add(new ModelBox(this.Leg3, 88, 2, 0.0F, -2.0F, -5.0F, 10, 4, 10, 0.0F, false));
+      this.Leg3P2 = new ModelRenderer(this);
+      this.Leg3P2.func_78793_a(10.0F, 0.0F, 0.0F);
+      this.Leg3.func_78792_a(this.Leg3P2);
+      this.setRotationAngle(this.Leg3P2, 0.0F, 0.0F, 0.3491F);
+      this.Leg3P2.field_78804_l.add(new ModelBox(this.Leg3P2, 88, 18, -1.0F, -2.0F, -5.0F, 10, 4, 10, -0.1F, false));
+      this.Leg3P3 = new ModelRenderer(this);
+      this.Leg3P3.func_78793_a(9.0F, 0.0F, 0.0F);
+      this.Leg3P2.func_78792_a(this.Leg3P3);
+      this.setRotationAngle(this.Leg3P3, 0.0F, 0.0F, 0.3491F);
+      this.Leg3P3.field_78804_l.add(new ModelBox(this.Leg3P3, 88, 34, -1.0F, -2.0F, -5.0F, 10, 4, 10, -0.2F, false));
+      this.Leg2 = new ModelRenderer(this);
+      this.Leg2.func_78793_a(0.0F, -20.0F, 8.0F);
+      this.Body.func_78792_a(this.Leg2);
+      this.setRotationAngle(this.Leg2, 0.0F, -1.5708F, 0.0F);
+      this.Leg2.field_78804_l.add(new ModelBox(this.Leg2, 88, 2, 0.0F, -2.0F, -5.0F, 10, 4, 10, 0.0F, false));
+      this.Leg2P2 = new ModelRenderer(this);
+      this.Leg2P2.func_78793_a(10.0F, 0.0F, 0.0F);
+      this.Leg2.func_78792_a(this.Leg2P2);
+      this.setRotationAngle(this.Leg2P2, 0.0F, 0.0F, 0.3491F);
+      this.Leg2P2.field_78804_l.add(new ModelBox(this.Leg2P2, 88, 18, -1.0F, -2.0F, -5.0F, 10, 4, 10, -0.1F, false));
+      this.Leg2P3 = new ModelRenderer(this);
+      this.Leg2P3.func_78793_a(9.0F, 0.0F, 0.0F);
+      this.Leg2P2.func_78792_a(this.Leg2P3);
+      this.setRotationAngle(this.Leg2P3, 0.0F, 0.0F, 0.3491F);
+      this.Leg2P3.field_78804_l.add(new ModelBox(this.Leg2P3, 88, 34, -1.0F, -2.0F, -5.0F, 10, 4, 10, -0.2F, false));
+      this.Leg4 = new ModelRenderer(this);
+      this.Leg4.func_78793_a(0.0F, -20.0F, -8.0F);
+      this.Body.func_78792_a(this.Leg4);
+      this.setRotationAngle(this.Leg4, 0.0F, 1.5708F, 0.0F);
+      this.Leg4.field_78804_l.add(new ModelBox(this.Leg4, 88, 2, 0.0F, -2.0F, -5.0F, 10, 4, 10, 0.0F, false));
+      this.Leg4P2 = new ModelRenderer(this);
+      this.Leg4P2.func_78793_a(10.0F, 0.0F, 0.0F);
+      this.Leg4.func_78792_a(this.Leg4P2);
+      this.setRotationAngle(this.Leg4P2, 0.0F, 0.0F, 0.3491F);
+      this.Leg4P2.field_78804_l.add(new ModelBox(this.Leg4P2, 88, 18, -1.0F, -2.0F, -5.0F, 10, 4, 10, -0.1F, false));
+      this.Leg4P3 = new ModelRenderer(this);
+      this.Leg4P3.func_78793_a(9.0F, 0.0F, 0.0F);
+      this.Leg4P2.func_78792_a(this.Leg4P3);
+      this.setRotationAngle(this.Leg4P3, 0.0F, 0.0F, 0.3491F);
+      this.Leg4P3.field_78804_l.add(new ModelBox(this.Leg4P3, 88, 34, -1.0F, -2.0F, -5.0F, 10, 4, 10, -0.2F, false));
+   }
+
+   public void func_78088_a(Entity entity, float f, float f1, float f2, float f3, float f4, float f5) {
+      EntityNebulaGrunt nebula = (EntityNebulaGrunt)entity;
+      float baseAlpha = nebula.getModelAlpha();
+      GlStateManager.func_179147_l();
+      GlStateManager.func_179112_b(770, 771);
+      GlStateManager.func_179131_c(1.0F, 1.0F, 1.0F, baseAlpha);
+      this.Body.func_78785_a(f5);
+      GlStateManager.func_179131_c(1.0F, 1.0F, 1.0F, baseAlpha * 0.75F);
+      this.GlowOrb.func_78785_a(f5);
+      GlStateManager.func_179084_k();
+   }
+
+   public void setRotationAngle(ModelRenderer modelRenderer, float x, float y, float z) {
+      modelRenderer.field_78795_f = x;
+      modelRenderer.field_78796_g = y;
+      modelRenderer.field_78808_h = z;
+   }
+
+   public void func_78087_a(float limbSwing, float limbSwingAmount, float ageInTicks, float netHeadYaw, float headPitch, float scaleFactor, Entity entityIn) {
+      float tendrilSpeed = 0.2F;
+      float tendrilRange = 0.2F;
+      float legSpeed = 0.1F;
+      float legRange = 0.95F;
+      float legSpeedMiddle = 0.05F;
+      float legRangeMiddle = 0.3F;
+      float legSpeedTip = 0.1F;
+      float legRangeTip = 0.4F;
+      this.Tendril1.field_78795_f = MathHelper.func_76134_b(ageInTicks * tendrilSpeed) * tendrilRange;
+      this.Tendril2.field_78795_f = MathHelper.func_76126_a(ageInTicks * tendrilSpeed) * tendrilRange;
+      this.Tendril3.field_78795_f = MathHelper.func_76134_b((float)((double)(ageInTicks * tendrilSpeed) + Math.PI)) * tendrilRange;
+      this.Tendril4.field_78795_f = MathHelper.func_76126_a((float)((double)(ageInTicks * tendrilSpeed) + Math.PI)) * tendrilRange;
+      this.Tendril1.field_78808_h = MathHelper.func_76134_b(ageInTicks * tendrilSpeed) * tendrilRange;
+      this.Tendril2.field_78808_h = MathHelper.func_76126_a(ageInTicks * tendrilSpeed) * tendrilRange;
+      this.Tendril3.field_78808_h = MathHelper.func_76134_b((float)((double)(ageInTicks * tendrilSpeed) + Math.PI)) * tendrilRange;
+      this.Tendril4.field_78808_h = MathHelper.func_76126_a((float)((double)(ageInTicks * tendrilSpeed) + Math.PI)) * tendrilRange;
+      this.Leg1.field_78808_h = MathHelper.func_76126_a(ageInTicks * legSpeed) * legRange;
+      this.Leg2.field_78808_h = MathHelper.func_76126_a((ageInTicks + 5.0F) * legSpeed) * legRange;
+      this.Leg3.field_78808_h = MathHelper.func_76126_a((ageInTicks + 10.0F) * legSpeed) * legRange;
+      this.Leg4.field_78808_h = MathHelper.func_76126_a((ageInTicks + 15.0F) * legSpeed) * legRange;
+      this.Leg1P2.field_78808_h = -MathHelper.func_76126_a(ageInTicks * legSpeedMiddle) * legRangeMiddle;
+      this.Leg2P2.field_78808_h = -MathHelper.func_76126_a((ageInTicks + 5.0F) * legSpeedMiddle) * legRangeMiddle;
+      this.Leg3P2.field_78808_h = -MathHelper.func_76126_a((ageInTicks + 10.0F) * legSpeedMiddle) * legRangeMiddle;
+      this.Leg4P2.field_78808_h = -MathHelper.func_76126_a((ageInTicks + 15.0F) * legSpeedMiddle) * legRangeMiddle;
+      this.Leg1P3.field_78808_h = MathHelper.func_76126_a(ageInTicks * legSpeedTip) * legRangeTip;
+      this.Leg2P3.field_78808_h = MathHelper.func_76126_a((ageInTicks + 5.0F) * legSpeedTip) * legRangeTip;
+      this.Leg3P3.field_78808_h = MathHelper.func_76126_a((ageInTicks + 10.0F) * legSpeedTip) * legRangeTip;
+      this.Leg4P3.field_78808_h = MathHelper.func_76126_a((ageInTicks + 15.0F) * legSpeedTip) * legRangeTip;
+   }
+}

@@ -1,0 +1,28 @@
+package xol.lostinfinity.mob.render.arena;
+
+import net.minecraft.client.renderer.GlStateManager;
+import net.minecraft.client.renderer.entity.RenderLiving;
+import net.minecraft.client.renderer.entity.RenderManager;
+import net.minecraft.util.ResourceLocation;
+import xol.lostinfinity.mob.entity.boss.EntityWitherSkullling;
+import xol.lostinfinity.mob.model.boss.ModelWitherSkullling;
+
+public class RenderWitherSkullling extends RenderLiving<EntityWitherSkullling> {
+   public static final ResourceLocation TEXTURES = new ResourceLocation("lostinfinity:textures/entity/wither_skullling.png");
+
+   public RenderWitherSkullling(RenderManager manager) {
+      super(manager, new ModelWitherSkullling(), 0.5F);
+   }
+
+   protected void preRenderCallback(EntityWitherSkullling entity, float partialTickTime) {
+      GlStateManager.func_179152_a(2.0F, 2.0F, 2.0F);
+   }
+
+   protected ResourceLocation getEntityTexture(EntityWitherSkullling entity) {
+      return TEXTURES;
+   }
+
+   protected void applyRotations(EntityWitherSkullling entityLiving, float p1, float rotationYaw, float partialTicks) {
+      super.func_77043_a(entityLiving, p1, rotationYaw, partialTicks);
+   }
+}

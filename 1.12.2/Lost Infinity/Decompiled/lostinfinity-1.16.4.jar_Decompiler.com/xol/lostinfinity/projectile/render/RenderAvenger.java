@@ -1,0 +1,45 @@
+package xol.lostinfinity.projectile.render;
+
+import net.minecraft.client.model.ModelBase;
+import net.minecraft.client.renderer.entity.Render;
+import net.minecraft.client.renderer.entity.RenderManager;
+import net.minecraft.util.ResourceLocation;
+import net.minecraft.util.math.MathHelper;
+import net.minecraftforge.fml.relauncher.Side;
+import net.minecraftforge.fml.relauncher.SideOnly;
+import org.lwjgl.opengl.GL11;
+import xol.lostinfinity.mob.model.item.ModelAvengerHammer;
+import xol.lostinfinity.projectile.entity.EntityAvenger;
+
+@SideOnly(Side.CLIENT)
+public class RenderAvenger<T extends EntityAvenger> extends Render<T> {
+   public static final ResourceLocation TEXTURES = new ResourceLocation("lostinfinity:textures/3d/avenger.png");
+   public static final ResourceLocation TEXTURES_ALTERNATE = new ResourceLocation("lostinfinity:textures/3d/avenger_alternate.png");
+   private ModelBase model = new ModelAvengerHammer();
+
+   public RenderAvenger(RenderManager renderManagerIn) {
+      super(renderManagerIn);
+   }
+
+   protected ResourceLocation getEntityTexture(T entity) {
+      return this.getCustomTexture(entity);
+   }
+
+   private ResourceLocation getCustomTexture(EntityAvenger entity) {
+      return TEXTURES;
+   }
+
+   public void doRender(T entity, double x, double y, double z, float yaw, float partialTick) {
+      GL11.glPushMatrix();
+      if (entity.field_70173_aa % 10 < 5) {
+         this.func_110776_a(TEXTURES);
+      } else {
+         this.func_110776_a(TEXTURES_ALTERNATE);
+      }
+
+      GL11.glTranslated(x, y - (double)0.75F, z);
+      GL11.glRotated(MathHelper.func_151238_b((double)(entity.field_70173_aa - 1), (double)entity.field_70173_aa, (double)partialTick) * (double)32.0F, (double)0.0F, (double)1.0F, (double)0.0F);
+      this.model.func_78088_a(entity, 0.0F, 0.0F, 0.0F, 0.0F, 0.0F, 0.0625F);
+      GL11.glPopMatrix();
+   }
+}

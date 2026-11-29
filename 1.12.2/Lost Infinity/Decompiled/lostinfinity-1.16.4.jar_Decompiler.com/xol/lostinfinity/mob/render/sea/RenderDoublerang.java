@@ -1,0 +1,31 @@
+package xol.lostinfinity.mob.render.sea;
+
+import javax.annotation.Nullable;
+import net.minecraft.client.renderer.entity.RenderLiving;
+import net.minecraft.client.renderer.entity.RenderManager;
+import net.minecraft.util.ResourceLocation;
+import xol.lostinfinity.mob.entity.sea.EntityDoublerang;
+import xol.lostinfinity.mob.model.sea.ModelDoublerang;
+
+public class RenderDoublerang extends RenderLiving<EntityDoublerang> {
+   public RenderDoublerang(RenderManager rendermanagerIn) {
+      super(rendermanagerIn, new ModelDoublerang(), 0.5F);
+   }
+
+   @Nullable
+   protected ResourceLocation getEntityTexture(EntityDoublerang entity) {
+      int variant = entity.getVisualStyle();
+      switch (variant) {
+         case 0:
+            return new ResourceLocation("lostinfinity:textures/entity/sea/doublerang1.png");
+         case 1:
+            return new ResourceLocation("lostinfinity:textures/entity/sea/doublerang2.png");
+         case 2:
+            return new ResourceLocation("lostinfinity:textures/entity/sea/doublerang3.png");
+         case 3:
+            return new ResourceLocation("lostinfinity:textures/entity/sea/doublerang4.png");
+         default:
+            return new ResourceLocation("lostinfinity:textures/entity/sea/doublerang1.png");
+      }
+   }
+}

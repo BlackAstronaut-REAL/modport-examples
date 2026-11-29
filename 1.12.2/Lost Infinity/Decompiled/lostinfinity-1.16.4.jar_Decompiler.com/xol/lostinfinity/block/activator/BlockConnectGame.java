@@ -1,0 +1,70 @@
+package xol.lostinfinity.block.activator;
+
+import java.util.Random;
+import net.minecraft.block.Block;
+import net.minecraft.block.SoundType;
+import net.minecraft.block.material.Material;
+import net.minecraft.block.state.IBlockState;
+import net.minecraft.entity.player.EntityPlayer;
+import net.minecraft.init.SoundEvents;
+import net.minecraft.item.Item;
+import net.minecraft.item.ItemBlock;
+import net.minecraft.util.EnumFacing;
+import net.minecraft.util.EnumHand;
+import net.minecraft.util.EnumParticleTypes;
+import net.minecraft.util.SoundCategory;
+import net.minecraft.util.math.AxisAlignedBB;
+import net.minecraft.util.math.BlockPos;
+import net.minecraft.world.World;
+import net.minecraft.world.WorldServer;
+import xol.lostinfinity.init.BlockInit;
+import xol.lostinfinity.init.ItemInit;
+import xol.lostinfinity.init.TabsInit;
+import xol.lostinfinity.mob.entity.misc.EntityConnectGameMerchant;
+
+public class BlockConnectGame extends Block {
+   private boolean hard_mode = false;
+
+   public BlockConnectGame(String name, boolean hard) {
+      super(Material.field_151573_f);
+      this.func_149663_c(name);
+      this.setRegistryName(name);
+      this.func_149711_c(3.0F);
+      this.func_149647_a(TabsInit.TAB_BLOCKS);
+      this.func_149672_a(SoundType.field_185851_d);
+      this.func_149715_a(1.0F);
+      this.hard_mode = hard;
+      BlockInit.BLOCKS.add(this);
+      ItemInit.ITEMS.add((new ItemBlock(this)).setRegistryName(this.getRegistryName()));
+   }
+
+   private boolean validInput(Item item) {
+      return item.equals(ItemInit.frostedLog);
+   }
+
+   public boolean func_180639_a(World worldIn, BlockPos pos, IBlockState state, EntityPlayer playerIn, EnumHand hand, EnumFacing facing, float hitX, float hitY, float hitZ) {
+      if (!playerIn.func_70093_af() && this.validInput(playerIn.func_184586_b(hand).func_77973_b())) {
+         if (!worldIn.field_72995_K) {
+            Random rand = worldIn.field_73012_v;
+            AxisAlignedBB checkBox = new AxisAlignedBB(pos.func_177982_a(-10, -10, -10), pos.func_177982_a(10, 10, 10));
+
+            for(EntityConnectGameMerchant merch : worldIn.func_72872_a(EntityConnectGameMerchant.class, checkBox)) {
+               merch.clearTokens();
+               merch.func_70106_y();
+            }
+
+            worldIn.func_184133_a((EntityPlayer)null, pos, SoundEvents.field_187620_cL, SoundCategory.MASTER, 1.0F, 1.0F);
+            EntityConnectGameMerchant newMerchant = new EntityConnectGameMerchant(worldIn);
+            newMerchant.func_70107_b((double)pos.func_177958_n(), (double)pos.func_177956_o() + (double)1.5F, (double)pos.func_177952_p());
+            ((WorldServer)worldIn).func_175739_a(EnumParticleTypes.PORTAL, newMerchant.field_70165_t, newMerchant.field_70163_u, newMerchant.field_70161_v, 8, ((double)-0.5F + rand.nextDouble()) * (double)3.0F, 0.3, ((double)-0.5F + rand.nextDouble()) * (double)3.0F, (double)0.15F, new int[0]);
+            newMerchant.setButtonPositions(pos, 8, 8, 4);
+            newMerchant.clearTokens();
+            worldIn.func_72838_d(newMerchant);
+         }
+
+         playerIn.func_184586_b(hand).func_190918_g(1);
+      }
+
+      return true;
+   }
+}

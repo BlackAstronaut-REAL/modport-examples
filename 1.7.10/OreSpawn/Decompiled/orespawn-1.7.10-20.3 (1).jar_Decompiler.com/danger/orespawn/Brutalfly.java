@@ -1,0 +1,474 @@
+package danger.orespawn;
+
+import java.util.Collections;
+import java.util.Iterator;
+import java.util.List;
+import net.minecraft.block.Block;
+import net.minecraft.entity.Entity;
+import net.minecraft.entity.EntityList;
+import net.minecraft.entity.EntityLiving;
+import net.minecraft.entity.EntityLivingBase;
+import net.minecraft.entity.SharedMonsterAttributes;
+import net.minecraft.entity.item.EntityItem;
+import net.minecraft.entity.monster.EntityMob;
+import net.minecraft.entity.player.EntityPlayer;
+import net.minecraft.entity.projectile.EntitySmallFireball;
+import net.minecraft.init.Blocks;
+import net.minecraft.init.Items;
+import net.minecraft.item.Item;
+import net.minecraft.item.ItemStack;
+import net.minecraft.nbt.NBTTagCompound;
+import net.minecraft.tileentity.TileEntityMobSpawner;
+import net.minecraft.util.ChunkCoordinates;
+import net.minecraft.util.DamageSource;
+import net.minecraft.util.MathHelper;
+import net.minecraft.util.Vec3;
+import net.minecraft.world.EnumDifficulty;
+import net.minecraft.world.World;
+
+public class Brutalfly extends EntityMob {
+   private ChunkCoordinates currentFlightTarget = null;
+   private int lastX = 0;
+   private int lastZ = 0;
+   private int lastY = 0;
+   private int stuck_count = 0;
+   private int wing_sound = 0;
+   private int health_ticker = 100;
+   private GenericTargetSorter TargetSorter = null;
+   private float moveSpeed = 0.35F;
+
+   public Brutalfly(World par1World) {
+      super(par1World);
+      this.func_70105_a(5.0F, 2.0F);
+      this.func_70661_as().func_75491_a(true);
+      this.field_70728_aV = 100;
+      this.field_70178_ae = true;
+      this.field_70174_ab = 500;
+      this.TargetSorter = new GenericTargetSorter(this);
+   }
+
+   protected void func_110147_ax() {
+      super.func_110147_ax();
+      this.func_110148_a(SharedMonsterAttributes.field_111267_a).func_111128_a((double)this.mygetMaxHealth());
+      this.func_110148_a(SharedMonsterAttributes.field_111263_d).func_111128_a((double)this.moveSpeed);
+      this.func_110148_a(SharedMonsterAttributes.field_111264_e).func_111128_a((double)OreSpawnMain.Brutalfly_stats.attack);
+   }
+
+   protected boolean func_70692_ba() {
+      return !this.func_104002_bU();
+   }
+
+   protected void func_70088_a() {
+      super.func_70088_a();
+   }
+
+   public void func_70636_d() {
+      super.func_70636_d();
+   }
+
+   public int func_70658_aO() {
+      return OreSpawnMain.Brutalfly_stats.defense;
+   }
+
+   public int getBrutalflyHealth() {
+      return (int)this.func_110143_aJ();
+   }
+
+   protected float func_70599_aP() {
+      return 1.5F;
+   }
+
+   protected float func_70647_i() {
+      return 1.0F;
+   }
+
+   protected String func_70639_aQ() {
+      return null;
+   }
+
+   protected String func_70621_aR() {
+      return null;
+   }
+
+   protected String func_70673_aS() {
+      return "random.explode";
+   }
+
+   public boolean func_70104_M() {
+      return true;
+   }
+
+   protected void func_82167_n(Entity par1Entity) {
+   }
+
+   protected void func_85033_bc() {
+   }
+
+   public int mygetMaxHealth() {
+      return OreSpawnMain.Brutalfly_stats.health;
+   }
+
+   protected boolean func_70650_aV() {
+      return true;
+   }
+
+   public void func_70071_h_() {
+      super.func_70071_h_();
+      this.field_70181_x *= 0.6;
+      ++this.wing_sound;
+      if (this.wing_sound > 30) {
+         if (!this.field_70170_p.field_72995_K) {
+            this.field_70170_p.func_72956_a(this, "orespawn:MothraWings", 1.0F, 1.0F);
+         }
+
+         this.wing_sound = 0;
+      }
+
+      --this.health_ticker;
+      if (this.health_ticker <= 0) {
+         if (this.func_110143_aJ() < (float)this.mygetMaxHealth()) {
+            this.func_70691_i(1.0F);
+         }
+
+         this.health_ticker = 100;
+      }
+
+   }
+
+   public boolean canSeeTarget(double pX, double pY, double pZ) {
+      return this.field_70170_p.func_72901_a(Vec3.func_72443_a(this.field_70165_t, this.field_70163_u + (double)0.75F, this.field_70161_v), Vec3.func_72443_a(pX, pY, pZ), false) == null;
+   }
+
+   protected void func_70619_bc() {
+      int xdir = 1;
+      int zdir = 1;
+      int keep_trying = 30;
+      int shoot = 3;
+      if (!this.field_70128_L) {
+         super.func_70619_bc();
+         if (this.lastX == (int)this.field_70165_t && this.lastY == (int)this.field_70163_u && this.lastZ == (int)this.field_70161_v) {
+            ++this.stuck_count;
+         } else {
+            this.stuck_count = 0;
+            this.lastX = (int)this.field_70165_t;
+            this.lastY = (int)this.field_70163_u;
+            this.lastZ = (int)this.field_70161_v;
+         }
+
+         if (this.field_70170_p.field_73013_u == EnumDifficulty.HARD) {
+            shoot = 2;
+         }
+
+         if (this.currentFlightTarget == null) {
+            this.currentFlightTarget = new ChunkCoordinates((int)this.field_70165_t, (int)this.field_70163_u, (int)this.field_70161_v);
+         }
+
+         if (this.stuck_count > 30 || this.field_70170_p.field_73012_v.nextInt(200) == 0 || this.currentFlightTarget.func_71569_e((int)this.field_70165_t, (int)this.field_70163_u, (int)this.field_70161_v) < 9.0F) {
+            int down = 0;
+            int dist = 20;
+
+            for(int i = -5; i <= 5; i += 5) {
+               for(int j = -5; j <= 5; j += 5) {
+                  for(int k = 1; k < 20; ++k) {
+                     Block bid = this.field_70170_p.func_147439_a((int)this.field_70165_t + j, (int)this.field_70163_u - k, (int)this.field_70161_v + i);
+                     if (bid != Blocks.field_150350_a) {
+                        if (k < dist) {
+                           dist = k;
+                        }
+                        break;
+                     }
+                  }
+               }
+            }
+
+            if (dist > 10) {
+               down = dist - 10 + 1;
+            }
+
+            for(Block bid = Blocks.field_150348_b; bid != Blocks.field_150350_a && keep_trying != 0; --keep_trying) {
+               xdir = 1;
+               zdir = 1;
+               if (this.field_70170_p.field_73012_v.nextInt(2) == 0) {
+                  xdir = -1;
+               }
+
+               if (this.field_70170_p.field_73012_v.nextInt(2) == 0) {
+                  zdir = -1;
+               }
+
+               int newz = this.field_70146_Z.nextInt(20) + 8;
+               newz *= zdir;
+               int newx = this.field_70146_Z.nextInt(20) + 8;
+               newx *= xdir;
+               this.currentFlightTarget.func_71571_b((int)this.field_70165_t + newx, (int)this.field_70163_u + this.field_70170_p.field_73012_v.nextInt(7) - 1 - down, (int)this.field_70161_v + newz);
+               bid = this.field_70170_p.func_147439_a(this.currentFlightTarget.field_71574_a, this.currentFlightTarget.field_71572_b, this.currentFlightTarget.field_71573_c);
+               if (bid == Blocks.field_150350_a && !this.canSeeTarget((double)this.currentFlightTarget.field_71574_a, (double)this.currentFlightTarget.field_71572_b, (double)this.currentFlightTarget.field_71573_c)) {
+                  bid = Blocks.field_150348_b;
+               }
+            }
+
+            this.stuck_count = 0;
+         }
+
+         if (this.field_70170_p.field_73012_v.nextInt(6) == 0) {
+            EntityPlayer target = null;
+            target = (EntityPlayer)this.field_70170_p.func_72857_a(EntityPlayer.class, this.field_70121_D.func_72314_b((double)30.0F, (double)20.0F, (double)30.0F), this);
+            if (target != null) {
+               if (!target.field_71075_bZ.field_75098_d) {
+                  if (this.func_70635_at().func_75522_a(target)) {
+                     this.currentFlightTarget.func_71571_b((int)target.field_70165_t, (int)target.field_70163_u + 4, (int)target.field_70161_v);
+                     if (this.field_70146_Z.nextInt(shoot) == 0) {
+                        this.attackWithSomething(target);
+                     }
+                  }
+               } else {
+                  target = null;
+               }
+            }
+
+            if (target == null && this.field_70170_p.field_73012_v.nextInt(3) == 0) {
+               EntityLivingBase e = null;
+               e = this.findSomethingToAttack();
+               if (e != null) {
+                  this.currentFlightTarget.func_71571_b((int)e.field_70165_t, (int)e.field_70163_u + 5, (int)e.field_70161_v);
+                  if (this.func_70068_e(e) > (double)25.0F) {
+                     if (this.field_70170_p.field_73012_v.nextInt(shoot) == 0) {
+                        this.attackWithSomething(e);
+                     }
+                  } else {
+                     this.func_70652_k(e);
+                  }
+               }
+            }
+         }
+
+         double var1 = (double)this.currentFlightTarget.field_71574_a + (double)0.5F - this.field_70165_t;
+         double var3 = (double)this.currentFlightTarget.field_71572_b + 0.1 - this.field_70163_u;
+         double var5 = (double)this.currentFlightTarget.field_71573_c + (double)0.5F - this.field_70161_v;
+         this.field_70159_w += (Math.signum(var1) * (double)0.5F - this.field_70159_w) * 0.30001;
+         this.field_70181_x += (Math.signum(var3) * 0.7 - this.field_70181_x) * 0.20001;
+         this.field_70179_y += (Math.signum(var5) * (double)0.5F - this.field_70179_y) * 0.30001;
+         float var7 = (float)(Math.atan2(this.field_70179_y, this.field_70159_w) * (double)180.0F / Math.PI) - 90.0F;
+         float var8 = MathHelper.func_76142_g(var7 - this.field_70177_z);
+         this.field_70701_bs = 1.0F;
+         this.field_70177_z += var8 / 8.0F;
+      }
+   }
+
+   protected boolean func_70041_e_() {
+      return false;
+   }
+
+   protected void func_70069_a(float par1) {
+   }
+
+   protected void func_70064_a(double par1, boolean par3) {
+   }
+
+   public boolean func_145773_az() {
+      return true;
+   }
+
+   public boolean func_70097_a(DamageSource par1DamageSource, float par2) {
+      boolean ret = false;
+      Entity e = par1DamageSource.func_76346_g();
+      if (e != null && e instanceof Brutalfly) {
+         return false;
+      } else {
+         ret = super.func_70097_a(par1DamageSource, par2);
+         if (e != null && this.currentFlightTarget != null) {
+            this.currentFlightTarget.func_71571_b((int)e.field_70165_t, (int)e.field_70163_u + 2, (int)e.field_70161_v);
+         }
+
+         return ret;
+      }
+   }
+
+   public void func_70037_a(NBTTagCompound par1NBTTagCompound) {
+      super.func_70037_a(par1NBTTagCompound);
+   }
+
+   public void func_70014_b(NBTTagCompound par1NBTTagCompound) {
+      super.func_70014_b(par1NBTTagCompound);
+   }
+
+   public boolean func_70601_bi() {
+      for(int k = -2; k <= 2; ++k) {
+         for(int j = -2; j <= 2; ++j) {
+            for(int i = 1; i < 4; ++i) {
+               Block bid = this.field_70170_p.func_147439_a((int)this.field_70165_t + j, (int)this.field_70163_u + i, (int)this.field_70161_v + k);
+               if (bid == Blocks.field_150474_ac) {
+                  TileEntityMobSpawner tileentitymobspawner = null;
+                  tileentitymobspawner = (TileEntityMobSpawner)this.field_70170_p.func_147438_o((int)this.field_70165_t + j, (int)this.field_70163_u + i, (int)this.field_70161_v + k);
+                  String s = tileentitymobspawner.func_145881_a().func_98276_e();
+                  if (s != null && s.equals("Brutalfly")) {
+                     return true;
+                  }
+               }
+            }
+         }
+      }
+
+      if (this.field_70163_u < (double)70.0F) {
+         return false;
+      } else if (!this.func_70814_o()) {
+         return false;
+      } else if (this.field_70170_p.func_72935_r()) {
+         return false;
+      } else {
+         for(int var10 = -4; var10 < 4; ++var10) {
+            for(int j = -3; j < 3; ++j) {
+               for(int i = 1; i < 10; ++i) {
+                  Block bid = this.field_70170_p.func_147439_a((int)this.field_70165_t + j, (int)this.field_70163_u + i, (int)this.field_70161_v + var10);
+                  if (bid != Blocks.field_150350_a) {
+                     return false;
+                  }
+               }
+            }
+         }
+
+         Brutalfly target = null;
+         target = (Brutalfly)this.field_70170_p.func_72857_a(Brutalfly.class, this.field_70121_D.func_72314_b((double)64.0F, (double)32.0F, (double)64.0F), this);
+         if (target != null) {
+            return false;
+         } else {
+            return true;
+         }
+      }
+   }
+
+   public void initCreature() {
+   }
+
+   private void dropItemRand(Item index, int par1) {
+      EntityItem var3 = new EntityItem(this.field_70170_p, this.field_70165_t + (double)OreSpawnMain.OreSpawnRand.nextInt(8) - (double)OreSpawnMain.OreSpawnRand.nextInt(8), this.field_70163_u + (double)1.0F, this.field_70161_v + (double)OreSpawnMain.OreSpawnRand.nextInt(8) - (double)OreSpawnMain.OreSpawnRand.nextInt(8), new ItemStack(index, par1, 0));
+      this.field_70170_p.func_72838_d(var3);
+   }
+
+   protected void func_70628_a(boolean par1, int par2) {
+      for(int i = 0; i < 20; ++i) {
+         float var1 = (this.field_70146_Z.nextFloat() - 0.5F) * 8.0F;
+         float var2 = (this.field_70146_Z.nextFloat() - 0.5F) * 4.0F;
+         float var3 = (this.field_70146_Z.nextFloat() - 0.5F) * 8.0F;
+         this.field_70170_p.func_72869_a("largeexplode", this.field_70165_t + (double)var1, this.field_70163_u + (double)2.0F + (double)var2, this.field_70161_v + (double)var3, (double)0.0F, (double)0.0F, (double)0.0F);
+      }
+
+      for(int var4 = 0; var4 < 53; ++var4) {
+         this.dropItemRand(Items.field_151074_bl, 1);
+      }
+
+      for(int var8 = 0; var8 < 20; ++var8) {
+         spawnCreature(this.field_70170_p, "Butterfly", this.field_70165_t + (double)0.5F, this.field_70163_u + (double)1.0F, this.field_70161_v + (double)0.5F);
+      }
+
+   }
+
+   public static Entity spawnCreature(World par0World, String par1, double par2, double par4, double par6) {
+      Entity var8 = null;
+      if (par0World == null) {
+         return null;
+      } else {
+         var8 = EntityList.func_75620_a(par1, par0World);
+         if (var8 != null) {
+            var8.func_70012_b(par2, par4, par6, par0World.field_73012_v.nextFloat() * 360.0F, 0.0F);
+            par0World.func_72838_d(var8);
+            ((EntityLiving)var8).func_70642_aH();
+         }
+
+         return var8;
+      }
+   }
+
+   private void attackWithSomething(EntityLivingBase par1) {
+      double xzoff = (double)2.25F;
+      double yoff = (double)0.0F;
+      double cx = this.field_70165_t - xzoff * Math.sin(Math.toRadians((double)this.field_70177_z));
+      double cz = this.field_70161_v + xzoff * Math.cos(Math.toRadians((double)this.field_70177_z));
+      if (this.field_70170_p.field_73013_u == EnumDifficulty.EASY) {
+         EntitySmallFireball sf = new EntitySmallFireball(this.field_70170_p, this, par1.field_70165_t - cx, par1.field_70163_u + 0.55 - (this.field_70163_u + yoff), par1.field_70161_v - cz);
+         sf.func_70012_b(cx, this.field_70163_u + yoff, cz, this.field_70177_z, 0.0F);
+         sf.func_70107_b(cx, this.field_70163_u + yoff, cz);
+         this.field_70170_p.func_72956_a(this, "random.bow", 0.75F, 1.0F / (this.func_70681_au().nextFloat() * 0.4F + 0.8F));
+         this.field_70170_p.func_72838_d(sf);
+      } else if (this.field_70170_p.field_73013_u == EnumDifficulty.NORMAL) {
+         if (this.field_70170_p.field_73012_v.nextInt(2) == 0) {
+            EntitySmallFireball sf = new EntitySmallFireball(this.field_70170_p, this, par1.field_70165_t - cx, par1.field_70163_u + 0.55 - (this.field_70163_u + yoff), par1.field_70161_v - cz);
+            sf.func_70012_b(cx, this.field_70163_u + yoff, cz, this.field_70177_z, 0.0F);
+            sf.func_70107_b(cx, this.field_70163_u + yoff, cz);
+            this.field_70170_p.func_72956_a(this, "random.bow", 0.75F, 1.0F / (this.func_70681_au().nextFloat() * 0.4F + 0.8F));
+            this.field_70170_p.func_72838_d(sf);
+         } else {
+            BetterFireball bf = new BetterFireball(this.field_70170_p, this, par1.field_70165_t - cx, par1.field_70163_u + 0.55 - (this.field_70163_u + yoff), par1.field_70161_v - cz);
+            bf.func_70012_b(cx, this.field_70163_u + yoff, cz, this.field_70177_z, 0.0F);
+            bf.func_70107_b(cx, this.field_70163_u + yoff, cz);
+            bf.setNotMe();
+            this.field_70170_p.func_72956_a(this, "random.fuse", 1.0F, 1.0F / (this.func_70681_au().nextFloat() * 0.4F + 0.8F));
+            this.field_70170_p.func_72838_d(bf);
+         }
+      } else {
+         BetterFireball bf = new BetterFireball(this.field_70170_p, this, par1.field_70165_t - cx, par1.field_70163_u + 0.55 - (this.field_70163_u + yoff), par1.field_70161_v - cz);
+         bf.func_70012_b(cx, this.field_70163_u + yoff, cz, this.field_70177_z, 0.0F);
+         bf.func_70107_b(cx, this.field_70163_u + yoff, cz);
+         bf.setNotMe();
+         this.field_70170_p.func_72956_a(this, "random.fuse", 1.0F, 1.0F / (this.func_70681_au().nextFloat() * 0.4F + 0.8F));
+         this.field_70170_p.func_72838_d(bf);
+      }
+
+      if (this.func_110143_aJ() < (float)this.mygetMaxHealth()) {
+         this.func_70691_i(1.0F);
+      }
+
+   }
+
+   private boolean isSuitableTarget(EntityLivingBase par1EntityLiving, boolean par2) {
+      if (par1EntityLiving == null) {
+         return false;
+      } else if (par1EntityLiving == this) {
+         return false;
+      } else if (!par1EntityLiving.func_70089_S()) {
+         return false;
+      } else if (par1EntityLiving instanceof Brutalfly) {
+         return false;
+      } else if (par1EntityLiving instanceof Mothra) {
+         return false;
+      } else if (par1EntityLiving instanceof Vortex) {
+         return false;
+      } else {
+         MyUtils var10000 = OreSpawnMain.OreSpawnUtils;
+         if (MyUtils.isIgnoreable(par1EntityLiving)) {
+            return false;
+         } else if (!this.func_70635_at().func_75522_a(par1EntityLiving)) {
+            return false;
+         } else if (par1EntityLiving instanceof EntityMob) {
+            return true;
+         } else if (par1EntityLiving instanceof EntityPlayer) {
+            EntityPlayer p = (EntityPlayer)par1EntityLiving;
+            return !p.field_71075_bZ.field_75098_d;
+         } else {
+            return false;
+         }
+      }
+   }
+
+   private EntityLivingBase findSomethingToAttack() {
+      if (OreSpawnMain.PlayNicely != 0) {
+         return null;
+      } else {
+         List var5 = this.field_70170_p.func_72872_a(EntityLivingBase.class, this.field_70121_D.func_72314_b((double)25.0F, (double)20.0F, (double)25.0F));
+         Collections.sort(var5, this.TargetSorter);
+         Iterator var2 = var5.iterator();
+         Entity var3 = null;
+         EntityLivingBase var4 = null;
+
+         while(var2.hasNext()) {
+            var3 = (Entity)var2.next();
+            var4 = (EntityLivingBase)var3;
+            if (this.isSuitableTarget(var4, false)) {
+               return var4;
+            }
+         }
+
+         return null;
+      }
+   }
+}

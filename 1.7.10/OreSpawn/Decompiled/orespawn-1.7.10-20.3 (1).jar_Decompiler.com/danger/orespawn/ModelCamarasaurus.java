@@ -1,0 +1,245 @@
+package danger.orespawn;
+
+import net.minecraft.client.model.ModelBase;
+import net.minecraft.client.model.ModelRenderer;
+import net.minecraft.entity.Entity;
+import net.minecraft.util.MathHelper;
+
+public class ModelCamarasaurus extends ModelBase {
+   private float wingspeed = 1.0F;
+   ModelRenderer Body1;
+   ModelRenderer Body2;
+   ModelRenderer Body3;
+   ModelRenderer Body4;
+   ModelRenderer Tail0;
+   ModelRenderer Neck1;
+   ModelRenderer Neck2;
+   ModelRenderer Neck3;
+   ModelRenderer Head1;
+   ModelRenderer Head2;
+   ModelRenderer Tail1;
+   ModelRenderer Tail2;
+   ModelRenderer Tail3;
+   ModelRenderer BLegupleft;
+   ModelRenderer FLegupleft;
+   ModelRenderer BLegupright;
+   ModelRenderer FLegupright;
+   ModelRenderer BLegdownright;
+   ModelRenderer FLegdownleft;
+   ModelRenderer FLegdownright;
+   ModelRenderer BLegdownleft;
+
+   public ModelCamarasaurus(float f1) {
+      this.wingspeed = f1;
+      this.field_78090_t = 256;
+      this.field_78089_u = 256;
+      this.Body1 = new ModelRenderer(this, 0, 135);
+      this.Body1.func_78789_a(-6.0F, 0.0F, 0.0F, 12, 12, 12);
+      this.Body1.func_78793_a(0.0F, -1.0F, 0.0F);
+      this.Body1.func_78787_b(256, 256);
+      this.Body1.field_78809_i = true;
+      this.setRotation(this.Body1, 0.0F, 0.0F, 0.0F);
+      this.Body2 = new ModelRenderer(this, 0, 160);
+      this.Body2.func_78789_a(-5.0F, 0.0F, 0.0F, 10, 10, 6);
+      this.Body2.func_78793_a(0.0F, -2.0F, -4.0F);
+      this.Body2.func_78787_b(256, 256);
+      this.Body2.field_78809_i = true;
+      this.setRotation(this.Body2, -0.1858931F, 0.0F, 0.0F);
+      this.Body3 = new ModelRenderer(this, 0, 177);
+      this.Body3.func_78789_a(-4.0F, 0.0F, 0.0F, 8, 8, 4);
+      this.Body3.func_78793_a(0.0F, -3.0F, -6.0F);
+      this.Body3.func_78787_b(256, 256);
+      this.Body3.field_78809_i = true;
+      this.setRotation(this.Body3, -0.3346075F, 0.0F, 0.0F);
+      this.Body4 = new ModelRenderer(this, 0, 120);
+      this.Body4.func_78789_a(-5.0F, 0.0F, 0.0F, 10, 10, 4);
+      this.Body4.func_78793_a(0.0F, 0.0F, 11.0F);
+      this.Body4.func_78787_b(256, 256);
+      this.Body4.field_78809_i = true;
+      this.setRotation(this.Body4, 0.0F, 0.0F, 0.0F);
+      this.Tail0 = new ModelRenderer(this, 0, 107);
+      this.Tail0.func_78789_a(-3.0F, -2.0F, 0.0F, 6, 6, 6);
+      this.Tail0.func_78793_a(0.0F, 3.0F, 14.0F);
+      this.Tail0.func_78787_b(256, 256);
+      this.Tail0.field_78809_i = true;
+      this.setRotation(this.Tail0, -0.0743572F, 0.0F, 0.0F);
+      this.Neck1 = new ModelRenderer(this, 0, 190);
+      this.Neck1.func_78789_a(-3.0F, 0.0F, 0.0F, 6, 6, 5);
+      this.Neck1.func_78793_a(0.0F, -4.0F, -9.0F);
+      this.Neck1.func_78787_b(256, 256);
+      this.Neck1.field_78809_i = true;
+      this.setRotation(this.Neck1, -0.4089647F, 0.0F, 0.0F);
+      this.Neck2 = new ModelRenderer(this, 0, 202);
+      this.Neck2.func_78789_a(-2.0F, 0.0F, -6.0F, 4, 4, 7);
+      this.Neck2.func_78793_a(0.0F, -3.0F, -9.0F);
+      this.Neck2.func_78787_b(256, 256);
+      this.Neck2.field_78809_i = true;
+      this.setRotation(this.Neck2, -0.5948578F, 0.0F, 0.0F);
+      this.Neck3 = new ModelRenderer(this, 0, 214);
+      this.Neck3.func_78789_a(-2.0F, -2.0F, -12.0F, 4, 4, 13);
+      this.Neck3.func_78793_a(0.0F, -5.0F, -15.0F);
+      this.Neck3.func_78787_b(256, 256);
+      this.Neck3.field_78809_i = true;
+      this.setRotation(this.Neck3, -0.8179294F, 0.0F, 0.0F);
+      this.Head1 = new ModelRenderer(this, 0, 232);
+      this.Head1.func_78789_a(-4.0F, -3.0F, -6.0F, 8, 6, 6);
+      this.Head1.func_78793_a(0.0F, -13.0F, -22.0F);
+      this.Head1.func_78787_b(256, 256);
+      this.Head1.field_78809_i = true;
+      this.setRotation(this.Head1, -0.1115358F, 0.0F, 0.0F);
+      this.Head2 = new ModelRenderer(this, 0, 245);
+      this.Head2.func_78789_a(-3.0F, -2.0F, -4.0F, 6, 4, 4);
+      this.Head2.func_78793_a(0.0F, -13.0F, -27.0F);
+      this.Head2.func_78787_b(256, 256);
+      this.Head2.field_78809_i = true;
+      this.setRotation(this.Head2, 0.0F, 0.0F, 0.0F);
+      this.Tail1 = new ModelRenderer(this, 0, 93);
+      this.Tail1.func_78789_a(-2.0F, -3.0F, 0.0F, 4, 4, 9);
+      this.Tail1.func_78793_a(0.0F, 5.0F, 19.0F);
+      this.Tail1.func_78787_b(256, 256);
+      this.Tail1.field_78809_i = true;
+      this.setRotation(this.Tail1, -0.1115358F, 0.0F, 0.0F);
+      this.Tail2 = new ModelRenderer(this, 0, 82);
+      this.Tail2.func_78789_a(-1.0F, -1.0F, 0.0F, 2, 2, 8);
+      this.Tail2.func_78793_a(0.0F, 4.0F, 26.0F);
+      this.Tail2.func_78787_b(256, 256);
+      this.Tail2.field_78809_i = true;
+      this.setRotation(this.Tail2, -0.0743572F, 0.0F, 0.0F);
+      this.Tail3 = new ModelRenderer(this, 0, 73);
+      this.Tail3.func_78789_a(-0.5F, -0.5F, 0.0F, 1, 1, 7);
+      this.Tail3.func_78793_a(0.0F, 4.5F, 34.0F);
+      this.Tail3.func_78787_b(256, 256);
+      this.Tail3.field_78809_i = true;
+      this.setRotation(this.Tail3, -0.0371786F, 0.0F, 0.0F);
+      this.BLegupleft = new ModelRenderer(this, 49, 157);
+      this.BLegupleft.func_78789_a(0.0F, 0.0F, 0.0F, 6, 8, 6);
+      this.BLegupleft.func_78793_a(2.0F, 9.0F, 7.0F);
+      this.BLegupleft.func_78787_b(256, 256);
+      this.BLegupleft.field_78809_i = true;
+      this.setRotation(this.BLegupleft, -0.1487195F, 0.0F, 0.0F);
+      this.FLegupleft = new ModelRenderer(this, 49, 141);
+      this.FLegupleft.func_78789_a(0.0F, 0.0F, -6.0F, 6, 9, 6);
+      this.FLegupleft.func_78793_a(2.0F, 8.0F, 2.0F);
+      this.FLegupleft.func_78787_b(256, 256);
+      this.FLegupleft.field_78809_i = true;
+      this.setRotation(this.FLegupleft, 0.0F, 0.0F, 0.0F);
+      this.BLegupright = new ModelRenderer(this, 49, 126);
+      this.BLegupright.func_78789_a(-6.0F, 0.0F, 0.0F, 6, 8, 6);
+      this.BLegupright.func_78793_a(-2.0F, 9.0F, 7.0F);
+      this.BLegupright.func_78787_b(256, 256);
+      this.BLegupright.field_78809_i = true;
+      this.setRotation(this.BLegupright, -0.1487144F, 0.0F, 0.0F);
+      this.FLegupright = new ModelRenderer(this, 49, 110);
+      this.FLegupright.func_78789_a(-6.0F, 0.0F, -6.0F, 6, 9, 6);
+      this.FLegupright.func_78793_a(-2.0F, 8.0F, 2.0F);
+      this.FLegupright.func_78787_b(256, 256);
+      this.FLegupright.field_78809_i = true;
+      this.setRotation(this.FLegupright, 0.0F, 0.0F, 0.0F);
+      this.BLegdownright = new ModelRenderer(this, 115, 157);
+      this.BLegdownright.func_78789_a(-5.0F, 7.0F, -1.0F, 5, 8, 5);
+      this.BLegdownright.func_78793_a(-2.0F, 9.0F, 7.0F);
+      this.BLegdownright.func_78787_b(256, 256);
+      this.BLegdownright.field_78809_i = true;
+      this.setRotation(this.BLegdownright, 0.0F, 0.0F, 0.0F);
+      this.FLegdownleft = new ModelRenderer(this, 94, 143);
+      this.FLegdownleft.func_78789_a(0.0F, 8.0F, -6.0F, 5, 8, 5);
+      this.FLegdownleft.func_78793_a(2.0F, 8.0F, 2.0F);
+      this.FLegdownleft.func_78787_b(256, 256);
+      this.FLegdownleft.field_78809_i = true;
+      this.setRotation(this.FLegdownleft, 0.0F, 0.0F, 0.0F);
+      this.FLegdownright = new ModelRenderer(this, 94, 157);
+      this.FLegdownright.func_78789_a(-5.0F, 8.0F, -6.0F, 5, 8, 5);
+      this.FLegdownright.func_78793_a(-2.0F, 8.0F, 2.0F);
+      this.FLegdownright.func_78787_b(256, 256);
+      this.FLegdownright.field_78809_i = true;
+      this.setRotation(this.FLegdownright, 0.0F, 0.0F, 0.0F);
+      this.BLegdownleft = new ModelRenderer(this, 115, 143);
+      this.BLegdownleft.func_78789_a(0.0F, 7.0F, -1.0F, 5, 8, 5);
+      this.BLegdownleft.func_78793_a(2.0F, 9.0F, 7.0F);
+      this.BLegdownleft.func_78787_b(256, 256);
+      this.BLegdownleft.field_78809_i = true;
+      this.setRotation(this.BLegdownleft, 0.0F, 0.0F, 0.0F);
+   }
+
+   public void func_78088_a(Entity entity, float f, float f1, float f2, float f3, float f4, float f5) {
+      Camarasaurus c = (Camarasaurus)entity;
+      float hf = 0.0F;
+      float newangle = 0.0F;
+      super.func_78088_a(entity, f, f1, f2, f3, f4, f5);
+      this.func_78087_a(f, f1, f2, f3, f4, f5, entity);
+      if ((double)f1 > 0.1) {
+         newangle = MathHelper.func_76134_b(f2 * 1.3F * this.wingspeed) * (float)Math.PI * 0.25F * f1;
+      } else {
+         newangle = 0.0F;
+      }
+
+      this.FLegupleft.field_78795_f = newangle;
+      this.FLegdownleft.field_78795_f = newangle;
+      this.FLegupright.field_78795_f = -newangle;
+      this.FLegdownright.field_78795_f = -newangle;
+      this.BLegupleft.field_78795_f = -0.15F - newangle;
+      this.BLegdownleft.field_78795_f = -newangle;
+      this.BLegupright.field_78795_f = -0.15F + newangle;
+      this.BLegdownright.field_78795_f = newangle;
+      hf = (float)c.getCamarasaurusHealth() / c.func_110138_aP();
+      newangle = MathHelper.func_76134_b(f2 * 1.5F * this.wingspeed * hf) * (float)Math.PI * 0.25F * hf;
+      if (c.func_70906_o()) {
+         newangle = 0.0F;
+      }
+
+      this.Tail0.field_78796_g = newangle * 0.25F;
+      this.Tail1.field_78798_e = this.Tail0.field_78798_e + (float)Math.cos((double)this.Tail0.field_78796_g) * 5.0F;
+      this.Tail1.field_78800_c = this.Tail0.field_78800_c + (float)Math.sin((double)this.Tail0.field_78796_g) * 5.0F;
+      this.Tail1.field_78796_g = newangle * 0.5F;
+      this.Tail2.field_78798_e = this.Tail1.field_78798_e + (float)Math.cos((double)this.Tail1.field_78796_g) * 8.0F;
+      this.Tail2.field_78800_c = this.Tail1.field_78800_c + (float)Math.sin((double)this.Tail1.field_78796_g) * 8.0F;
+      this.Tail2.field_78796_g = newangle * 0.75F;
+      this.Tail3.field_78798_e = this.Tail2.field_78798_e + (float)Math.cos((double)this.Tail2.field_78796_g) * 7.0F;
+      this.Tail3.field_78800_c = this.Tail2.field_78800_c + (float)Math.sin((double)this.Tail2.field_78796_g) * 7.0F;
+      this.Tail3.field_78796_g = newangle * 1.0F;
+      this.Neck1.field_78796_g = (float)Math.toRadians((double)f3) * 0.125F;
+      this.Neck2.field_78798_e = this.Neck1.field_78798_e;
+      this.Neck2.field_78800_c = this.Neck1.field_78800_c;
+      this.Neck2.field_78796_g = (float)Math.toRadians((double)f3) * 0.25F;
+      this.Neck3.field_78798_e = this.Neck2.field_78798_e - (float)Math.cos((double)this.Neck2.field_78796_g) * 6.0F;
+      this.Neck3.field_78800_c = this.Neck2.field_78800_c - (float)Math.sin((double)this.Neck2.field_78796_g) * 6.0F;
+      this.Neck3.field_78796_g = (float)Math.toRadians((double)f3) * 0.38F;
+      this.Head1.field_78798_e = this.Neck3.field_78798_e - (float)Math.cos((double)this.Neck3.field_78796_g) * 7.0F;
+      this.Head1.field_78800_c = this.Neck3.field_78800_c - (float)Math.sin((double)this.Neck3.field_78796_g) * 7.0F;
+      this.Head1.field_78796_g = (float)Math.toRadians((double)f3);
+      this.Head2.field_78798_e = this.Head1.field_78798_e - (float)Math.cos((double)this.Head1.field_78796_g) * 5.0F;
+      this.Head2.field_78800_c = this.Head1.field_78800_c - (float)Math.sin((double)this.Head1.field_78796_g) * 5.0F;
+      this.Head2.field_78796_g = (float)Math.toRadians((double)f3);
+      this.Body1.func_78785_a(f5);
+      this.Body2.func_78785_a(f5);
+      this.Body3.func_78785_a(f5);
+      this.Body4.func_78785_a(f5);
+      this.Tail0.func_78785_a(f5);
+      this.Neck1.func_78785_a(f5);
+      this.Neck2.func_78785_a(f5);
+      this.Neck3.func_78785_a(f5);
+      this.Head1.func_78785_a(f5);
+      this.Head2.func_78785_a(f5);
+      this.Tail1.func_78785_a(f5);
+      this.Tail2.func_78785_a(f5);
+      this.Tail3.func_78785_a(f5);
+      this.FLegupleft.func_78785_a(f5);
+      this.FLegdownleft.func_78785_a(f5);
+      this.FLegupright.func_78785_a(f5);
+      this.FLegdownright.func_78785_a(f5);
+      this.BLegupleft.func_78785_a(f5);
+      this.BLegdownright.func_78785_a(f5);
+      this.BLegupright.func_78785_a(f5);
+      this.BLegdownleft.func_78785_a(f5);
+   }
+
+   private void setRotation(ModelRenderer model, float x, float y, float z) {
+      model.field_78795_f = x;
+      model.field_78796_g = y;
+      model.field_78808_h = z;
+   }
+
+   public void func_78087_a(float par1, float par2, float par3, float par4, float par5, float par6, Entity par7Entity) {
+      super.func_78087_a(par1, par2, par3, par4, par5, par6, par7Entity);
+   }
+}

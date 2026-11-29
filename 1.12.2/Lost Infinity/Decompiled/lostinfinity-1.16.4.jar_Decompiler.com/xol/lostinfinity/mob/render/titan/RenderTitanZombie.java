@@ -1,0 +1,29 @@
+package xol.lostinfinity.mob.render.titan;
+
+import net.minecraft.client.renderer.GlStateManager;
+import net.minecraft.client.renderer.entity.RenderLiving;
+import net.minecraft.client.renderer.entity.RenderManager;
+import net.minecraft.util.ResourceLocation;
+import xol.lostinfinity.mob.entity.deviant.titan.EntityTitanZombie;
+import xol.lostinfinity.mob.model.deviant.ModelDeviantZombie;
+
+public class RenderTitanZombie extends RenderLiving<EntityTitanZombie> {
+   public static final ResourceLocation TEXTURES = new ResourceLocation("lostinfinity:textures/entity/titan/deviantzombie_titan.png");
+   private float scale = 4.0F;
+
+   public RenderTitanZombie(RenderManager manager) {
+      super(manager, new ModelDeviantZombie(), 0.5F);
+   }
+
+   protected void preRenderCallback(EntityTitanZombie entitylivingbaseIn, float partialTickTime) {
+      GlStateManager.func_179152_a(this.scale, this.scale, this.scale);
+   }
+
+   protected ResourceLocation getEntityTexture(EntityTitanZombie entity) {
+      return TEXTURES;
+   }
+
+   protected void applyRotations(EntityTitanZombie entityLiving, float p1, float rotationYaw, float partialTicks) {
+      super.func_77043_a(entityLiving, p1, rotationYaw, partialTicks);
+   }
+}

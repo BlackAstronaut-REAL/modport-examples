@@ -1,0 +1,23 @@
+package xol.lostinfinity.mob.render.contest;
+
+import net.minecraft.client.renderer.entity.RenderLiving;
+import net.minecraft.client.renderer.entity.RenderManager;
+import net.minecraft.util.ResourceLocation;
+import xol.lostinfinity.mob.entity.contest.operator.EntityOperatorHolodeck;
+import xol.lostinfinity.mob.model.contest.ModelContestNPC;
+
+public class RenderOperatorHolodeck extends RenderLiving<EntityOperatorHolodeck> {
+   public static final ResourceLocation TEXTURES = new ResourceLocation("lostinfinity:textures/entity/contest_npc_operator.png");
+
+   public RenderOperatorHolodeck(RenderManager manager) {
+      super(manager, new ModelContestNPC(), 1.0F);
+   }
+
+   protected void applyRotations(EntityOperatorHolodeck entityLiving, float p1, float rotationYaw, float partialTicks) {
+      super.func_77043_a(entityLiving, p1, rotationYaw, partialTicks);
+   }
+
+   protected ResourceLocation getEntityTexture(EntityOperatorHolodeck entity) {
+      return TEXTURES;
+   }
+}

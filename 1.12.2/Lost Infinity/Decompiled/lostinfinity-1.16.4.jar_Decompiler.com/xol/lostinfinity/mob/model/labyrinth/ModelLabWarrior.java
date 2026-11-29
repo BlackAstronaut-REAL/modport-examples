@@ -1,0 +1,108 @@
+package xol.lostinfinity.mob.model.labyrinth;
+
+import net.minecraft.client.model.ModelBase;
+import net.minecraft.client.model.ModelRenderer;
+import net.minecraft.entity.Entity;
+import net.minecraft.util.math.MathHelper;
+
+public class ModelLabWarrior extends ModelBase {
+   public ModelRenderer armr;
+   public ModelRenderer legr;
+   public ModelRenderer head1;
+   public ModelRenderer body;
+   public ModelRenderer arml;
+   public ModelRenderer legl;
+   public ModelRenderer head2;
+   public ModelRenderer head3;
+   public ModelRenderer head4;
+   public ModelRenderer body2;
+   public ModelRenderer body3;
+   public ModelRenderer wepr;
+   public ModelRenderer wepl;
+
+   public ModelLabWarrior() {
+      this.field_78090_t = 64;
+      this.field_78089_u = 64;
+      this.body3 = new ModelRenderer(this, 16, 34);
+      this.body3.func_78793_a(0.0F, 1.0F, -2.5F);
+      this.body3.func_78790_a(1.0F, -4.0F, -1.0F, 2, 4, 2, 0.0F);
+      this.setRotateAngle(this.body3, 0.2617994F, 0.0F, 0.0F);
+      this.head1 = new ModelRenderer(this, 0, 0);
+      this.head1.func_78793_a(0.0F, -2.0F, -5.0F);
+      this.head1.func_78790_a(-7.0F, -2.0F, -2.0F, 4, 4, 4, 0.0F);
+      this.body2 = new ModelRenderer(this, 16, 34);
+      this.body2.func_78793_a(0.0F, 1.0F, -2.5F);
+      this.body2.func_78790_a(-3.0F, -4.0F, -1.0F, 2, 4, 2, 0.0F);
+      this.setRotateAngle(this.body2, 0.2617994F, 0.0F, 0.0F);
+      this.body = new ModelRenderer(this, 16, 16);
+      this.body.func_78793_a(0.0F, 1.0F, -2.5F);
+      this.body.func_78790_a(-5.0F, 0.0F, -2.0F, 10, 12, 4, 0.0F);
+      this.setRotateAngle(this.body, 0.2617994F, 0.0F, 0.0F);
+      this.wepr = new ModelRenderer(this, 40, 34);
+      this.wepr.func_78793_a(-6.0F, 3.0F, -2.0F);
+      this.wepr.func_78790_a(-2.0F, -14.0F, -11.0F, 1, 15, 6, 0.0F);
+      this.setRotateAngle(this.wepr, 1.3962634F, 0.0F, 0.0F);
+      this.arml = new ModelRenderer(this, 48, 16);
+      this.arml.field_78809_i = true;
+      this.arml.func_78793_a(6.0F, 3.0F, -2.0F);
+      this.arml.func_78790_a(-1.0F, -2.0F, -2.0F, 4, 12, 4, 0.0F);
+      this.head4 = new ModelRenderer(this, 48, 0);
+      this.head4.func_78793_a(0.0F, -2.0F, -5.0F);
+      this.head4.func_78790_a(-2.0F, 3.0F, -2.0F, 4, 4, 4, 0.0F);
+      this.armr = new ModelRenderer(this, 48, 16);
+      this.armr.func_78793_a(-6.0F, 3.0F, -2.0F);
+      this.armr.func_78790_a(-3.0F, -2.0F, -2.0F, 4, 12, 4, 0.0F);
+      this.legl = new ModelRenderer(this, 0, 16);
+      this.legl.field_78809_i = true;
+      this.legl.func_78793_a(2.5F, 12.0F, 0.1F);
+      this.legl.func_78790_a(-2.0F, 0.0F, -2.0F, 4, 12, 4, 0.0F);
+      this.head2 = new ModelRenderer(this, 32, 0);
+      this.head2.func_78793_a(0.0F, -2.0F, -5.0F);
+      this.head2.func_78790_a(3.0F, -2.0F, -2.0F, 4, 4, 4, 0.0F);
+      this.head3 = new ModelRenderer(this, 16, 0);
+      this.head3.func_78793_a(0.0F, -2.0F, -5.0F);
+      this.head3.func_78790_a(-2.0F, -7.0F, -2.0F, 4, 4, 4, 0.0F);
+      this.wepl = new ModelRenderer(this, 40, 34);
+      this.wepl.func_78793_a(7.0F, 3.0F, -2.0F);
+      this.wepl.func_78790_a(-1.0F, -14.0F, -11.0F, 1, 15, 6, 0.0F);
+      this.setRotateAngle(this.wepl, 1.3962634F, 0.0F, 0.0F);
+      this.legr = new ModelRenderer(this, 0, 16);
+      this.legr.func_78793_a(-2.5F, 12.0F, 0.1F);
+      this.legr.func_78790_a(-2.0F, 0.0F, -2.0F, 4, 12, 4, 0.0F);
+   }
+
+   public void func_78088_a(Entity entity, float f, float f1, float f2, float f3, float f4, float f5) {
+      this.body3.func_78785_a(f5);
+      this.head1.func_78785_a(f5);
+      this.body2.func_78785_a(f5);
+      this.body.func_78785_a(f5);
+      this.wepr.func_78785_a(f5);
+      this.arml.func_78785_a(f5);
+      this.head4.func_78785_a(f5);
+      this.armr.func_78785_a(f5);
+      this.legl.func_78785_a(f5);
+      this.head2.func_78785_a(f5);
+      this.head3.func_78785_a(f5);
+      this.wepl.func_78785_a(f5);
+      this.legr.func_78785_a(f5);
+   }
+
+   public void setRotateAngle(ModelRenderer modelRenderer, float x, float y, float z) {
+      modelRenderer.field_78795_f = x;
+      modelRenderer.field_78796_g = y;
+      modelRenderer.field_78808_h = z;
+   }
+
+   public void func_78087_a(float limbSwing, float limbSwingAmount, float ageInTicks, float netHeadYaw, float headPitch, float scaleFactor, Entity entityIn) {
+      this.head1.field_78808_h = ageInTicks * 0.13333334F;
+      this.head2.field_78808_h = ageInTicks * 0.13333334F;
+      this.head3.field_78808_h = ageInTicks * 0.13333334F;
+      this.head4.field_78808_h = ageInTicks * 0.13333334F;
+      this.legr.field_78795_f = MathHelper.func_76134_b(limbSwing * 0.6662F) * 1.4F * limbSwingAmount * 0.5F;
+      this.legl.field_78795_f = MathHelper.func_76134_b(limbSwing * 0.6662F + (float)Math.PI) * 1.4F * limbSwingAmount * 0.5F;
+      this.armr.field_78795_f = MathHelper.func_76134_b(limbSwing * 0.6662F + (float)Math.PI) * 2.0F * limbSwingAmount * 0.5F;
+      this.wepr.field_78795_f = 1.3962634F + MathHelper.func_76134_b(limbSwing * 0.6662F + (float)Math.PI) * 2.0F * limbSwingAmount * 0.5F;
+      this.arml.field_78795_f = MathHelper.func_76134_b(limbSwing * 0.6662F) * 2.0F * limbSwingAmount * 0.5F;
+      this.wepl.field_78795_f = 1.3962634F + MathHelper.func_76134_b(limbSwing * 0.6662F) * 2.0F * limbSwingAmount * 0.5F;
+   }
+}

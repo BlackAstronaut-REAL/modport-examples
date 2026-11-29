@@ -1,0 +1,67 @@
+package xol.lostinfinity.util.animation.client;
+
+import java.util.function.Supplier;
+import net.minecraft.util.math.Vec3d;
+import xol.lostinfinity.util.animation.client.blueprint.Animation;
+import xol.lostinfinity.util.animation.client.blueprint.LoopMode;
+import xol.lostinfinity.util.animation.client.blueprint.Timeline;
+import xol.lostinfinity.util.math.EulerAngle;
+
+public class AnimationProperty {
+   public final Supplier<Animation> animationSupplier;
+   public Animation animation;
+   public LoopMode loopMode;
+   public boolean isOverride;
+   public float time;
+   public float speedModifier;
+   public boolean stopped;
+
+   public AnimationProperty(Supplier<Animation> animation) {
+      this.loopMode = LoopMode.NONE;
+      this.animationSupplier = animation;
+   }
+
+   public void refresh() {
+      this.animation = (Animation)this.animationSupplier.get();
+      this.loopMode = this.animation.loopMode;
+      this.isOverride = this.animation.isOverride;
+   }
+
+   public void update(float partialTick) {
+      if (!this.stopped) {
+         this.time += partialTick * this.speedModifier;
+         if (this.time > this.animation.duration) {
+            switch (this.loopMode) {
+               case NONE:
+                  this.stop();
+                  break;
+               case LOOP:
+                  this.time %= this.animation.duration;
+                  break;
+               case HOLD:
+                  this.time = this.animation.duration;
+            }
+         }
+
+      }
+   }
+
+   public Vec3d getPosition(String bone) {
+      Timeline timeline = (Timeline)this.animation.timelines.get(bone);
+      return timeline == null ? null : (Vec3d)timeline.position.interpolate(this.time);
+   }
+
+   public EulerAngle getRotation(String bone) {
+      Timeline timeline = (Timeline)this.animation.timelines.get(bone);
+      return timeline == null ? null : (EulerAngle)timeline.rotation.interpolate(this.time);
+   }
+
+   public Vec3d getScale(String bone) {
+      Timeline timeline = (Timeline)this.animation.timelines.get(bone);
+      return timeline == null ? null : (Vec3d)timeline.scale.interpolate(this.time);
+   }
+
+   public void stop() {
+      this.stopped = true;
+   }
+}

@@ -1,0 +1,42 @@
+package xol.lostinfinity.util.compatibility.jei.itemcharger;
+
+import com.google.common.collect.Lists;
+import java.util.List;
+import java.util.Map;
+import mezz.jei.api.IJeiHelpers;
+import mezz.jei.api.ingredients.IIngredients;
+import mezz.jei.api.ingredients.VanillaTypes;
+import mezz.jei.api.recipe.IRecipeWrapper;
+import mezz.jei.api.recipe.IStackHelper;
+import net.minecraft.item.ItemStack;
+
+public class ItemChargerRecipeWrapper implements IRecipeWrapper {
+   private final List<ItemStack> inputs;
+   private final ItemStack output;
+
+   public ItemChargerRecipeWrapper(List<ItemStack> inputs, ItemStack output) {
+      this.inputs = inputs;
+      this.output = output;
+   }
+
+   public void getIngredients(IIngredients ingredients) {
+      ingredients.setInputs(VanillaTypes.ITEM, this.inputs);
+      ingredients.setOutput(VanillaTypes.ITEM, this.output);
+   }
+
+   public static List<ItemChargerRecipeWrapper> getRecipes(IJeiHelpers helpers) {
+      IStackHelper stackHelper = helpers.getStackHelper();
+      ItemChargerRecipeJEI instance = ItemChargerRecipeJEI.getInstance();
+      Map<List<ItemStack>, ItemStack> recipes = instance.getItemChargerList();
+      List<ItemChargerRecipeWrapper> jeiRecipes = Lists.newArrayList();
+
+      for(Map.Entry<List<ItemStack>, ItemStack> entry : recipes.entrySet()) {
+         List<ItemStack> inputs = (List)entry.getKey();
+         ItemStack output = (ItemStack)entry.getValue();
+         ItemChargerRecipeWrapper recipe = new ItemChargerRecipeWrapper(inputs, output);
+         jeiRecipes.add(recipe);
+      }
+
+      return jeiRecipes;
+   }
+}

@@ -1,0 +1,39 @@
+package danger.orespawn;
+
+import cpw.mods.fml.relauncher.Side;
+import cpw.mods.fml.relauncher.SideOnly;
+import net.minecraft.block.Block;
+import net.minecraft.block.material.Material;
+import net.minecraft.client.renderer.texture.IIconRegister;
+import net.minecraft.creativetab.CreativeTabs;
+import net.minecraft.entity.Entity;
+import net.minecraft.util.DamageSource;
+import net.minecraft.world.World;
+
+public class OreSalt extends Block {
+   public OreSalt(int par1) {
+      super(Material.field_151576_e);
+      this.func_149711_c(5.0F);
+      this.func_149752_b(2.0F);
+      this.func_149647_a(CreativeTabs.field_78030_b);
+   }
+
+   public void func_149670_a(World par1World, int par2, int par3, int par4, Entity par5Entity) {
+      if (par5Entity instanceof EntityAnt) {
+         par5Entity.func_70097_a(DamageSource.field_76367_g, 5.0F);
+      }
+
+   }
+
+   public void func_149724_b(World par1World, int par2, int par3, int par4, Entity par5Entity) {
+      if (par5Entity instanceof EntityAnt) {
+         par5Entity.func_70097_a(DamageSource.field_76367_g, 5.0F);
+      }
+
+   }
+
+   @SideOnly(Side.CLIENT)
+   public void func_149651_a(IIconRegister iconRegister) {
+      this.field_149761_L = iconRegister.func_94245_a("OreSpawn:" + this.func_149739_a().substring(5));
+   }
+}

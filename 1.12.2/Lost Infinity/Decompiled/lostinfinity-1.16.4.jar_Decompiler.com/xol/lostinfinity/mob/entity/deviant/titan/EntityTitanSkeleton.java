@@ -1,0 +1,74 @@
+package xol.lostinfinity.mob.entity.deviant.titan;
+
+import net.minecraft.entity.Entity;
+import net.minecraft.entity.EntityLivingBase;
+import net.minecraft.entity.SharedMonsterAttributes;
+import net.minecraft.init.SoundEvents;
+import net.minecraft.util.DamageSource;
+import net.minecraft.util.ResourceLocation;
+import net.minecraft.util.SoundEvent;
+import net.minecraft.util.math.MathHelper;
+import net.minecraft.world.World;
+import xol.lostinfinity.mob.entity.base.EntityDeviantTitan;
+import xol.lostinfinity.projectile.entity.EntitySkullShot;
+import xol.lostinfinity.util.data.IMaxAttack;
+import xol.lostinfinity.util.load.LootTableRegistry;
+
+public class EntityTitanSkeleton extends EntityDeviantTitan {
+   public EntityTitanSkeleton(World worldIn) {
+      super(worldIn);
+      this.func_70105_a(4.0F, 8.5F);
+   }
+
+   public void func_110147_ax() {
+      super.func_110147_ax();
+      this.func_110148_a(SharedMonsterAttributes.field_111264_e).func_111128_a((double)1.0F);
+      this.func_110148_a(SharedMonsterAttributes.field_111263_d).func_111128_a(0.54);
+      this.func_110148_a(SharedMonsterAttributes.field_111267_a).func_111128_a((double)2500.0F);
+   }
+
+   public boolean func_70652_k(Entity entity) {
+      super.func_70652_k(entity);
+      if (this.func_70638_az() != null) {
+         IMaxAttack.dealMaxHealth(this, this.func_70638_az(), 4);
+         return true;
+      } else {
+         return false;
+      }
+   }
+
+   protected SoundEvent func_184615_bR() {
+      return SoundEvents.field_187856_fd;
+   }
+
+   protected SoundEvent func_184601_bQ(DamageSource damageSourceIn) {
+      return SoundEvents.field_187864_fh;
+   }
+
+   protected SoundEvent func_184639_G() {
+      return SoundEvents.field_187854_fc;
+   }
+
+   public void func_70636_d() {
+      super.func_70636_d();
+      EntityLivingBase target = this.func_70638_az();
+      if (this.field_70173_aa % 4 == 0 && target != null) {
+         if (!this.field_70170_p.field_72995_K) {
+            EntitySkullShot shot = new EntitySkullShot(this.field_70170_p, this);
+            double d0 = target.field_70165_t - this.field_70165_t;
+            double d1 = target.func_174813_aQ().field_72338_b + (double)(target.field_70131_O / 6.0F) - shot.field_70163_u;
+            double d2 = target.field_70161_v - this.field_70161_v;
+            double d3 = (double)MathHelper.func_76133_a(d0 * d0 + d2 * d2);
+            shot.func_70186_c(d0, d1 + d3 * (double)0.2F, d2, 2.0F, 0.0F);
+            this.field_70170_p.func_72838_d(shot);
+         }
+
+         this.func_184185_a(SoundEvents.field_193784_dd, 1.0F, 1.0F);
+      }
+
+   }
+
+   protected ResourceLocation func_184647_J() {
+      return this.onFinalLife() ? LootTableRegistry.ENTITIES_TITAN_SKELETON : null;
+   }
+}

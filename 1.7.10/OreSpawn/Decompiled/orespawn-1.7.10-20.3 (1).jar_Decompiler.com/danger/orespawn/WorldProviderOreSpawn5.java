@@ -1,0 +1,62 @@
+package danger.orespawn;
+
+import net.minecraft.server.MinecraftServer;
+import net.minecraft.world.WorldProvider;
+import net.minecraft.world.WorldServer;
+import net.minecraft.world.biome.BiomeGenBase;
+import net.minecraft.world.biome.WorldChunkManagerHell;
+import net.minecraft.world.chunk.IChunkProvider;
+import net.minecraft.world.storage.WorldInfo;
+import net.minecraftforge.common.DimensionManager;
+
+public class WorldProviderOreSpawn5 extends WorldProvider {
+   private BiomeGenUtopianPlains MyPlains;
+
+   public WorldProviderOreSpawn5() {
+      this.MyPlains = (BiomeGenUtopianPlains)(new BiomeGenUtopianPlains(OreSpawnMain.BiomeCrystalID)).func_76739_b(353825).func_76735_a("Crystal").func_76732_a(0.7F, 0.5F);
+   }
+
+   public String func_80007_l() {
+      return "Dimension-Crystal";
+   }
+
+   public boolean func_76567_e() {
+      return true;
+   }
+
+   public void func_76572_b() {
+      this.MyPlains.setCrystalCreatures();
+      this.MyPlains.func_150570_a(new BiomeGenBase.Height(0.1F, 0.5F));
+      this.field_76578_c = new WorldChunkManagerHell(this.MyPlains, 0.01F);
+      this.field_76578_c.func_76935_a(0, 0).func_76732_a(0.8F, 0.01F);
+      this.field_76574_g = OreSpawnMain.DimensionID5;
+   }
+
+   public void setWorldTime(long time) {
+      WorldServer ws = DimensionManager.getWorld(this.field_76574_g);
+      if (ws != null) {
+         WorldInfo w = ws.func_72912_H();
+         if (w != null) {
+            if (time % 24000L > 12000L && ws.func_73056_e()) {
+               long i = time + 24000L;
+               i -= i % 24000L;
+
+               for(int j = 0; j < MinecraftServer.func_71276_C().field_71305_c.length; ++j) {
+                  MinecraftServer.func_71276_C().field_71305_c[j].func_72877_b(i);
+               }
+            } else {
+               super.setWorldTime(time);
+            }
+         } else {
+            super.setWorldTime(time);
+         }
+      } else {
+         super.setWorldTime(time);
+      }
+
+   }
+
+   public IChunkProvider func_76555_c() {
+      return new ChunkProviderOreSpawn5(this.field_76579_a, this.field_76579_a.func_72905_C(), true);
+   }
+}

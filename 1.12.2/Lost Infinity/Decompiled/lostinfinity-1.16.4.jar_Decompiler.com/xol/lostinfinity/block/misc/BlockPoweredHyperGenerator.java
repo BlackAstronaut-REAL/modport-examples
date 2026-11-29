@@ -1,0 +1,27 @@
+package xol.lostinfinity.block.misc;
+
+import java.util.Random;
+import net.minecraft.block.state.IBlockState;
+import net.minecraft.util.math.BlockPos;
+import net.minecraft.world.World;
+import xol.lostinfinity.block.basic.BlockBasic;
+import xol.lostinfinity.init.BlockInit;
+import xol.lostinfinity.mob.entity.misc.EntityTornIndividual;
+
+public class BlockPoweredHyperGenerator extends BlockBasic {
+   public BlockPoweredHyperGenerator(String name) {
+      super(name);
+      this.func_149715_a(1.0F);
+      this.func_149675_a(true);
+   }
+
+   public void func_180650_b(World worldIn, BlockPos pos, IBlockState state, Random rand) {
+      if (!worldIn.field_72995_K) {
+         worldIn.func_175656_a(pos, BlockInit.hyperGeneratorUnpowered.func_176223_P());
+         EntityTornIndividual torn = new EntityTornIndividual(worldIn);
+         torn.func_70107_b((double)pos.func_177958_n(), (double)(pos.func_177956_o() + 1), (double)pos.func_177952_p());
+         worldIn.func_72838_d(torn);
+      }
+
+   }
+}

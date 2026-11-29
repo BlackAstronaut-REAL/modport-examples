@@ -1,0 +1,25 @@
+package xol.lostinfinity.block.misc;
+
+import java.util.Random;
+import net.minecraft.block.state.IBlockState;
+import net.minecraft.util.math.BlockPos;
+import net.minecraft.world.World;
+import xol.lostinfinity.block.basic.BlockBasicBoolState;
+
+public class BlockLucientOre extends BlockBasicBoolState {
+   public BlockLucientOre(String name) {
+      super(name);
+      this.func_149675_a(true);
+      this.func_180632_j(this.field_176227_L.func_177621_b().func_177226_a(ACTIVE, true));
+   }
+
+   public void func_180650_b(World worldIn, BlockPos pos, IBlockState state, Random rand) {
+      if (!worldIn.field_72995_K) {
+         int meta = this.func_176201_c(state);
+         if (meta == 0) {
+            worldIn.func_175656_a(pos, this.func_176203_a(1));
+         }
+      }
+
+   }
+}

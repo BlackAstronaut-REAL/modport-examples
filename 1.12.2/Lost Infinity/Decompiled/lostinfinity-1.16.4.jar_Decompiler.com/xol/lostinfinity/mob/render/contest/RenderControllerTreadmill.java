@@ -1,0 +1,28 @@
+package xol.lostinfinity.mob.render.contest;
+
+import net.minecraft.client.renderer.GlStateManager;
+import net.minecraft.client.renderer.entity.RenderLiving;
+import net.minecraft.client.renderer.entity.RenderManager;
+import net.minecraft.util.ResourceLocation;
+import xol.lostinfinity.mob.entity.contest.controller.EntityControllerTreadmill;
+import xol.lostinfinity.mob.model.contest.ModelGrandmaster;
+
+public class RenderControllerTreadmill extends RenderLiving<EntityControllerTreadmill> {
+   public static final ResourceLocation TEXTURES = new ResourceLocation("lostinfinity:textures/entity/grandmaster.png");
+
+   public RenderControllerTreadmill(RenderManager manager) {
+      super(manager, new ModelGrandmaster(), 1.0F);
+   }
+
+   protected void preRenderCallback(EntityControllerTreadmill entitylivingbaseIn, float partialTickTime) {
+      GlStateManager.func_179152_a(9.0F, 9.0F, 9.0F);
+   }
+
+   protected void applyRotations(EntityControllerTreadmill entityLiving, float p1, float rotationYaw, float partialTicks) {
+      super.func_77043_a(entityLiving, p1, rotationYaw, partialTicks);
+   }
+
+   protected ResourceLocation getEntityTexture(EntityControllerTreadmill entity) {
+      return TEXTURES;
+   }
+}

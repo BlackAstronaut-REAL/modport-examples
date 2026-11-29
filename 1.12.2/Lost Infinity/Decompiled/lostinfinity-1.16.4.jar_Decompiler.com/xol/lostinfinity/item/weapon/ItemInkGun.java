@@ -1,0 +1,41 @@
+package xol.lostinfinity.item.weapon;
+
+import net.minecraft.entity.player.EntityPlayer;
+import net.minecraft.item.ItemStack;
+import net.minecraft.util.ActionResult;
+import net.minecraft.util.EnumHand;
+import net.minecraft.util.SoundCategory;
+import net.minecraft.world.World;
+import xol.lostinfinity.init.SoundInit;
+import xol.lostinfinity.init.TabsInit;
+import xol.lostinfinity.item.basics.ItemCooldown;
+import xol.lostinfinity.item.classify.ICustomHoldPose;
+import xol.lostinfinity.projectile.entity.EntityInkShot;
+
+public class ItemInkGun extends ItemCooldown implements ICustomHoldPose {
+   public ItemInkGun(String regName) {
+      super(regName);
+      this.func_77637_a(TabsInit.TAB_AUXWEP);
+   }
+
+   public ActionResult<ItemStack> func_77659_a(World worldIn, EntityPlayer playerIn, EnumHand handIn) {
+      ItemStack stack = playerIn.func_184586_b(handIn);
+      if (!this.showDurabilityBar(stack)) {
+         if (!worldIn.field_72995_K) {
+            EntityInkShot shot = new EntityInkShot(worldIn, playerIn);
+            shot.setThrower(playerIn);
+            shot.func_184538_a(playerIn, playerIn.field_70125_A, playerIn.field_70177_z, 0.0F, 1.0F, 0.0F);
+            worldIn.func_72838_d(shot);
+            worldIn.func_184133_a((EntityPlayer)null, playerIn.func_180425_c(), SoundInit.PAINT_GUN, SoundCategory.PLAYERS, 1.0F, 0.9F + worldIn.field_73012_v.nextFloat() * 0.4F);
+         }
+
+         playerIn.func_184586_b(handIn).func_77978_p().func_74772_a("lastUse", System.currentTimeMillis());
+      }
+
+      return super.func_77659_a(worldIn, playerIn, handIn);
+   }
+
+   protected int getCooldown() {
+      return 800;
+   }
+}

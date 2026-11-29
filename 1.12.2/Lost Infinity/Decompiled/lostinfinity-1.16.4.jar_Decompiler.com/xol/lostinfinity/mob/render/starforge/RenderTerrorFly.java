@@ -1,0 +1,23 @@
+package xol.lostinfinity.mob.render.starforge;
+
+import net.minecraft.client.renderer.entity.RenderLiving;
+import net.minecraft.client.renderer.entity.RenderManager;
+import net.minecraft.util.ResourceLocation;
+import xol.lostinfinity.mob.entity.starforge.EntityTerrorFly;
+import xol.lostinfinity.mob.model.starforge.ModelTerrorFly;
+
+public class RenderTerrorFly extends RenderLiving<EntityTerrorFly> {
+   public static final ResourceLocation TEXTURES = new ResourceLocation("lostinfinity:textures/entity/starforge/terrorfly.png");
+
+   public RenderTerrorFly(RenderManager manager) {
+      super(manager, new ModelTerrorFly(), 0.5F);
+   }
+
+   protected ResourceLocation getEntityTexture(EntityTerrorFly entity) {
+      return TEXTURES;
+   }
+
+   protected void applyRotations(EntityTerrorFly entityLiving, float p1, float rotationYaw, float partialTicks) {
+      super.func_77043_a(entityLiving, p1, rotationYaw, partialTicks);
+   }
+}

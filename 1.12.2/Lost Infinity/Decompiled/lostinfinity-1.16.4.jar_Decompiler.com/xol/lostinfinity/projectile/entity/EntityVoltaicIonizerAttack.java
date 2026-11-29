@@ -1,0 +1,127 @@
+package xol.lostinfinity.projectile.entity;
+
+import com.google.common.base.Optional;
+import java.util.ArrayList;
+import java.util.UUID;
+import net.minecraft.entity.Entity;
+import net.minecraft.entity.EntityLivingBase;
+import net.minecraft.entity.player.EntityPlayer;
+import net.minecraft.nbt.NBTTagCompound;
+import net.minecraft.network.datasync.DataParameter;
+import net.minecraft.network.datasync.DataSerializers;
+import net.minecraft.network.datasync.EntityDataManager;
+import net.minecraft.util.math.AxisAlignedBB;
+import net.minecraft.world.World;
+import xol.lostinfinity.item.weapon.data.IonizerNode;
+import xol.lostinfinity.util.data.IMaxAttack;
+
+public class EntityVoltaicIonizerAttack extends Entity implements IMaxAttack {
+   protected static final DataParameter<Optional<UUID>> CASTER_ID;
+   private IonizerNode targets = null;
+   private ArrayList<EntityLivingBase> visited = null;
+   private static final double radius = (double)10.0F;
+
+   public EntityVoltaicIonizerAttack(World worldIn) {
+      super(worldIn);
+   }
+
+   public void func_70071_h_() {
+      super.func_70071_h_();
+      EntityPlayer caster = this.getCaster();
+      if (caster == null) {
+         if (!this.field_70170_p.field_72995_K) {
+            this.func_70106_y();
+         }
+      } else {
+         this.func_70107_b(caster.field_70165_t, caster.field_70163_u + (double)(caster.field_70131_O / 2.0F), caster.field_70161_v);
+         if (this.targets == null) {
+            this.visited = new ArrayList();
+            this.targets = this.getTargetsNode(caster, caster, 0);
+         } else {
+            this.activateNodes(caster, this.targets);
+         }
+
+         if (this.field_70173_aa == 1000 && !this.field_70170_p.field_72995_K) {
+            this.func_70106_y();
+         }
+      }
+
+   }
+
+   private void activateNodes(EntityPlayer caster, IonizerNode node) {
+      if (node != null) {
+         if (!this.field_70170_p.field_72995_K && this.field_70173_aa == node.getTimer() && node.getOrigin() != null) {
+            IMaxAttack.dealMaxHealth(caster, node.getOrigin(), 2, 1.0F + (float)node.getTimer() / 3.0F);
+         }
+
+         if (this.field_70173_aa >= node.getTimer() && this.field_70173_aa <= node.getTimer() + 10) {
+            node.setActive(true);
+         } else {
+            node.setActive(false);
+         }
+
+         if (node.getTargets() != null) {
+            for(IonizerNode target : node.getTargets()) {
+               this.activateNodes(caster, target);
+            }
+         }
+
+      }
+   }
+
+   private IonizerNode getTargetsNode(EntityPlayer caster, EntityLivingBase origin, int count) {
+      if (origin.func_70032_d(caster) > 70.0F) {
+         return null;
+      } else {
+         ArrayList<IonizerNode> targetNodes = new ArrayList();
+         ArrayList<EntityLivingBase> toAdd = new ArrayList();
+         AxisAlignedBB checkBox = new AxisAlignedBB(origin.func_180425_c().func_177963_a((double)-10.0F, (double)-10.0F, (double)-10.0F), origin.func_180425_c().func_177963_a((double)10.0F, (double)10.0F, (double)10.0F));
+
+         for(EntityLivingBase entity : (ArrayList)this.field_70170_p.func_72872_a(EntityLivingBase.class, checkBox)) {
+            if (!entity.func_110124_au().equals(caster.func_110124_au()) && !this.visited.contains(entity)) {
+               if (!this.field_70170_p.field_72995_K) {
+               }
+
+               this.visited.add(entity);
+               toAdd.add(entity);
+            }
+         }
+
+         for(EntityLivingBase entity : toAdd) {
+            int count2 = count + 1;
+            targetNodes.add(this.getTargetsNode(caster, entity, count2));
+         }
+
+         IonizerNode node = new IonizerNode(origin);
+         node.setTargets(targetNodes);
+         node.setTimer(count * 5);
+         return node;
+      }
+   }
+
+   public IonizerNode getTargets() {
+      return this.targets;
+   }
+
+   protected void func_70037_a(NBTTagCompound compound) {
+   }
+
+   protected void func_70014_b(NBTTagCompound compound) {
+   }
+
+   protected void func_70088_a() {
+      this.field_70180_af.func_187214_a(CASTER_ID, Optional.absent());
+   }
+
+   public EntityPlayer getCaster() {
+      return ((Optional)this.field_70180_af.func_187225_a(CASTER_ID)).orNull() != null ? this.field_70170_p.func_152378_a((UUID)((Optional)this.field_70180_af.func_187225_a(CASTER_ID)).get()) : null;
+   }
+
+   public void setCaster(EntityPlayer player) {
+      this.field_70180_af.func_187227_b(CASTER_ID, Optional.fromNullable(player.func_110124_au()));
+   }
+
+   static {
+      CASTER_ID = EntityDataManager.func_187226_a(EntityVoltaicIonizerAttack.class, DataSerializers.field_187203_m);
+   }
+}

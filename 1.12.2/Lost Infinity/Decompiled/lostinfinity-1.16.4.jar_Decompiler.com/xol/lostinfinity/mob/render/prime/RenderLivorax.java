@@ -1,0 +1,28 @@
+package xol.lostinfinity.mob.render.prime;
+
+import net.minecraft.client.renderer.GlStateManager;
+import net.minecraft.client.renderer.entity.RenderLiving;
+import net.minecraft.client.renderer.entity.RenderManager;
+import net.minecraft.util.ResourceLocation;
+import xol.lostinfinity.mob.entity.deviant.prime.EntityLivorax;
+import xol.lostinfinity.mob.model.boss.ModelLivorax;
+
+public class RenderLivorax extends RenderLiving<EntityLivorax> {
+   public static final ResourceLocation TEXTURES = new ResourceLocation("lostinfinity:textures/entity/livorax.png");
+
+   public RenderLivorax(RenderManager manager) {
+      super(manager, new ModelLivorax(), 0.5F);
+   }
+
+   protected void preRenderCallback(EntityLivorax entitylivingbaseIn, float partialTickTime) {
+      GlStateManager.func_179152_a(1.5F, 1.5F, 1.5F);
+   }
+
+   protected ResourceLocation getEntityTexture(EntityLivorax entity) {
+      return TEXTURES;
+   }
+
+   protected void applyRotations(EntityLivorax entityLiving, float p1, float rotationYaw, float partialTicks) {
+      super.func_77043_a(entityLiving, p1, rotationYaw, partialTicks);
+   }
+}
